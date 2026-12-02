@@ -5269,6 +5269,10 @@
      "steam": "https://store.steampowered.com/app/427410/Abiotic_Factor/",
      "shots": [
       [
+       "img/thumbnails/20240211223639_1.webp",
+       "img/2024_feb/abiotic/20240211223639_1.webp"
+      ],
+      [
        "img/thumbnails/20240211214315_1.webp",
        "img/2024_feb/abiotic/20240211214315_1.webp"
       ],
@@ -5295,10 +5299,6 @@
       [
        "img/thumbnails/20240211223403_1.webp",
        "img/2024_feb/abiotic/20240211223403_1.webp"
-      ],
-      [
-       "img/thumbnails/20240211223639_1.webp",
-       "img/2024_feb/abiotic/20240211223639_1.webp"
       ]
      ]
     },
