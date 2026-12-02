@@ -131,6 +131,7 @@
   }
 
   function selectTab(i, keepGame) {
+    if (!keepGame) picked = false;
     state.tab = (i + state.tabs.length) % state.tabs.length;
     [...ui.months.children].forEach((b, j) => b.setAttribute("aria-selected", String(j === state.tab)));
     ui.months.children[state.tab].scrollIntoView({ block: "nearest", inline: "nearest" });
@@ -192,18 +193,23 @@
       b.addEventListener("pointerenter", () => {
         if (!canHover.matches || !pointerMoved) return;
         clearTimeout(timer);
-        timer = setTimeout(() => selectGame(i), 70);
+        timer = setTimeout(() => chooseGame(i), 70);
       });
       b.addEventListener("pointerleave", () => clearTimeout(timer));
       b.addEventListener("click", () => {
-        selectGame(i);
+        chooseGame(i);
         if (!canHover.matches) ui.stage.scrollIntoView({ behavior: "smooth", block: "start" });
       });
-      b.addEventListener("focus", () => selectGame(i));
+      b.addEventListener("focus", () => chooseGame(i));
       li.append(b);
       frag.append(li);
     });
     ui.list.append(frag);
+  }
+
+  function chooseGame(i) {
+    picked = true;
+    selectGame(i);
   }
 
   function selectGame(i, { force = false, shot = 0 } = {}) {
@@ -371,6 +377,21 @@
       a.href = g.steam; a.target = "_blank"; a.rel = "noopener";
       ui.dLinks.append(a);
     }
+    const share = el("button", "copy-link", "🔗 Copy link");
+    share.type = "button";
+    share.addEventListener("click", () => {
+      picked = true;
+      const url = pageUrl(g);
+      url.search = "";
+      const done = ok => {
+        share.textContent = ok ? "✓ Copied" : url.href;
+        setTimeout(() => { share.textContent = "🔗 Copy link"; }, 1800);
+      };
+      (navigator.clipboard ? navigator.clipboard.writeText(url.href) : Promise.reject())
+        .then(() => done(true), () => done(false));
+      writeUrl();
+    });
+    ui.dLinks.append(share);
     const w = el("a", "", "Full write-up");
     w.href = `view.html?md=${ev.file}#${g.anchor}`;
     ui.dLinks.append(w);
@@ -402,31 +423,43 @@
   }
 
   // ---- URL ---------------------------------------------------------------
+  // Every festival and game has a real page (fest/<event>/<game>/) with its
+  // own link-preview tags, so the address bar always holds a shareable link.
+  const ROOT = document.baseURI;     // pinned to the site root by index.html
+  let picked = false;                // a game was chosen, not just defaulted
+
+  function pageUrl(g) {
+    const tab = state.tabs[state.tab];
+    if (g && picked) {
+      const u = new URL(`fest/${g.event.slug}/${g.slug}/`, ROOT);
+      if (tab.id === "all") u.search = "?all";
+      return u;
+    }
+    return new URL(tab.event ? `fest/${tab.event.slug}/` : "./", ROOT);
+  }
+
   let urlTimer;
   function writeUrl() {
     clearTimeout(urlTimer);
     urlTimer = setTimeout(() => {
-      const g = state.view[state.gi];
-      const url = new URL(location.href);
-      const tab = state.tabs[state.tab];
-      tab.id === "all" ? url.searchParams.delete("m") : url.searchParams.set("m", tab.id);
-      if (g && state.gi > 0) {
-        url.searchParams.set("g", g.anchor);
-        if (tab.id === "all") url.searchParams.set("e", g.event.id); else url.searchParams.delete("e");
-      } else {
-        url.searchParams.delete("g");
-        url.searchParams.delete("e");
-      }
+      const url = pageUrl(state.view[state.gi]);
+      if (url.href === location.href) return;
       try { history.replaceState(null, "", url); } catch (e) { /* file:// */ }
     }, 200);
   }
 
   function readUrl() {
+    // Page attributes (share pages), or the older ?m=&g= query links.
     const p = new URLSearchParams(location.search);
-    const ti = Math.max(0, state.tabs.findIndex(t => t.id === p.get("m")));
-    const anchor = p.get("g");
-    const eid = p.get("e") || p.get("m");
-    const game = anchor && state.tabs[ti].games.find(g => g.anchor === anchor && (!eid || g.event.id === eid));
+    const attrs = document.documentElement.dataset;
+    const eventId = attrs.event || p.get("e") || p.get("m");
+    const gameKey = attrs.game || p.get("g");
+    const wantAll = p.has("all") || (!attrs.event && !p.get("m"));
+    let ti = state.tabs.findIndex(t => t.id === (wantAll ? "all" : eventId));
+    if (ti < 0) ti = 0;
+    const game = gameKey && state.tabs[ti].games.find(g =>
+      (g.slug === gameKey || g.anchor === gameKey) && (!eventId || g.event.id === eventId));
+    if (game) picked = true;
     return { ti, game };
   }
 
@@ -439,18 +472,18 @@
 
     if (inSearch) {
       if (key === "Escape") { ui.search.value = ""; onSearch(); ui.search.blur(); e.preventDefault(); }
-      else if (key === "ArrowDown") { e.preventDefault(); selectGame(state.gi + 1); }
-      else if (key === "ArrowUp") { e.preventDefault(); selectGame(state.gi - 1); }
+      else if (key === "ArrowDown") { e.preventDefault(); chooseGame(state.gi + 1); }
+      else if (key === "ArrowUp") { e.preventDefault(); chooseGame(state.gi - 1); }
       else if (key === "Enter") { e.preventDefault(); ui.search.blur(); }
       return;
     }
     if (document.activeElement && document.activeElement.tagName === "INPUT") return;
 
     const act = {
-      ArrowDown: () => selectGame(state.gi + 1), s: () => selectGame(state.gi + 1), j: () => selectGame(state.gi + 1),
-      ArrowUp: () => selectGame(state.gi - 1), w: () => selectGame(state.gi - 1), k: () => selectGame(state.gi - 1),
-      Home: () => selectGame(0), End: () => selectGame(state.view.length - 1),
-      PageDown: () => selectGame(state.gi + 8), PageUp: () => selectGame(state.gi - 8),
+      ArrowDown: () => chooseGame(state.gi + 1), s: () => chooseGame(state.gi + 1), j: () => chooseGame(state.gi + 1),
+      ArrowUp: () => chooseGame(state.gi - 1), w: () => chooseGame(state.gi - 1), k: () => chooseGame(state.gi - 1),
+      Home: () => chooseGame(0), End: () => chooseGame(state.view.length - 1),
+      PageDown: () => chooseGame(state.gi + 8), PageUp: () => chooseGame(state.gi - 8),
       ArrowRight: () => selectShot(state.si + 1), d: () => selectShot(state.si + 1), l: () => selectShot(state.si + 1),
       ArrowLeft: () => selectShot(state.si - 1), a: () => selectShot(state.si - 1), h: () => selectShot(state.si - 1),
       "]": () => selectTab(state.tab + 1), e: () => selectTab(state.tab + 1),

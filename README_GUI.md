@@ -46,13 +46,18 @@ install. Drag-drop of screenshots needs the optional `tkinterdnd2`; the
 ## Website (GitHub Pages)
 
 - `index.html` — single-screen browser: pick a festival, hover or arrow through
-  games, screenshots and notes in one view. Static; it reads `site/data.json`.
-  Code in `site/app.js` and `site/app.css`.
+  games, screenshots and notes in one view. It reads `site/data.json`. Code in
+  `site/app.js` and `site/app.css`; page shell in `site/app.template.html`.
+- `fest/<festival>/` and `fest/<festival>/<game>/` — the same app with its own
+  link-preview tags and a generated `og.jpg`, so links pasted into Discord etc.
+  show the festival or game. The address bar always holds one of these.
+  Built by `core/share.py`; images only redraw when their inputs change.
 - `classic.html` — the earlier card layout (backup), generated from
   `site/classic.template.html` + `site/style.css`.
 - `view.html?md=<file>` — full write-up for one month, rendered in the browser.
 
-The GUI rebuilds `site/data.json`, `classic.html` and `README.md` on startup and
+The GUI rebuilds `site/data.json`, `index.html`, `fest/`, `classic.html` and
+`README.md` on startup and
 after every save, so stats stay current. To rebuild by hand:
 `python -m core.config`. Logic is in `core/site.py`.
 

@@ -2,6 +2,7 @@
  "events": [
   {
    "id": "2026_June",
+   "slug": "2026-june",
    "file": "2026_June.md",
    "label": "June 2026",
    "short": "Jun 2026",
@@ -11,6 +12,7 @@
     {
      "title": "4x4 in a Furniture Store",
      "anchor": "4x4-in-a-furniture-store",
+     "slug": "4x4-in-a-furniture-store",
      "minutes": 157,
      "time": "157 minutes",
      "buy": "Yes",
@@ -50,6 +52,7 @@
     {
      "title": "Parasite Mutant",
      "anchor": "parasite-mutant",
+     "slug": "parasite-mutant",
      "minutes": 78,
      "time": "78 minutes",
      "buy": "Yes",
@@ -105,6 +108,7 @@
     {
      "title": "XenoFeels",
      "anchor": "xenofeels",
+     "slug": "xenofeels",
      "minutes": 60,
      "time": "60 minutes",
      "buy": "Yes",
@@ -200,6 +204,7 @@
     {
      "title": "PRAGMATA SKETCHBOOK - DEMO",
      "anchor": "pragmata-sketchbook---demo",
+     "slug": "pragmata-sketchbook-demo",
      "minutes": 41,
      "time": "41 minutes",
      "buy": "Yes",
@@ -255,6 +260,7 @@
     {
      "title": "Truck-kun is Supporting Me from Another World?!",
      "anchor": "truck-kun-is-supporting-me-from-another-world?!",
+     "slug": "truck-kun-is-supporting-me-from-another-world",
      "minutes": 33,
      "time": "33 minutes",
      "buy": "Maybe",
@@ -310,6 +316,7 @@
     {
      "title": "Cozy Grove 2",
      "anchor": "cozy-grove-2",
+     "slug": "cozy-grove-2",
      "minutes": 31,
      "time": "31 minutes",
      "buy": "Yes",
@@ -333,6 +340,7 @@
     {
      "title": "Unending Aqua",
      "anchor": "unending-aqua",
+     "slug": "unending-aqua",
      "minutes": 30,
      "time": "30 minutes",
      "buy": "No",
@@ -388,6 +396,7 @@
     {
      "title": "over the hill",
      "anchor": "over-the-hill",
+     "slug": "over-the-hill",
      "minutes": 26,
      "time": "26 minutes",
      "buy": "",
@@ -443,6 +452,7 @@
     {
      "title": "The Door at the End of the Hall",
      "anchor": "the-door-at-the-end-of-the-hall",
+     "slug": "the-door-at-the-end-of-the-hall",
      "minutes": 23,
      "time": "23 minutes",
      "buy": "Yes",
@@ -494,6 +504,7 @@
     {
      "title": "VHOLUME",
      "anchor": "vholume",
+     "slug": "vholume",
      "minutes": 14,
      "time": "14 minutes",
      "buy": "Yes",
@@ -549,6 +560,7 @@
     {
      "title": "STUNTBOOST",
      "anchor": "stuntboost",
+     "slug": "stuntboost",
      "minutes": 13,
      "time": "13 minutes",
      "buy": "Maybe",
@@ -597,6 +609,7 @@
   },
   {
    "id": "2025_Dec",
+   "slug": "2025-dec",
    "file": "2025_Dec.md",
    "label": "December 2025",
    "short": "Dec 2025",
@@ -606,6 +619,7 @@
     {
      "title": "Ardenfall",
      "anchor": "ardenfall",
+     "slug": "ardenfall",
      "minutes": 108,
      "time": "1.8 hours",
      "buy": "",
@@ -669,6 +683,7 @@
     {
      "title": "Queens Domain",
      "anchor": "queens-domain",
+     "slug": "queens-domain",
      "minutes": 45,
      "time": "45 minutes",
      "buy": "",
@@ -729,6 +744,7 @@
   },
   {
    "id": "2025_October",
+   "slug": "2025-october",
    "file": "2025_October.md",
    "label": "October 2025",
    "short": "Oct 2025",
@@ -738,6 +754,7 @@
     {
      "title": "Demon Tides Demo",
      "anchor": "demon-tides-demo",
+     "slug": "demon-tides-demo",
      "minutes": 112,
      "time": "112 minutes",
      "buy": "YES",
@@ -809,6 +826,7 @@
     {
      "title": "Beyond the Doors",
      "anchor": "beyond-the-doors",
+     "slug": "beyond-the-doors",
      "minutes": 89,
      "time": "89 minutes",
      "buy": "so-so",
@@ -864,6 +882,7 @@
     {
      "title": "The Sance of Blake Manor Demo",
      "anchor": "the-sance-of-blake-manor-demo",
+     "slug": "the-sance-of-blake-manor-demo",
      "minutes": 83,
      "time": "83 minutes",
      "buy": "YES",
@@ -943,6 +962,7 @@
     {
      "title": "Final Sentence Demo",
      "anchor": "final-sentence-demo",
+     "slug": "final-sentence-demo",
      "minutes": 77,
      "time": "77 minutes",
      "buy": "",
@@ -978,6 +998,7 @@
     {
      "title": "Lorns Lure",
      "anchor": "lorns-lure",
+     "slug": "lorns-lure",
      "minutes": 51,
      "time": "51 minutes",
      "buy": "Yes",
@@ -1069,6 +1090,7 @@
     {
      "title": "Odd Town",
      "anchor": "odd-town",
+     "slug": "odd-town",
      "minutes": 48,
      "time": "48 minutes",
      "buy": "so-so",
@@ -1124,6 +1146,7 @@
     {
      "title": "Skate Story",
      "anchor": "skate-story",
+     "slug": "skate-story",
      "minutes": 48,
      "time": "48 minutes",
      "buy": "YES",
@@ -1239,6 +1262,7 @@
     {
      "title": "No Players Online",
      "anchor": "no-players-online",
+     "slug": "no-players-online",
      "minutes": 47,
      "time": "47 minutes",
      "buy": "",
@@ -1294,6 +1318,7 @@
     {
      "title": "Heaven Does Not Respond",
      "anchor": "heaven-does-not-respond",
+     "slug": "heaven-does-not-respond",
      "minutes": 41,
      "time": "41 minutes",
      "buy": "",
@@ -1381,6 +1406,7 @@
     {
      "title": "Homura Hime",
      "anchor": "homura-hime",
+     "slug": "homura-hime",
      "minutes": 37,
      "time": "37 minutes",
      "buy": "Yes",
@@ -1456,6 +1482,7 @@
     {
      "title": "House of Necrosis Demo",
      "anchor": "house-of-necrosis-demo",
+     "slug": "house-of-necrosis-demo",
      "minutes": 36,
      "time": "36 minutes",
      "buy": "Yes-leaning",
@@ -1527,6 +1554,7 @@
     {
      "title": "Mr Sleepy Man",
      "anchor": "mr-sleepy-man",
+     "slug": "mr-sleepy-man",
      "minutes": 34,
      "time": "34 minutes",
      "buy": "",
@@ -1574,6 +1602,7 @@
     {
      "title": "MOTORSLICE",
      "anchor": "motorslice",
+     "slug": "motorslice",
      "minutes": 33,
      "time": "33 minutes",
      "buy": "YES",
@@ -1629,6 +1658,7 @@
     {
      "title": "Exo Rally Championship",
      "anchor": "exo-rally-championship",
+     "slug": "exo-rally-championship",
      "minutes": 32,
      "time": "32 minutes",
      "buy": "",
@@ -1676,6 +1706,7 @@
     {
      "title": "Neon Divide",
      "anchor": "neon-divide",
+     "slug": "neon-divide",
      "minutes": 31,
      "time": "31 minutes",
      "buy": "No",
@@ -1759,6 +1790,7 @@
     {
      "title": "REANIMAL",
      "anchor": "reanimal",
+     "slug": "reanimal",
      "minutes": 30,
      "time": "30 minutes",
      "buy": "Yes",
@@ -1806,6 +1838,7 @@
     {
      "title": "Painkiller",
      "anchor": "painkiller",
+     "slug": "painkiller",
      "minutes": 27,
      "time": "27 minutes",
      "buy": "",
@@ -1841,6 +1874,7 @@
     {
      "title": "Primal Echo Demo",
      "anchor": "primal-echo-demo",
+     "slug": "primal-echo-demo",
      "minutes": 26,
      "time": "26 minutes",
      "buy": "",
@@ -1888,6 +1922,7 @@
     {
      "title": "HELLMART Demo",
      "anchor": "hellmart-demo",
+     "slug": "hellmart-demo",
      "minutes": 21,
      "time": "21 minutes",
      "buy": "",
@@ -1931,6 +1966,7 @@
     {
      "title": "Crisol Theater of Idols Demo",
      "anchor": "crisol-theater-of-idols-demo",
+     "slug": "crisol-theater-of-idols-demo",
      "minutes": 19,
      "time": "19 minutes",
      "buy": "",
@@ -1982,6 +2018,7 @@
     {
      "title": "FUNKYHEART",
      "anchor": "funkyheart",
+     "slug": "funkyheart",
      "minutes": 16,
      "time": "16 minutes",
      "buy": "",
@@ -2037,6 +2074,7 @@
     {
      "title": "Long Drive North: Co-Op RV Simulator Demo",
      "anchor": "long-drive-north-co-op-rv-simulator-demo",
+     "slug": "long-drive-north-co-op-rv-simulator-demo",
      "minutes": 15,
      "time": "15 minutes",
      "buy": "",
@@ -2092,6 +2130,7 @@
     {
      "title": "Vital Shell Demo Disc",
      "anchor": "vital-shell-demo-disc",
+     "slug": "vital-shell-demo-disc",
      "minutes": 13,
      "time": "13 minutes",
      "buy": "",
@@ -2147,6 +2186,7 @@
     {
      "title": "Spilled",
      "anchor": "spilled",
+     "slug": "spilled",
      "minutes": 12,
      "time": "12 minutes",
      "buy": "",
@@ -2178,6 +2218,7 @@
     {
      "title": "Carnival Hunt",
      "anchor": "carnival-hunt",
+     "slug": "carnival-hunt",
      "minutes": 11,
      "time": "11 minutes",
      "buy": "",
@@ -2205,6 +2246,7 @@
     {
      "title": "Megabonk",
      "anchor": "megabonk",
+     "slug": "megabonk",
      "minutes": 10,
      "time": "10 minutes",
      "buy": "",
@@ -2256,6 +2298,7 @@
     {
      "title": "ROLLA",
      "anchor": "rolla",
+     "slug": "rolla",
      "minutes": 6,
      "time": "6 minutes",
      "buy": "No",
@@ -2304,6 +2347,7 @@
   },
   {
    "id": "2025_June",
+   "slug": "2025-june",
    "file": "2025_June.md",
    "label": "June 2025",
    "short": "Jun 2025",
@@ -2313,6 +2357,7 @@
     {
      "title": "Stellar Blade Demo",
      "anchor": "stellar-blade-demo",
+     "slug": "stellar-blade-demo",
      "minutes": 78,
      "time": "78 minutes",
      "buy": "",
@@ -2356,6 +2401,7 @@
     {
      "title": "Mina the Hollower Demo",
      "anchor": "mina-the-hollower-demo",
+     "slug": "mina-the-hollower-demo",
      "minutes": 46,
      "time": "46 minutes",
      "buy": "",
@@ -2411,6 +2457,7 @@
     {
      "title": "Dispatch Demo",
      "anchor": "dispatch-demo",
+     "slug": "dispatch-demo",
      "minutes": 30,
      "time": "30 minutes",
      "buy": "",
@@ -2467,6 +2514,7 @@
   },
   {
    "id": "2025_Feb",
+   "slug": "2025-feb",
    "file": "2025_Feb.md",
    "label": "February 2025",
    "short": "Feb 2025",
@@ -2476,6 +2524,7 @@
     {
      "title": "Lost in Random The Eternal Die Demo",
      "anchor": "lost-in-random-the-eternal-die-demo",
+     "slug": "lost-in-random-the-eternal-die-demo",
      "minutes": 45,
      "time": "45 minutes",
      "buy": "likely",
@@ -2523,6 +2572,7 @@
     {
      "title": "Is This Seat Taken",
      "anchor": "is-this-seat-taken",
+     "slug": "is-this-seat-taken",
      "minutes": 19,
      "time": "19 minutes",
      "buy": "",
@@ -2570,6 +2620,7 @@
     {
      "title": "Hopeless Sea",
      "anchor": "hopeless-sea",
+     "slug": "hopeless-sea",
      "minutes": 5,
      "time": "5 minutes",
      "buy": "",
@@ -2594,6 +2645,7 @@
   },
   {
    "id": "2024_October",
+   "slug": "2024-october",
    "file": "2024_October.md",
    "label": "October 2024",
    "short": "Oct 2024",
@@ -2603,6 +2655,7 @@
     {
      "title": "AI LIMIT",
      "anchor": "ai-limit",
+     "slug": "ai-limit",
      "minutes": 100,
      "time": "100 minutes",
      "buy": "Likley",
@@ -2666,6 +2719,7 @@
     {
      "title": "Orbos Exodus",
      "anchor": "orbos-exodus",
+     "slug": "orbos-exodus",
      "minutes": 64,
      "time": "64 minutes",
      "buy": "",
@@ -2741,6 +2795,7 @@
     {
      "title": "Knights in Tight Spaces Demo",
      "anchor": "knights-in-tight-spaces-demo",
+     "slug": "knights-in-tight-spaces-demo",
      "minutes": 46,
      "time": "46 minutes",
      "buy": "YES",
@@ -2776,6 +2831,7 @@
     {
      "title": "Hail to the Rainbow Demo",
      "anchor": "hail-to-the-rainbow-demo",
+     "slug": "hail-to-the-rainbow-demo",
      "minutes": 39,
      "time": "39 minutes",
      "buy": "",
@@ -2831,6 +2887,7 @@
     {
      "title": "Fear The Timeloop Demo",
      "anchor": "fear-the-timeloop-demo",
+     "slug": "fear-the-timeloop-demo",
      "minutes": 39,
      "time": "39 minutes",
      "buy": "",
@@ -2882,6 +2939,7 @@
     {
      "title": "Massacre at the Mirage",
      "anchor": "massacre-at-the-mirage",
+     "slug": "massacre-at-the-mirage",
      "minutes": 38,
      "time": "38 minutes",
      "buy": "",
@@ -2937,6 +2995,7 @@
     {
      "title": "The Precinct Demo",
      "anchor": "the-precinct-demo",
+     "slug": "the-precinct-demo",
      "minutes": 37,
      "time": "37 minutes",
      "buy": "",
@@ -2988,6 +3047,7 @@
     {
      "title": "Keep Driving",
      "anchor": "keep-driving",
+     "slug": "keep-driving",
      "minutes": 37,
      "time": "37 minutes",
      "buy": "",
@@ -3039,6 +3099,7 @@
     {
      "title": "Metal Bringer",
      "anchor": "metal-bringer",
+     "slug": "metal-bringer",
      "minutes": 35,
      "time": "35 minutes",
      "buy": "Yes",
@@ -3090,6 +3151,7 @@
     {
      "title": "Carnival Massacre",
      "anchor": "carnival-massacre",
+     "slug": "carnival-massacre",
      "minutes": 27,
      "time": "27 minutes",
      "buy": "",
@@ -3145,6 +3207,7 @@
     {
      "title": "Erenshor",
      "anchor": "erenshor",
+     "slug": "erenshor",
      "minutes": 26,
      "time": "26 minutes",
      "buy": "",
@@ -3188,6 +3251,7 @@
     {
      "title": "Is this Game Trying to Kill Me",
      "anchor": "is-this-game-trying-to-kill-me",
+     "slug": "is-this-game-trying-to-kill-me",
      "minutes": 25,
      "time": "25 minutes",
      "buy": "",
@@ -3231,6 +3295,7 @@
     {
      "title": "Abaddons Veil",
      "anchor": "abaddons-veil",
+     "slug": "abaddons-veil",
      "minutes": 23,
      "time": "23 minutes",
      "buy": "",
@@ -3266,6 +3331,7 @@
     {
      "title": "CLONY",
      "anchor": "clony",
+     "slug": "clony",
      "minutes": 21,
      "time": "21 minutes",
      "buy": "",
@@ -3297,6 +3363,7 @@
     {
      "title": "ROGUE FLIGHT",
      "anchor": "rogue-flight",
+     "slug": "rogue-flight",
      "minutes": 20,
      "time": "20 minutes",
      "buy": "Yes",
@@ -3352,6 +3419,7 @@
     {
      "title": "Doom Survivors",
      "anchor": "doom-survivors",
+     "slug": "doom-survivors",
      "minutes": 19,
      "time": "19 minutes",
      "buy": "",
@@ -3403,6 +3471,7 @@
     {
      "title": "Secret Agent Wizard Boy and the International Crime Syndicate Demo",
      "anchor": "secret-agent-wizard-boy-and-the-international-crime-syndicate-demo",
+     "slug": "secret-agent-wizard-boy-and-the-international-crime-syndicate-demo",
      "minutes": 14,
      "time": "14 minutes",
      "buy": "",
@@ -3458,6 +3527,7 @@
     {
      "title": "Secret Agent No 6",
      "anchor": "secret-agent-no-6",
+     "slug": "secret-agent-no-6",
      "minutes": 10,
      "time": "10 minutes",
      "buy": "",
@@ -3489,6 +3559,7 @@
     {
      "title": "Turbo Dismount 2",
      "anchor": "turbo-dismount-2",
+     "slug": "turbo-dismount-2",
      "minutes": 10,
      "time": "10 minutes",
      "buy": "",
@@ -3544,6 +3615,7 @@
     {
      "title": "PLUG IT IN",
      "anchor": "plug-it-in",
+     "slug": "plug-it-in",
      "minutes": 9,
      "time": "9 minutes",
      "buy": "",
@@ -3587,6 +3659,7 @@
     {
      "title": "Splintered",
      "anchor": "splintered",
+     "slug": "splintered",
      "minutes": 8,
      "time": "8 minutes",
      "buy": "",
@@ -3626,6 +3699,7 @@
     {
      "title": "World of Unlit",
      "anchor": "world-of-unlit",
+     "slug": "world-of-unlit",
      "minutes": 7,
      "time": "7 minutes",
      "buy": "",
@@ -3670,6 +3744,7 @@
   },
   {
    "id": "2024_June",
+   "slug": "2024-june",
    "file": "2024_June.md",
    "label": "June 2024",
    "short": "Jun 2024",
@@ -3679,6 +3754,7 @@
     {
      "title": "Demonschool",
      "anchor": "demonschool",
+     "slug": "demonschool",
      "minutes": 180,
      "time": "3 hours",
      "buy": "Yes",
@@ -3742,6 +3818,7 @@
     {
      "title": "Closer the Distance",
      "anchor": "closer-the-distance",
+     "slug": "closer-the-distance",
      "minutes": 168,
      "time": "2.8 hours",
      "buy": "Yes",
@@ -3797,6 +3874,7 @@
     {
      "title": "FACEMINER",
      "anchor": "faceminer",
+     "slug": "faceminer",
      "minutes": 115,
      "time": "115 minutes",
      "buy": "Yes",
@@ -3832,6 +3910,7 @@
     {
      "title": "The Alters",
      "anchor": "the-alters",
+     "slug": "the-alters",
      "minutes": 108,
      "time": "108 minutes",
      "buy": "Yes",
@@ -3903,6 +3982,7 @@
     {
      "title": "Tactical Breach Wizards",
      "anchor": "tactical-breach-wizards",
+     "slug": "tactical-breach-wizards",
      "minutes": 81,
      "time": "81 minutes",
      "buy": "Yes",
@@ -3966,6 +4046,7 @@
     {
      "title": "Uncle Chops Rocket Shop",
      "anchor": "uncle-chops-rocket-shop",
+     "slug": "uncle-chops-rocket-shop",
      "minutes": 71,
      "time": "71 minutes",
      "buy": "Yes",
@@ -4021,6 +4102,7 @@
     {
      "title": "Sky Oceans",
      "anchor": "sky-oceans-wings-for-hire",
+     "slug": "sky-oceans",
      "minutes": 63,
      "time": "63 minutes",
      "buy": "Yes",
@@ -4084,6 +4166,7 @@
     {
      "title": "Grunn",
      "anchor": "grunn",
+     "slug": "grunn",
      "minutes": 52,
      "time": "52 minutes",
      "buy": "Yes",
@@ -4131,6 +4214,7 @@
     {
      "title": "Dungeons of Hinterberg",
      "anchor": "dungeons-of-hinterberg",
+     "slug": "dungeons-of-hinterberg",
      "minutes": 46,
      "time": "46 minutes",
      "buy": "Yes",
@@ -4174,6 +4258,7 @@
     {
      "title": "Moon Mystery",
      "anchor": "moon-mystery",
+     "slug": "moon-mystery",
      "minutes": 46,
      "time": "46 minutes",
      "buy": "",
@@ -4229,6 +4314,7 @@
     {
      "title": "Caravan SandWitch",
      "anchor": "caravan-sandwitch",
+     "slug": "caravan-sandwitch",
      "minutes": 45,
      "time": "45 minutes",
      "buy": "Yes",
@@ -4272,6 +4358,7 @@
     {
      "title": "Blue Prince",
      "anchor": "blue-prince",
+     "slug": "blue-prince",
      "minutes": 45,
      "time": "45 minutes",
      "buy": "Yes",
@@ -4327,6 +4414,7 @@
     {
      "title": "SULFUR",
      "anchor": "sulfur",
+     "slug": "sulfur",
      "minutes": 43,
      "time": "43 minutes",
      "buy": "Yes",
@@ -4382,6 +4470,7 @@
     {
      "title": "CATO",
      "anchor": "cato",
+     "slug": "cato",
      "minutes": 41,
      "time": "41 minutes",
      "buy": "",
@@ -4413,6 +4502,7 @@
     {
      "title": "REKA",
      "anchor": "reka",
+     "slug": "reka",
      "minutes": 38,
      "time": "38+ minutes",
      "buy": "Yes",
@@ -4464,6 +4554,7 @@
     {
      "title": "Arranger A RolePuzzling Adventure",
      "anchor": "arranger",
+     "slug": "arranger-a-rolepuzzling-adventure",
      "minutes": 38,
      "time": "38 minutes",
      "buy": "Yes",
@@ -4503,6 +4594,7 @@
     {
      "title": "Goblin Cleanup",
      "anchor": "goblin-cleanup",
+     "slug": "goblin-cleanup",
      "minutes": 36,
      "time": "36 minutes",
      "buy": "",
@@ -4542,6 +4634,7 @@
     {
      "title": "Just Crow Things",
      "anchor": "just-crow-things",
+     "slug": "just-crow-things",
      "minutes": 35,
      "time": "35 minutes",
      "buy": "",
@@ -4573,6 +4666,7 @@
     {
      "title": "Once Human",
      "anchor": "once-human",
+     "slug": "once-human",
      "minutes": 33,
      "time": "33 minutes",
      "buy": "",
@@ -4628,6 +4722,7 @@
     {
      "title": "Beyond Galaxyland",
      "anchor": "beyond-galaxyland",
+     "slug": "beyond-galaxyland",
      "minutes": 31,
      "time": "31 minutes",
      "buy": "Yes",
@@ -4679,6 +4774,7 @@
     {
      "title": "Mind Over Magnet",
      "anchor": "mind-over-magnet",
+     "slug": "mind-over-magnet",
      "minutes": 30,
      "time": "30 minutes",
      "buy": "",
@@ -4714,6 +4810,7 @@
     {
      "title": "SCHiM",
      "anchor": "schim",
+     "slug": "schim",
      "minutes": 26,
      "time": "26 minutes",
      "buy": "",
@@ -4753,6 +4850,7 @@
     {
      "title": "The Operator",
      "anchor": "the-operator",
+     "slug": "the-operator",
      "minutes": 20,
      "time": "20 minutes",
      "buy": "Yes",
@@ -4800,6 +4898,7 @@
     {
      "title": "Psychroma",
      "anchor": "psychroma",
+     "slug": "psychroma",
      "minutes": 18,
      "time": "18 minutes",
      "buy": "Yes",
@@ -4851,6 +4950,7 @@
     {
      "title": "Security Control",
      "anchor": "security-control",
+     "slug": "security-control",
      "minutes": 17,
      "time": "17 minutes",
      "buy": "",
@@ -4882,6 +4982,7 @@
     {
      "title": "Thank Goodness You're Here",
      "anchor": "thank-goodness-youre-here",
+     "slug": "thank-goodness-youre-here",
      "minutes": 15,
      "time": "15 minutes",
      "buy": "",
@@ -4941,6 +5042,7 @@
     {
      "title": "Office Fight",
      "anchor": "office-fight",
+     "slug": "office-fight",
      "minutes": 14,
      "time": "14 minutes",
      "buy": "",
@@ -4988,6 +5090,7 @@
     {
      "title": "Enotria The Last Song",
      "anchor": "enotria-the-last-song",
+     "slug": "enotria-the-last-song",
      "minutes": 13,
      "time": "13 minutes",
      "buy": "",
@@ -5019,6 +5122,7 @@
     {
      "title": "Pools",
      "anchor": "pools",
+     "slug": "pools",
      "minutes": 10,
      "time": "10 minutes",
      "buy": "",
@@ -5038,6 +5142,7 @@
     {
      "title": "One Btn Bosses",
      "anchor": "one-btn-bosses",
+     "slug": "one-btn-bosses",
      "minutes": 15,
      "time": "15 minutes",
      "buy": "",
@@ -5077,6 +5182,7 @@
     {
      "title": "Happy Birthday",
      "anchor": "happy-birthday",
+     "slug": "happy-birthday",
      "minutes": 5,
      "time": "5 minutes",
      "buy": "",
@@ -5116,6 +5222,7 @@
     {
      "title": "Kill Knight",
      "anchor": "kill-knight",
+     "slug": "kill-knight",
      "minutes": 5,
      "time": "5 minutes",
      "buy": "",
@@ -5140,6 +5247,7 @@
   },
   {
    "id": "2024_Feb",
+   "slug": "2024-feb",
    "file": "2024_Feb.md",
    "label": "February 2024",
    "short": "Feb 2024",
@@ -5149,6 +5257,7 @@
     {
      "title": "Abiotic Factor",
      "anchor": "abiotic-factor",
+     "slug": "abiotic-factor",
      "minutes": 240,
      "time": "4 hours",
      "buy": "Yes",
@@ -5196,6 +5305,7 @@
     {
      "title": "nullptr",
      "anchor": "nullptr",
+     "slug": "nullptr",
      "minutes": 150,
      "time": "2.5 hours",
      "buy": "Yes",
@@ -5239,6 +5349,7 @@
     {
      "title": "Pacific Drive: Demo",
      "anchor": "pacific-drive",
+     "slug": "pacific-drive-demo",
      "minutes": 144,
      "time": "2.4 hours",
      "buy": "Yes",
@@ -5286,6 +5397,7 @@
     {
      "title": "Harold Halibut Demo",
      "anchor": "harold-halibut",
+     "slug": "harold-halibut-demo",
      "minutes": 126,
      "time": "2.1 hours",
      "buy": "Yes",
@@ -5333,6 +5445,7 @@
     {
      "title": "Breachway Demo",
      "anchor": "breachway",
+     "slug": "breachway-demo",
      "minutes": 116,
      "time": "116 minutes",
      "buy": "Yes",
@@ -5364,6 +5477,7 @@
     {
      "title": "Until Then Demo",
      "anchor": "until-then",
+     "slug": "until-then-demo",
      "minutes": 102,
      "time": "102 minutes",
      "buy": "Yes",
@@ -5419,6 +5533,7 @@
     {
      "title": "Tokyo Psychodemic Demo",
      "anchor": "tokyo-psychodemic",
+     "slug": "tokyo-psychodemic-demo",
      "minutes": 63,
      "time": "63 minutes",
      "buy": "Yes",
@@ -5466,6 +5581,7 @@
     {
      "title": "The Good Life",
      "anchor": "the-good-life",
+     "slug": "the-good-life",
      "minutes": 60,
      "time": "60 minutes",
      "buy": "",
@@ -5529,6 +5645,7 @@
     {
      "title": "Kamikaze Lassplanes Demo",
      "anchor": "kamikaze-lassplanes",
+     "slug": "kamikaze-lassplanes-demo",
      "minutes": 60,
      "time": "60 minutes",
      "buy": "lol",
@@ -5580,6 +5697,7 @@
     {
      "title": "Beyond Hanwell Demo",
      "anchor": "beyond-hanwell",
+     "slug": "beyond-hanwell-demo",
      "minutes": 57,
      "time": "57 minutes",
      "buy": "",
@@ -5627,6 +5745,7 @@
     {
      "title": "Ultros",
      "anchor": "ultros",
+     "slug": "ultros",
      "minutes": 52,
      "time": "52 minutes",
      "buy": "",
@@ -5678,6 +5797,7 @@
     {
      "title": "Hollow Body",
      "anchor": "hollow-body",
+     "slug": "hollow-body",
      "minutes": 40,
      "time": "40 minutes",
      "buy": "Yes",
@@ -5745,6 +5865,7 @@
     {
      "title": "Star Trucker Demo",
      "anchor": "star-trucker",
+     "slug": "star-trucker-demo",
      "minutes": 39,
      "time": "39 minutes",
      "buy": "Yes",
@@ -5772,6 +5893,7 @@
     {
      "title": "Crow Country Demo",
      "anchor": "crow-country",
+     "slug": "crow-country-demo",
      "minutes": 38,
      "time": "38 minutes",
      "buy": "Yes",
@@ -5799,6 +5921,7 @@
     {
      "title": "Eclipsium Demo",
      "anchor": "eclipsium",
+     "slug": "eclipsium-demo",
      "minutes": 37,
      "time": "37 minutes",
      "buy": "Maybe",
@@ -5834,6 +5957,7 @@
     {
      "title": "Yohane the Parhelion Demo",
      "anchor": "yohane-the-parhelion",
+     "slug": "yohane-the-parhelion-demo",
      "minutes": 36,
      "time": "36 minutes",
      "buy": "Maybe",
@@ -5885,6 +6009,7 @@
     {
      "title": "The Land Beneath Us",
      "anchor": "the-land-beneath-us",
+     "slug": "the-land-beneath-us",
      "minutes": 35,
      "time": "35 minutes",
      "buy": "Yes",
@@ -5940,6 +6065,7 @@
     {
      "title": "Albatroz Demo",
      "anchor": "albatroz",
+     "slug": "albatroz-demo",
      "minutes": 35,
      "time": "35 minutes",
      "buy": "",
@@ -5975,6 +6101,7 @@
     {
      "title": "Mullet Madjack",
      "anchor": "mullet-madjack",
+     "slug": "mullet-madjack",
      "minutes": 30,
      "time": "30 minutes",
      "buy": "Yes",
@@ -6002,6 +6129,7 @@
     {
      "title": "Astral Party Demo",
      "anchor": "astral-party",
+     "slug": "astral-party-demo",
      "minutes": 30,
      "time": "30 minutes",
      "buy": "",
@@ -6041,6 +6169,7 @@
     {
      "title": "Mouthwashing Demo",
      "anchor": "mouthwashing",
+     "slug": "mouthwashing-demo",
      "minutes": 30,
      "time": "30 minutes",
      "buy": "Yes",
@@ -6084,6 +6213,7 @@
     {
      "title": "ANNO: Mutationem Demo",
      "anchor": "anno-mutationem-prologue",
+     "slug": "anno-mutationem-demo",
      "minutes": 29,
      "time": "29 minutes",
      "buy": "Own",
@@ -6135,6 +6265,7 @@
     {
      "title": "Chasmal Fear Demo",
      "anchor": "chasmal-fear",
+     "slug": "chasmal-fear-demo",
      "minutes": 27,
      "time": "27 minutes",
      "buy": "",
@@ -6162,6 +6293,7 @@
     {
      "title": "Soulmask",
      "anchor": "soulmask",
+     "slug": "soulmask",
      "minutes": 27,
      "time": "27 minutes",
      "buy": "",
@@ -6233,6 +6365,7 @@
     {
      "title": "Crypt Custodian Demo",
      "anchor": "crypt-custodian",
+     "slug": "crypt-custodian-demo",
      "minutes": 26,
      "time": "26 minutes",
      "buy": "",
@@ -6260,6 +6393,7 @@
     {
      "title": "Hellskate",
      "anchor": "hellskate",
+     "slug": "hellskate",
      "minutes": 25,
      "time": "25 minutes",
      "buy": "",
@@ -6311,6 +6445,7 @@
     {
      "title": "Monomyth Demo",
      "anchor": "monomyth",
+     "slug": "monomyth-demo",
      "minutes": 25,
      "time": "25 minutes",
      "buy": "",
@@ -6338,6 +6473,7 @@
     {
      "title": "Maniac",
      "anchor": "maniac",
+     "slug": "maniac",
      "minutes": 25,
      "time": "25 minutes",
      "buy": "",
@@ -6369,6 +6505,7 @@
     {
      "title": "Islands of Insight Demo",
      "anchor": "island-of-insights",
+     "slug": "islands-of-insight-demo",
      "minutes": 24,
      "time": "24 minutes",
      "buy": "",
@@ -6388,6 +6525,7 @@
     {
      "title": "ARTIFICIAL Demo",
      "anchor": "artificial",
+     "slug": "artificial-demo",
      "minutes": 24,
      "time": "24 minutes",
      "buy": "",
@@ -6411,6 +6549,7 @@
     {
      "title": "Pepper Grinder Demo",
      "anchor": "pepper-grinder",
+     "slug": "pepper-grinder-demo",
      "minutes": 24,
      "time": "24 minutes",
      "buy": "Yes",
@@ -6434,6 +6573,7 @@
     {
      "title": "Toastercide",
      "anchor": "toastercide",
+     "slug": "toastercide",
      "minutes": 24,
      "time": "24 minutes",
      "buy": "",
@@ -6461,6 +6601,7 @@
     {
      "title": "Balatro Demo",
      "anchor": "balatro",
+     "slug": "balatro-demo",
      "minutes": 23,
      "time": "23 minutes",
      "buy": "",
@@ -6480,6 +6621,7 @@
     {
      "title": "Tribes 3 Rivals",
      "anchor": "tribes-3-rivals",
+     "slug": "tribes-3-rivals",
      "minutes": 22,
      "time": "22 minutes",
      "buy": "Good",
@@ -6507,6 +6649,7 @@
     {
      "title": "Children of the Sun Demo",
      "anchor": "children-of-the-sun",
+     "slug": "children-of-the-sun-demo",
      "minutes": 19,
      "time": "19 minutes",
      "buy": "",
@@ -6546,6 +6689,7 @@
     {
      "title": "TerraTech Worlds Demo",
      "anchor": "terratech-worlds",
+     "slug": "terratech-worlds-demo",
      "minutes": 19,
      "time": "19 minutes",
      "buy": "",
@@ -6577,6 +6721,7 @@
     {
      "title": "Backrooms Demo",
      "anchor": "backrooms",
+     "slug": "backrooms-demo",
      "minutes": 17,
      "time": "17 minutes",
      "buy": "",
@@ -6596,6 +6741,7 @@
     {
      "title": "Realm of Ink",
      "anchor": "realm-of-ink",
+     "slug": "realm-of-ink",
      "minutes": 15,
      "time": "15 minutes",
      "buy": "",
@@ -6627,6 +6773,7 @@
     {
      "title": "Copycat Demo",
      "anchor": "copycat",
+     "slug": "copycat-demo",
      "minutes": 15,
      "time": "15 minutes",
      "buy": "",
@@ -6646,6 +6793,7 @@
     {
      "title": "Deviator Demo",
      "anchor": "deviator",
+     "slug": "deviator-demo",
      "minutes": 13,
      "time": "13 minutes",
      "buy": "",
@@ -6673,6 +6821,7 @@
     {
      "title": "Oriental Valley Demo",
      "anchor": "oriental-valley",
+     "slug": "oriental-valley-demo",
      "minutes": 12,
      "time": "12 minutes",
      "buy": "",
@@ -6708,6 +6857,7 @@
     {
      "title": "Spirit City Lofi",
      "anchor": "spirit-city-lofi-sessions",
+     "slug": "spirit-city-lofi",
      "minutes": 10,
      "time": "10 minutes",
      "buy": "Yes",
@@ -6759,6 +6909,7 @@
     {
      "title": "Lonely Space Demo",
      "anchor": "lonely-space",
+     "slug": "lonely-space-demo",
      "minutes": 10,
      "time": "10 minutes",
      "buy": "",
@@ -6790,6 +6941,7 @@
     {
      "title": "Duel Corp. Demo",
      "anchor": "duel-corp",
+     "slug": "duel-corp-demo",
      "minutes": 8,
      "time": "8 minutes",
      "buy": "",
@@ -6817,6 +6969,7 @@
     {
      "title": "Awake Astral Blade",
      "anchor": "awake-astral-blade",
+     "slug": "awake-astral-blade",
      "minutes": 7,
      "time": "7 minutes",
      "buy": "",
@@ -6836,6 +6989,7 @@
     {
      "title": "Emberbane",
      "anchor": "emberbane",
+     "slug": "emberbane",
      "minutes": 5,
      "time": "5 minutes",
      "buy": "",
@@ -6859,6 +7013,7 @@
     {
      "title": "SUMMERHOUSE Demo",
      "anchor": "summerhouse",
+     "slug": "summerhouse-demo",
      "minutes": 5,
      "time": "5 minutes",
      "buy": "",
@@ -6886,6 +7041,7 @@
     {
      "title": "OtherSide Demo",
      "anchor": "otherside-of-mist-and-mountain",
+     "slug": "otherside-demo",
      "minutes": 2,
      "time": "2 minutes",
      "buy": "",
@@ -6909,6 +7065,7 @@
     {
      "title": "Backpack Battles Demo",
      "anchor": "backpack-battles",
+     "slug": "backpack-battles-demo",
      "minutes": 2,
      "time": "2 minutes",
      "buy": "",
@@ -6929,6 +7086,7 @@
   },
   {
    "id": "2023",
+   "slug": "2023",
    "file": "2023.md",
    "label": "2023",
    "short": "2023",
@@ -6938,6 +7096,7 @@
     {
      "title": "Love, Ghostie",
      "anchor": "love-ghostie",
+     "slug": "love-ghostie",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -6965,6 +7124,7 @@
     {
      "title": "Fall of Porcupine",
      "anchor": "fall-of-porcupine",
+     "slug": "fall-of-porcupine",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -6984,6 +7144,7 @@
     {
      "title": "Moving Out 2",
      "anchor": "moving-out-2",
+     "slug": "moving-out-2",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7003,6 +7164,7 @@
     {
      "title": "A Little Golf Journey",
      "anchor": "a-little-golf-journey",
+     "slug": "a-little-golf-journey",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7022,6 +7184,7 @@
     {
      "title": "Yoku's Island Express",
      "anchor": "yokus-island-express",
+     "slug": "yokus-island-express",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7041,6 +7204,7 @@
     {
      "title": "Grimoir Groves",
      "anchor": "grimoir-groves",
+     "slug": "grimoir-groves",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7060,6 +7224,7 @@
     {
      "title": "Euro Truck Simulator 2 / American Truck Sim",
      "anchor": "euro-truck-simulator-2--american-truck-sim",
+     "slug": "euro-truck-simulator-2-american-truck-sim",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7079,6 +7244,7 @@
     {
      "title": "Talos Principle 2",
      "anchor": "talos-principle-2",
+     "slug": "talos-principle-2",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7098,6 +7264,7 @@
     {
      "title": "Empty Shell Prologue",
      "anchor": "empty-shell-prologue",
+     "slug": "empty-shell-prologue",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7117,6 +7284,7 @@
     {
      "title": "Laika",
      "anchor": "laika-",
+     "slug": "laika",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7136,6 +7304,7 @@
     {
      "title": "The Thaumaturge",
      "anchor": "the-thaumaturge",
+     "slug": "the-thaumaturge",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7159,6 +7328,7 @@
     {
      "title": "Deep Rock Galactic Survivor",
      "anchor": "deep-rock-galactic-survivor",
+     "slug": "deep-rock-galactic-survivor",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7178,6 +7348,7 @@
     {
      "title": "Star Ocean: The Second Story R",
      "anchor": "star-ocean-the-second-story-r",
+     "slug": "star-ocean-the-second-story-r",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7197,6 +7368,7 @@
     {
      "title": "ANOTHER CRAB'S TREASURE",
      "anchor": "another-crabs-treasure",
+     "slug": "another-crabs-treasure",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7216,6 +7388,7 @@
     {
      "title": "Jumplight Odyssey",
      "anchor": "jumplight-odyssey",
+     "slug": "jumplight-odyssey",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7243,6 +7416,7 @@
     {
      "title": "Alterium Shift",
      "anchor": "alterium-shift-",
+     "slug": "alterium-shift",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7262,6 +7436,7 @@
     {
      "title": "Reverse Collapse: Codename Bakery",
      "anchor": "reverse-collapse-codename-bakery",
+     "slug": "reverse-collapse-codename-bakery",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7289,6 +7464,7 @@
     {
      "title": "Wizard with a gun",
      "anchor": "wizard-with-a-gun",
+     "slug": "wizard-with-a-gun",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7308,6 +7484,7 @@
     {
      "title": "Viewfinder",
      "anchor": "viewfinder",
+     "slug": "viewfinder",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7322,6 +7499,7 @@
     {
      "title": "Alien Hominid Invasion",
      "anchor": "alien-hominid-invasion-",
+     "slug": "alien-hominid-invasion",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7336,6 +7514,7 @@
     {
      "title": "Sea of Stars",
      "anchor": "sea-of-stars",
+     "slug": "sea-of-stars",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7350,6 +7529,7 @@
     {
      "title": "Eternights",
      "anchor": "eternights",
+     "slug": "eternights",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7364,6 +7544,7 @@
     {
      "title": "Luto",
      "anchor": "luto",
+     "slug": "luto",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7378,6 +7559,7 @@
     {
      "title": "Worst Handyman",
      "anchor": "worst-handyman",
+     "slug": "worst-handyman",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7392,6 +7574,7 @@
     {
      "title": "Lies of P",
      "anchor": "lies-of-p",
+     "slug": "lies-of-p",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7406,6 +7589,7 @@
     {
      "title": "Alone in the Dark Prologue",
      "anchor": "alone-in-the-dark-prologue",
+     "slug": "alone-in-the-dark-prologue",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7420,6 +7604,7 @@
     {
      "title": "Resident Evil 4 (Remake)",
      "anchor": "resident-evil-4-remake",
+     "slug": "resident-evil-4-remake",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7439,6 +7624,7 @@
     {
      "title": "Fall of Porcupine",
      "anchor": "fall-of-porcupine",
+     "slug": "fall-of-porcupine-2",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7453,6 +7639,7 @@
     {
      "title": "Mineko's Night Market",
      "anchor": "minekos-night-market",
+     "slug": "minekos-night-market",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7467,6 +7654,7 @@
     {
      "title": "Radio The Universe",
      "anchor": "radio-the-universe",
+     "slug": "radio-the-universe",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7494,6 +7682,7 @@
     {
      "title": "Dungeons of Aether",
      "anchor": "dungeons-of-aether",
+     "slug": "dungeons-of-aether",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7508,6 +7697,7 @@
     {
      "title": "Dungeon Drafters",
      "anchor": "dungeon-drafters",
+     "slug": "dungeon-drafters",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7527,6 +7717,7 @@
     {
      "title": "AfterImage",
      "anchor": "afterimage",
+     "slug": "afterimage",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7546,6 +7737,7 @@
     {
      "title": "1000xRESIST",
      "anchor": "1000xresist",
+     "slug": "1000xresist",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7581,6 +7773,7 @@
     {
      "title": "Sons of Valhalla",
      "anchor": "sons-of-valhalla",
+     "slug": "sons-of-valhalla",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7600,6 +7793,7 @@
     {
      "title": "Shadows of Doubt",
      "anchor": "shadows-of-doubt",
+     "slug": "shadows-of-doubt",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7639,6 +7833,7 @@
     {
      "title": "Blasphemous",
      "anchor": "blasphemous",
+     "slug": "blasphemous",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7658,6 +7853,7 @@
     {
      "title": "Snow Plow Simulator",
      "anchor": "snow-plow-simulator-",
+     "slug": "snow-plow-simulator",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7685,6 +7881,7 @@
     {
      "title": "Void Train",
      "anchor": "void-train",
+     "slug": "void-train",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7712,6 +7909,7 @@
     {
      "title": "Suffer the Night",
      "anchor": "suffer-the-night",
+     "slug": "suffer-the-night",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7739,6 +7937,7 @@
     {
      "title": "Affogato",
      "anchor": "affogato",
+     "slug": "affogato",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7770,6 +7969,7 @@
     {
      "title": "Dragon Quest XI",
      "anchor": "dragon-quest-xi",
+     "slug": "dragon-quest-xi",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7784,6 +7984,7 @@
     {
      "title": "Desynced",
      "anchor": "desynced",
+     "slug": "desynced",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7811,6 +8012,7 @@
     {
      "title": "Wall World",
      "anchor": "wall-world",
+     "slug": "wall-world",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7838,6 +8040,7 @@
     {
      "title": "Cynthia: Hidden in the Moonshadow",
      "anchor": "cynthia-hidden-in-the-moonshadow-",
+     "slug": "cynthia-hidden-in-the-moonshadow",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7857,6 +8060,7 @@
     {
      "title": "Gripper",
      "anchor": "gripper-",
+     "slug": "gripper",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7880,6 +8084,7 @@
     {
      "title": "Meet your Maker",
      "anchor": "meet-your-maker-",
+     "slug": "meet-your-maker",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7894,6 +8099,7 @@
     {
      "title": "Grim Guardians Demon Purge",
      "anchor": "grim-guardians-demon-purge",
+     "slug": "grim-guardians-demon-purge",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7917,6 +8123,7 @@
     {
      "title": "Planet of Lana",
      "anchor": "planet-of-lana",
+     "slug": "planet-of-lana",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7936,6 +8143,7 @@
     {
      "title": "Dark and Darker (delisted!)",
      "anchor": "dark-and-darker-delisted",
+     "slug": "dark-and-darker-delisted",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7955,6 +8163,7 @@
     {
      "title": "Backpack Hero",
      "anchor": "backpack-hero",
+     "slug": "backpack-hero",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7974,6 +8183,7 @@
     {
      "title": "Sherlock Holmes - The Awakened",
      "anchor": "sherlock-holmes---the-awakened",
+     "slug": "sherlock-holmes-the-awakened",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -7993,6 +8203,7 @@
     {
      "title": "The Last Case of Benedict Fox",
      "anchor": "the-last-case-of-benedict-fox",
+     "slug": "the-last-case-of-benedict-fox",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8028,6 +8239,7 @@
     {
      "title": "Flame Keeper",
      "anchor": "flame-keeper-",
+     "slug": "flame-keeper",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8047,6 +8259,7 @@
     {
      "title": "Darkest Dungeon 2",
      "anchor": "darkest-dungeon-2",
+     "slug": "darkest-dungeon-2",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8082,6 +8295,7 @@
     {
      "title": "Death Relives",
      "anchor": "death-relives",
+     "slug": "death-relives",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8105,6 +8319,7 @@
     {
      "title": "Wandering Sword",
      "anchor": "wandering-sword-",
+     "slug": "wandering-sword",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8128,6 +8343,7 @@
     {
      "title": "DioField Chronicles",
      "anchor": "diofield-chronicles",
+     "slug": "diofield-chronicles",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8163,6 +8379,7 @@
     {
      "title": "Mob Factory",
      "anchor": "mob-factory",
+     "slug": "mob-factory",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8177,6 +8394,7 @@
     {
      "title": "SteamWorld Build",
      "anchor": "steamworld-build",
+     "slug": "steamworld-build",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8191,6 +8409,7 @@
     {
      "title": "Gator Game",
      "anchor": "gator-game",
+     "slug": "gator-game",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8205,6 +8424,7 @@
     {
      "title": "Void Scrappers",
      "anchor": "void-scrappers",
+     "slug": "void-scrappers",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8219,6 +8439,7 @@
     {
      "title": "Live a Live",
      "anchor": "live-a-live",
+     "slug": "live-a-live",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8233,6 +8454,7 @@
     {
      "title": "Monster Hunter Rise",
      "anchor": "monster-hunter-rise",
+     "slug": "monster-hunter-rise",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8247,6 +8469,7 @@
     {
      "title": "Soda Crisis",
      "anchor": "soda-crisis",
+     "slug": "soda-crisis",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8261,6 +8484,7 @@
     {
      "title": "Inscryption",
      "anchor": "inscryption",
+     "slug": "inscryption",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8275,6 +8499,7 @@
     {
      "title": "Tunic",
      "anchor": "tunic",
+     "slug": "tunic",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8289,6 +8514,7 @@
     {
      "title": "Crosscode",
      "anchor": "crosscode",
+     "slug": "crosscode",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8303,6 +8529,7 @@
     {
      "title": "Scarlet Nexus",
      "anchor": "scarlet-nexus",
+     "slug": "scarlet-nexus",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8317,6 +8544,7 @@
     {
      "title": "God Eater 3",
      "anchor": "god-eater-3",
+     "slug": "god-eater-3",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8344,6 +8572,7 @@
     {
      "title": "Balan Wonderworld",
      "anchor": "balan-wonderworld-",
+     "slug": "balan-wonderworld",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8358,6 +8587,7 @@
     {
      "title": "Triangle Strategy",
      "anchor": "triangle-strategy",
+     "slug": "triangle-strategy",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8372,6 +8602,7 @@
     {
      "title": "Harvestella",
      "anchor": "harvestella",
+     "slug": "harvestella",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8386,6 +8617,7 @@
     {
      "title": "Devolverland Expo",
      "anchor": "devolverland-expo",
+     "slug": "devolverland-expo",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8400,6 +8632,7 @@
     {
      "title": "Final Fantasy VII Remake",
      "anchor": "final-fantasy-vii-remake",
+     "slug": "final-fantasy-vii-remake",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8414,6 +8647,7 @@
     {
      "title": "Resident Evil 3",
      "anchor": "resident-evil-3",
+     "slug": "resident-evil-3",
      "minutes": 0,
      "time": "",
      "buy": "",
@@ -8428,6 +8662,7 @@
     {
      "title": "Trials of Mana",
      "anchor": "trials-of-mana",
+     "slug": "trials-of-mana",
      "minutes": 0,
      "time": "",
      "buy": "",

@@ -394,3 +394,10 @@ kbd {
 @media (prefers-reduced-motion: reduce) {
   *, *::before, *::after { transition: none !important; }
 }
+.d-links .copy-link {
+  padding: 7px 12px; border-radius: 8px; cursor: pointer;
+  font-weight: 600; font-size: .85rem;
+  background: none; color: var(--accent);
+  border: 1px solid var(--line);
+}
+.d-links .copy-link:hover { background: var(--raise); }
