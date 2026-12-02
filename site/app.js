@@ -549,22 +549,30 @@
     const g = saver.game;
     const src = g.shots[saver.si][1];
     const token = ++saver.token;
-    const next = new Image();
-    next.onload = next.onerror = () => {
+    clearTimeout(saver.timer);
+    // The back layer still holds the shot from two steps ago (and may still
+    // be fading out after a quick ←/→). Hide it instantly, load the new shot
+    // into it, and fade it in only once it's decoded, so the old one never
+    // shows through.
+    const back = saver.imgs[1 - saver.layer];
+    back.style.transition = "none";
+    back.classList.remove("on");
+    void back.offsetWidth;
+    back.style.transition = "";
+    back.src = src;
+    const ready = back.decode ? back.decode() : Promise.resolve();
+    ready.catch(() => {}).then(() => {
       if (token !== saver.token || !saver.on) return;
-      const [cur, old] = [saver.imgs[1 - saver.layer], saver.imgs[saver.layer]];
+      const front = saver.imgs[saver.layer];
       saver.layer = 1 - saver.layer;
-      cur.src = src;
-      cur.classList.add("on");
-      old.classList.remove("on");
+      back.classList.add("on");
+      front.classList.remove("on");
       saver.cap.firstChild.textContent = g.title;
       saver.cap.lastChild.textContent = g.event.label;
       // Warm the following image while this one is up.
       if (saver.si + 1 < saverShots(g)) new Image().src = g.shots[saver.si + 1][1];
-      clearTimeout(saver.timer);
       saver.timer = setTimeout(() => saverStep(1), SAVER_SHOT_MS);
-    };
-    next.src = src;
+    });
   }
 
   function startScreensaver() {
