@@ -353,6 +353,7 @@
       root.style.setProperty("--sat", hs.s);
     }
     root.dataset.tinted = "";
+    root.classList.remove("boot");
     if (first) requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove("snap")));
   }
   // Games with no screenshots (or a slow network) still show the UI.

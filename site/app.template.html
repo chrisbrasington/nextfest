@@ -17,6 +17,12 @@
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=DotGothic16&display=swap">
   <link rel="stylesheet" href="site/retro.css" id="theme-css">
   <script>
+    // Hide the UI until app.js applies the first screenshot colour; never
+    // longer than 2 s, so a script problem can't leave a blank page.
+    document.documentElement.classList.add("boot");
+    setTimeout(function () { document.documentElement.classList.remove("boot"); }, 2000);
+  </script>
+  <script>
     // Older looks stay available: ?theme=launcher or ?theme=sheet, and
     // ?theme=retro goes back to the default. Remembered per browser.
     (function () {

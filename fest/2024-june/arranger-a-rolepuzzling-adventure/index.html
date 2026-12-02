@@ -31,7 +31,13 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=DotGothic16&display=swap">
-  <link rel="stylesheet" href="site/retro.css" id="theme-css">
+  <link rel="stylesheet" href="site/retro.css?v=6e55d37e" id="theme-css">
+  <script>
+    // Hide the UI until app.js applies the first screenshot colour; never
+    // longer than 2 s, so a script problem can't leave a blank page.
+    document.documentElement.classList.add("boot");
+    setTimeout(function () { document.documentElement.classList.remove("boot"); }, 2000);
+  </script>
   <script>
     // Older looks stay available: ?theme=launcher or ?theme=sheet, and
     // ?theme=retro goes back to the default. Remembered per browser.
@@ -39,8 +45,8 @@
       var t = new URLSearchParams(location.search).get("theme");
       try { if (t) localStorage.setItem("dj-theme", t); t = localStorage.getItem("dj-theme"); } catch (e) {}
       var themes = {
-        launcher: ["site/app.css", "family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600"],
-        sheet: ["site/sheet.css", "family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&family=Barlow+Semi+Condensed:wght@600;700;800&family=Permanent+Marker"]
+        launcher: ["site/app.css?v=1324d5c7", "family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600"],
+        sheet: ["site/sheet.css?v=1575fa5b", "family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&family=Barlow+Semi+Condensed:wght@600;700;800&family=Permanent+Marker"]
       };
       if (!themes[t]) return;
       document.getElementById("theme-css").href = themes[t][0];
@@ -50,7 +56,7 @@
       document.head.appendChild(f);
     })();
   </script>
-  <link rel="stylesheet" href="site/lightbox.css">
+  <link rel="stylesheet" href="site/lightbox.css?v=f8817383">
   <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
 </head>
 <body>
@@ -118,7 +124,7 @@
     </span>
   </footer>
 
-  <script src="site/lightbox.js"></script>
-  <script src="site/app.js"></script>
+  <script src="site/lightbox.js?v=58b6e5e4"></script>
+  <script src="site/app.js?v=be0c461a"></script>
 </body>
 </html>

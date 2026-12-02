@@ -401,6 +401,18 @@ def _page(template, base, attrs, meta):
                     .replace("<!-- META -->", meta))
 
 
+def _versioned(html):
+    """Add ?v=<content hash> to site/*.css and site/*.js references, so a
+    deploy never pairs new CSS with a CDN-cached old script (or the reverse)."""
+    def stamp(m):
+        try:
+            with open(os.path.join(ROOT, m.group(1)), "rb") as f:
+                return f'{m.group(1)}?v={hashlib.sha1(f.read()).hexdigest()[:8]}"'
+        except OSError:
+            return m.group(0)
+    return re.sub(r'(site/[\w.-]+\.(?:css|js))"', stamp, html)
+
+
 def _key(*parts):
     """Cache key for an image: its inputs plus the source files' mtimes."""
     h = hashlib.sha1(str(DRAW_VERSION).encode())
@@ -436,7 +448,7 @@ def build(events):
     """Write index.html, fest/** pages and og.jpg images. Returns True if
     anything changed on disk."""
     with open(TEMPLATE, encoding="utf-8") as f:
-        template = f.read()
+        template = _versioned(f.read())
     try:
         with open(MANIFEST, encoding="utf-8") as f:
             manifest = json.load(f)
