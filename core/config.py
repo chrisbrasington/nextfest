@@ -187,3 +187,16 @@ def default_month_context(now=None):
     doesn't exist yet (it's created on first save)."""
     target = os.path.join(REPO_ROOT, current_month_filename(now))
     return month_context_for_file(target)
+
+
+def reconcile_indexes():
+    """Update README.md and the Pages index together."""
+    from . import site  # site imports config; import here to avoid a cycle
+    a = reconcile_readme()
+    b = site.reconcile_site()
+    return a or b
+
+
+if __name__ == "__main__":
+    # python -m core.config  -> regenerate README.md and index.html
+    print("updated" if reconcile_indexes() else "already up to date")

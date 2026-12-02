@@ -1,0 +1,106 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Christopher's Demo Journal</title>
+  <link rel="stylesheet" href="site/style.css">
+  <link rel="stylesheet" href="site/lightbox.css">
+  <script src="https://cdn.jsdelivr.net/npm/marked@12.0.2/marked.min.js"></script>
+</head>
+<body>
+<div class="wrap">
+  <header class="site">
+    <a class="home" href="./">&larr; All events</a>
+    <span class="sub" id="label"></span>
+  </header>
+  <div id="content"><p class="status">Loading…</p></div>
+</div>
+<script src="site/lightbox.js"></script>
+<script>
+(function () {
+  const content = document.getElementById("content");
+  const params = new URLSearchParams(location.search);
+  const file = params.get("md") || "";
+
+  // Only plain repo-root markdown files, never URLs or paths.
+  if (!/^[A-Za-z0-9_-]+\.md$/.test(file)) {
+    content.innerHTML = '<p class="status">No page selected. <a href="./">Back to the list</a>.</p>';
+    return;
+  }
+
+  const label = file.replace(/\.md$/, "").replace(/_/g, " ");
+  document.title = label + " · Christopher's Demo Journal";
+  document.getElementById("label").textContent = label;
+
+  // GitHub-style heading slug. Also used to normalize link hashes, so table
+  // links like #title?! still land on the heading.
+  function slug(text) {
+    return text.trim().toLowerCase()
+      .replace(/[^\p{L}\p{N}\s_-]/gu, "")
+      .replace(/\s/g, "-");
+  }
+
+  function scrollToHash() {
+    if (!location.hash) return;
+    let raw = location.hash.slice(1);
+    try { raw = decodeURIComponent(raw); } catch (e) {}
+    const el = document.getElementById(raw) || document.getElementById(slug(raw));
+    if (el) el.scrollIntoView();
+  }
+
+  const REPO_BLOB = /^https:\/\/github\.com\/chrisbrasington\/nextfest\/blob\/main\/([A-Za-z0-9_-]+\.md)(#.*)?$/;
+
+  fetch(file)
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.text(); })
+    .then(md => {
+      content.innerHTML = marked.parse(md);
+
+      // Heading ids, deduped the way GitHub does (-1, -2, ...).
+      const seen = {};
+      content.querySelectorAll("h1, h2, h3, h4, h5, h6").forEach(h => {
+        let id = slug(h.textContent);
+        if (seen[id] !== undefined) { seen[id] += 1; id = id + "-" + seen[id]; }
+        else { seen[id] = 0; }
+        h.id = id;
+      });
+
+      // Keep links to other month files inside the site.
+      content.querySelectorAll("a[href]").forEach(a => {
+        const href = a.getAttribute("href");
+        const blob = href.match(REPO_BLOB);
+        const local = href.match(/^([A-Za-z0-9_-]+\.md)(#.*)?$/);
+        const m = blob || local;
+        if (m) a.setAttribute("href", "view.html?md=" + m[1] + (m[2] || ""));
+        else if (/^https?:/.test(href)) a.target = "_blank";
+      });
+
+      // Wide tables scroll sideways instead of stretching the page.
+      content.querySelectorAll("table").forEach(t => {
+        const w = document.createElement("div");
+        w.className = "table-scroll";
+        t.parentNode.insertBefore(w, t);
+        w.appendChild(t);
+      });
+
+      if (window.attachLightbox) window.attachLightbox(content);
+
+      scrollToHash();
+      // Images above the target load later and push it down; jump again
+      // once they've settled.
+      if (location.hash) {
+        const pending = [...content.querySelectorAll("img")]
+          .filter(img => !img.complete)
+          .map(img => new Promise(res => { img.onload = img.onerror = res; }));
+        Promise.all(pending).then(scrollToHash);
+      }
+    })
+    .catch(() => {
+      content.innerHTML = '<p class="status">Couldn’t load ' + label + '. <a href="./">Back to the list</a>.</p>';
+    });
+
+  window.addEventListener("hashchange", scrollToHash);
+})();
+</script>
+</body>
+</html>

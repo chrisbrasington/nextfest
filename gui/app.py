@@ -91,7 +91,7 @@ class App(tk.Tk):
         self._wire_dirty_tracking()
         self.protocol("WM_DELETE_WINDOW", self._on_close)
         self.bind_all("<Control-s>", lambda _e: (self.save(), "break")[1])
-        config.reconcile_readme()      # pick up any month files missing from README
+        config.reconcile_indexes()    # pick up any month files missing from README + index.html
         self._reload_month()
         self.refresh_last_played()
 
@@ -733,7 +733,7 @@ class App(tk.Tk):
         content = md.upsert(content, entry, self.ctx)
         with open(self.ctx.md_path, "w", encoding="utf-8") as f:
             f.write(content)
-        config.reconcile_readme()      # a brand-new month file now exists -> index it
+        config.reconcile_indexes()    # a brand-new month file now exists -> index it
         self._reload_month()
         self.month_var.set(self.ctx.md_filename)
         self._set_dirty(False)

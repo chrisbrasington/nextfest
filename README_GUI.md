@@ -42,3 +42,18 @@ install. Drag-drop of screenshots needs the optional `tkinterdnd2`; the
 - Steam screenshots take priority in the grid, but anything already saved in the repo
   (even from an older month) still appears.
 - **🆕 Clear form** resets to a blank entry.
+
+## Website (GitHub Pages)
+
+- `index.html` — single-screen browser: pick a festival, hover or arrow through
+  games, screenshots and notes in one view. Static; it reads `site/data.json`.
+  Code in `site/app.js` and `site/app.css`.
+- `classic.html` — the earlier card layout (backup), generated from
+  `site/classic.template.html` + `site/style.css`.
+- `view.html?md=<file>` — full write-up for one month, rendered in the browser.
+
+The GUI rebuilds `site/data.json`, `classic.html` and `README.md` on startup and
+after every save, so stats stay current. To rebuild by hand:
+`python -m core.config`. Logic is in `core/site.py`.
+
+Preview locally: `python -m http.server 8000`, then open http://localhost:8000.

@@ -1,0 +1,515 @@
+// Demo Journal browser. Reads site/data.json (written by core/site.py).
+//
+// State: one festival (or "all"), one game in its list, one screenshot.
+// Hover or arrow keys pick the game, ←/→ or the filmstrip pick the shot,
+// [ / ] switch festivals, Enter opens the lightbox. The selection lives in
+// ?m=<festival>&g=<anchor> so a view can be linked.
+(function () {
+  const $ = s => document.querySelector(s);
+  const el = (tag, cls, text) => {
+    const n = document.createElement(tag);
+    if (cls) n.className = cls;
+    if (text != null) n.textContent = text;
+    return n;
+  };
+
+  const ui = {
+    months: $(".months"),
+    list: $(".games"),
+    search: $(".search"),
+    sort: $(".sort"),
+    stage: $(".stage"),
+    thumb: $(".shot--thumb"),
+    full: $(".shot--full"),
+    empty: $(".stage-empty"),
+    emptyTitle: $(".stage-empty-title"),
+    counter: $(".counter"),
+    strip: $(".strip"),
+    dEvent: $(".d-event"),
+    dTitle: $(".d-title"),
+    dMeta: $(".d-meta"),
+    dDesc: $(".d-desc"),
+    dFeedback: $(".d-feedback"),
+    dLinks: $(".d-links"),
+    awards: $(".awards-link"),
+    writeup: $(".writeup-link"),
+    backdrop: [...document.querySelectorAll(".backdrop img")],
+  };
+
+  const SORTS = [
+    { label: "Most played", fn: (a, b) => b.minutes - a.minutes || a.title.localeCompare(b.title) },
+    { label: "A–Z", fn: (a, b) => a.title.localeCompare(b.title) },
+    { label: "As logged", fn: (a, b) => a.order - b.order },
+  ];
+
+  const state = {
+    events: [],
+    tabs: [],          // [{ id, label, games, event|null }]
+    tab: 0,
+    sort: 0,
+    query: "",
+    view: [],          // games currently listed
+    gi: 0,             // index into view
+    si: 0,             // screenshot index
+  };
+
+  // Hover only selects after the pointer really moves, so rows scrolling
+  // under a still mouse (keyboard navigation) don't steal the selection.
+  let pointerMoved = false;
+  addEventListener("pointermove", () => { pointerMoved = true; }, { passive: true });
+  const canHover = matchMedia("(hover: hover)");
+
+  // ---- formatting --------------------------------------------------------
+  const fmtHours = m => !m ? "—" : (m / 60 >= 10 ? Math.round(m / 60) : (m / 60).toFixed(1));
+  const fmtMin = m => !m ? "" : m < 60 ? m + " min" : Math.floor(m / 60) + " hr" + (m % 60 ? " " + (m % 60) + " min" : "");
+  const verdictOf = v => (v || "").replace(":thumbsup:", "👍").replace(":thumbsdown:", "👎");
+  const buyClass = g => g.wants ? "yes" : /^no/i.test(g.buy) ? "no" : "";
+
+  // ---- data --------------------------------------------------------------
+  function buildTabs(events) {
+    let order = 0;
+    events.forEach(ev => ev.games.forEach(g => { g.event = ev; g.order = order++; }));
+    const all = { id: "all", label: "All", games: events.flatMap(e => e.games), event: null };
+    return [all, ...events.map(ev => ({ id: ev.id, label: ev.short, games: ev.games, event: ev }))];
+  }
+
+  function computeView() {
+    const tab = state.tabs[state.tab];
+    const q = state.query.trim().toLowerCase();
+    let games = tab.games;
+    if (q) games = games.filter(g => (g.title + " " + g.tags + " " + g.event.label).toLowerCase().includes(q));
+    state.view = [...games].sort(SORTS[state.sort].fn);
+  }
+
+  // ---- stats -------------------------------------------------------------
+  const tweens = new Map();
+  function setNumber(node, value, decimals) {
+    const from = parseFloat(node.dataset.v) || 0;
+    node.dataset.v = value;
+    if (matchMedia("(prefers-reduced-motion: reduce)").matches || isNaN(value)) {
+      node.textContent = isNaN(value) ? "—" : value.toFixed(decimals);
+      return;
+    }
+    cancelAnimationFrame(tweens.get(node));
+    const start = performance.now();
+    const step = now => {
+      const t = Math.min(1, (now - start) / 380);
+      const v = from + (value - from) * (1 - Math.pow(1 - t, 3));
+      node.textContent = v.toFixed(decimals);
+      if (t < 1) tweens.set(node, requestAnimationFrame(step));
+    };
+    tweens.set(node, requestAnimationFrame(step));
+  }
+
+  function renderStats() {
+    const games = state.tabs[state.tab].games;
+    const timed = games.filter(g => g.minutes);
+    const minutes = timed.reduce((s, g) => s + g.minutes, 0);
+    const hours = minutes / 60;
+    const stat = k => document.querySelector(`[data-stat="${k}"]`);
+    setNumber(stat("games"), games.length, 0);
+    setNumber(stat("hours"), minutes ? hours : NaN, hours >= 10 ? 0 : 1);
+    setNumber(stat("avg"), timed.length ? minutes / timed.length : NaN, 0);
+    setNumber(stat("wants"), games.filter(g => g.wants).length, 0);
+    setNumber(stat("shots"), games.reduce((s, g) => s + g.shots.length, 0), 0);
+    const top = timed.reduce((a, g) => (!a || g.minutes > a.minutes ? g : a), null);
+    stat("top").textContent = top ? top.title : "—";
+    stat("topl").textContent = top ? "most played · " + fmtMin(top.minutes) : "most played";
+  }
+
+  // ---- month tabs --------------------------------------------------------
+  function renderTabs() {
+    ui.months.textContent = "";
+    state.tabs.forEach((t, i) => {
+      const b = el("button", "month", t.label);
+      b.type = "button";
+      b.setAttribute("role", "tab");
+      b.setAttribute("aria-selected", String(i === state.tab));
+      b.addEventListener("click", () => selectTab(i));
+      ui.months.append(b);
+    });
+  }
+
+  function selectTab(i, keepGame) {
+    state.tab = (i + state.tabs.length) % state.tabs.length;
+    [...ui.months.children].forEach((b, j) => b.setAttribute("aria-selected", String(j === state.tab)));
+    ui.months.children[state.tab].scrollIntoView({ block: "nearest", inline: "nearest" });
+    const tab = state.tabs[state.tab];
+    ui.awards.hidden = !(tab.event && tab.event.awards);
+    if (tab.event && tab.event.awards) ui.awards.href = "view.html?md=" + tab.event.awards;
+    renderStats();
+    computeView();
+    renderList();
+    let gi = 0;
+    if (keepGame) {
+      const at = state.view.indexOf(keepGame);
+      if (at >= 0) gi = at;
+    }
+    selectGame(gi, { force: true });
+    ui.list.scrollTop = 0;
+    if (gi) ui.list.children[gi].scrollIntoView({ block: "center" });
+  }
+
+  // ---- game list ---------------------------------------------------------
+  function renderList() {
+    ui.list.textContent = "";
+    if (!state.view.length) {
+      ui.list.append(el("li", "empty", state.query ? "No games match." : "Nothing logged yet."));
+      return;
+    }
+    const peak = Math.max(1, ...state.view.map(g => g.minutes));
+    const showEvent = state.tabs[state.tab].id === "all";
+    const frag = document.createDocumentFragment();
+    state.view.forEach((g, i) => {
+      const li = el("li");
+      const b = el("button", "game");
+      b.type = "button";
+      if (g.shots.length) {
+        const im = el("img", "g-thumb");
+        im.loading = "lazy";
+        im.alt = "";
+        im.src = g.shots[0][0];
+        b.append(im);
+      } else {
+        b.append(el("span", "g-thumb none", "—"));
+      }
+      const main = el("span", "g-main");
+      main.append(el("span", "g-title", g.title));
+      const tags = g.tags.replace(/#/g, " ").split(/[,\s]+/).filter(Boolean).join(", ");
+      const sub = [fmtMin(g.minutes), showEvent ? g.event.short : "", tags].filter(Boolean).join(" · ");
+      main.append(el("span", "g-sub", sub || " "));
+      b.append(main);
+      const side = el("span", "g-side");
+      if (g.verdict) side.append(el("span", "g-verdict", verdictOf(g.verdict)));
+      if (g.buy) side.append(el("span", "badge " + buyClass(g), g.wants ? "Buy" : g.buy.length > 7 ? g.buy.slice(0, 7) : g.buy));
+      b.append(side);
+      if (g.minutes) {
+        const m = el("span", "g-meter");
+        m.style.setProperty("--w", (g.minutes / peak).toFixed(3));
+        b.append(m);
+      }
+      let timer;
+      b.addEventListener("pointerenter", () => {
+        if (!canHover.matches || !pointerMoved) return;
+        clearTimeout(timer);
+        timer = setTimeout(() => selectGame(i), 70);
+      });
+      b.addEventListener("pointerleave", () => clearTimeout(timer));
+      b.addEventListener("click", () => {
+        selectGame(i);
+        if (!canHover.matches) ui.stage.scrollIntoView({ behavior: "smooth", block: "start" });
+      });
+      b.addEventListener("focus", () => selectGame(i));
+      li.append(b);
+      frag.append(li);
+    });
+    ui.list.append(frag);
+  }
+
+  function selectGame(i, { force = false, shot = 0 } = {}) {
+    if (!state.view.length) { renderEmptyPreview(); return; }
+    i = Math.max(0, Math.min(state.view.length - 1, i));
+    if (i === state.gi && !force) return;
+    const prev = ui.list.children[state.gi];
+    if (prev && prev.firstChild) prev.firstChild.removeAttribute("aria-current");
+    state.gi = i;
+    state.si = shot;
+    const row = ui.list.children[i].firstChild;
+    row.setAttribute("aria-current", "true");
+    row.scrollIntoView({ block: "nearest" });
+    renderDetails();
+    renderStrip();
+    showShot();
+    writeUrl();
+  }
+
+  // ---- preview -----------------------------------------------------------
+  let shotToken = 0;
+  let backdropOn = 0;
+  const accentCache = new Map();
+
+  function showShot() {
+    const g = state.view[state.gi];
+    const shots = g.shots;
+    const token = ++shotToken;
+    ui.full.classList.remove("ready");
+    if (!shots.length) {
+      ui.thumb.removeAttribute("src");
+      ui.full.removeAttribute("src");
+      ui.empty.hidden = false;
+      ui.emptyTitle.textContent = g.title;
+      ui.counter.textContent = "";
+      return;
+    }
+    ui.empty.hidden = true;
+    const [thumb, full] = shots[state.si];
+    ui.thumb.src = thumb;
+    ui.thumb.alt = g.title;
+    ui.counter.textContent = shots.length > 1 ? `${state.si + 1} / ${shots.length}` : "";
+    const im = new Image();
+    im.onload = () => {
+      if (token !== shotToken) return;
+      ui.full.src = full;
+      ui.full.alt = g.title + " screenshot";
+      ui.full.classList.add("ready");
+    };
+    im.src = full;
+    // Warm the next shot.
+    if (shots[state.si + 1]) new Image().src = shots[state.si + 1][1];
+    [...ui.strip.children].forEach((b, j) => b.setAttribute("aria-current", String(j === state.si)));
+    const cur = ui.strip.children[state.si];
+    if (cur) cur.scrollIntoView({ block: "nearest", inline: "nearest" });
+    setBackdrop(thumb);
+  }
+
+  function setBackdrop(src) {
+    const next = ui.backdrop[1 - backdropOn];
+    if (ui.backdrop[backdropOn].getAttribute("src") === src) return;
+    next.onload = () => {
+      ui.backdrop[backdropOn].classList.remove("on");
+      next.classList.add("on");
+      backdropOn = 1 - backdropOn;
+      applyAccent(next);
+    };
+    next.src = src;
+  }
+
+  // Tint the accent from the screenshot: average colour, then pinned to a
+  // lightness that reads on the current theme.
+  function applyAccent(img) {
+    const src = img.getAttribute("src");
+    let hs = accentCache.get(src);
+    if (!hs) {
+      try {
+        const c = document.createElement("canvas");
+        c.width = 24; c.height = 14;
+        const ctx = c.getContext("2d", { willReadFrequently: true });
+        ctx.drawImage(img, 0, 0, c.width, c.height);
+        const d = ctx.getImageData(0, 0, c.width, c.height).data;
+        // Weight saturated pixels so grey UI chrome doesn't win.
+        let r = 0, g = 0, b = 0, w = 0;
+        for (let i = 0; i < d.length; i += 4) {
+          const mx = Math.max(d[i], d[i + 1], d[i + 2]), mn = Math.min(d[i], d[i + 1], d[i + 2]);
+          const k = 0.05 + (mx - mn) / 255;
+          r += d[i] * k; g += d[i + 1] * k; b += d[i + 2] * k; w += k;
+        }
+        hs = rgbToHs(r / w, g / w, b / w);
+      } catch (e) { hs = null; }
+      accentCache.set(src, hs);
+    }
+    if (!hs) return;
+    const dark = getComputedStyle(document.documentElement).getPropertyValue("--accent-ink").trim() !== "#fff";
+    const sat = Math.max(55, Math.min(85, hs.s + 25));
+    document.documentElement.style.setProperty("--accent", `hsl(${hs.h} ${sat}% ${dark ? 66 : 34}%)`);
+  }
+
+  function rgbToHs(r, g, b) {
+    r /= 255; g /= 255; b /= 255;
+    const mx = Math.max(r, g, b), mn = Math.min(r, g, b), l = (mx + mn) / 2;
+    if (mx === mn) return { h: 200, s: 0 };
+    const d = mx - mn;
+    const s = l > 0.5 ? d / (2 - mx - mn) : d / (mx + mn);
+    let h = mx === r ? (g - b) / d + (g < b ? 6 : 0) : mx === g ? (b - r) / d + 2 : (r - g) / d + 4;
+    return { h: Math.round(h * 60), s: Math.round(s * 100) };
+  }
+
+  function renderStrip() {
+    const g = state.view[state.gi];
+    ui.strip.textContent = "";
+    if (g.shots.length < 2) return;
+    g.shots.forEach(([thumb], j) => {
+      const b = el("button");
+      b.type = "button";
+      b.setAttribute("aria-label", `Screenshot ${j + 1}`);
+      const im = el("img");
+      im.loading = "lazy";
+      im.alt = "";
+      im.src = thumb;
+      b.append(im);
+      b.addEventListener("pointerenter", () => { if (canHover.matches && pointerMoved) selectShot(j); });
+      b.addEventListener("click", () => { selectShot(j); openLightbox(); });
+      ui.strip.append(b);
+    });
+  }
+
+  function selectShot(j) {
+    const g = state.view[state.gi];
+    if (!g || !g.shots.length) return;
+    j = (j + g.shots.length) % g.shots.length;
+    if (j === state.si && ui.thumb.getAttribute("src")) return;
+    state.si = j;
+    showShot();
+  }
+
+  function renderDetails() {
+    const g = state.view[state.gi];
+    const ev = g.event;
+    ui.dEvent.textContent = ev.label;
+    ui.dTitle.textContent = g.title;
+
+    ui.dMeta.textContent = "";
+    const chip = (text, cls) => ui.dMeta.append(el("span", "chip" + (cls ? " " + cls : ""), text));
+    if (g.minutes) chip("⏱ " + fmtMin(g.minutes));
+    else if (g.time) chip("⏱ " + g.time);
+    if (g.buy) chip((g.wants ? "✓ " : "") + "Buy: " + g.buy, buyClass(g));
+    g.tags.split(/[,#]/).map(t => t.trim()).filter(Boolean).slice(0, 5).forEach(t => chip(t));
+
+    ui.dDesc.hidden = !g.description;
+    ui.dDesc.innerHTML = g.description ? marked.parseInline(g.description) : "";
+
+    ui.dFeedback.classList.toggle("none", !g.feedback);
+    if (g.feedback) {
+      ui.dFeedback.innerHTML = marked.parse(g.feedback);
+      if (g.verdict) ui.dFeedback.prepend(el("span", "verdict", verdictOf(g.verdict)));
+    } else {
+      ui.dFeedback.textContent = "No notes for this one.";
+    }
+
+    ui.dLinks.textContent = "";
+    if (g.steam) {
+      const a = el("a", "primary", "Steam page ↗");
+      a.href = g.steam; a.target = "_blank"; a.rel = "noopener";
+      ui.dLinks.append(a);
+    }
+    const w = el("a", "", "Full write-up");
+    w.href = `view.html?md=${ev.file}#${g.anchor}`;
+    ui.dLinks.append(w);
+    ui.writeup.href = `view.html?md=${(state.tabs[state.tab].event || ev).file}`;
+    document.querySelector(".details").scrollTop = 0;
+  }
+
+  function renderEmptyPreview() {
+    ui.thumb.removeAttribute("src");
+    ui.full.removeAttribute("src");
+    ui.empty.hidden = false;
+    ui.emptyTitle.textContent = state.query ? "No match" : "";
+    ui.counter.textContent = "";
+    ui.strip.textContent = "";
+    ui.dEvent.textContent = "";
+    ui.dTitle.textContent = "";
+    ui.dMeta.textContent = "";
+    ui.dDesc.hidden = true;
+    ui.dFeedback.textContent = "";
+    ui.dLinks.textContent = "";
+  }
+
+  function openLightbox() {
+    const g = state.view[state.gi];
+    if (!g || !g.shots.length) return;
+    Lightbox.open(g.shots.map(([, full]) => ({ src: full, caption: g.title })), state.si, {
+      onChange: j => { if (j !== state.si) { state.si = j; showShot(); } },
+    });
+  }
+
+  // ---- URL ---------------------------------------------------------------
+  let urlTimer;
+  function writeUrl() {
+    clearTimeout(urlTimer);
+    urlTimer = setTimeout(() => {
+      const g = state.view[state.gi];
+      const url = new URL(location.href);
+      const tab = state.tabs[state.tab];
+      tab.id === "all" ? url.searchParams.delete("m") : url.searchParams.set("m", tab.id);
+      if (g && state.gi > 0) {
+        url.searchParams.set("g", g.anchor);
+        if (tab.id === "all") url.searchParams.set("e", g.event.id); else url.searchParams.delete("e");
+      } else {
+        url.searchParams.delete("g");
+        url.searchParams.delete("e");
+      }
+      try { history.replaceState(null, "", url); } catch (e) { /* file:// */ }
+    }, 200);
+  }
+
+  function readUrl() {
+    const p = new URLSearchParams(location.search);
+    const ti = Math.max(0, state.tabs.findIndex(t => t.id === p.get("m")));
+    const anchor = p.get("g");
+    const eid = p.get("e") || p.get("m");
+    const game = anchor && state.tabs[ti].games.find(g => g.anchor === anchor && (!eid || g.event.id === eid));
+    return { ti, game };
+  }
+
+  // ---- input -------------------------------------------------------------
+  addEventListener("keydown", e => {
+    if (window.Lightbox && Lightbox.isOpen()) return;
+    if (e.ctrlKey || e.metaKey || e.altKey) return;
+    const inSearch = document.activeElement === ui.search;
+    const key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+
+    if (inSearch) {
+      if (key === "Escape") { ui.search.value = ""; onSearch(); ui.search.blur(); e.preventDefault(); }
+      else if (key === "ArrowDown") { e.preventDefault(); selectGame(state.gi + 1); }
+      else if (key === "ArrowUp") { e.preventDefault(); selectGame(state.gi - 1); }
+      else if (key === "Enter") { e.preventDefault(); ui.search.blur(); }
+      return;
+    }
+    if (document.activeElement && document.activeElement.tagName === "INPUT") return;
+
+    const act = {
+      ArrowDown: () => selectGame(state.gi + 1), s: () => selectGame(state.gi + 1), j: () => selectGame(state.gi + 1),
+      ArrowUp: () => selectGame(state.gi - 1), w: () => selectGame(state.gi - 1), k: () => selectGame(state.gi - 1),
+      Home: () => selectGame(0), End: () => selectGame(state.view.length - 1),
+      PageDown: () => selectGame(state.gi + 8), PageUp: () => selectGame(state.gi - 8),
+      ArrowRight: () => selectShot(state.si + 1), d: () => selectShot(state.si + 1), l: () => selectShot(state.si + 1),
+      ArrowLeft: () => selectShot(state.si - 1), a: () => selectShot(state.si - 1), h: () => selectShot(state.si - 1),
+      "]": () => selectTab(state.tab + 1), e: () => selectTab(state.tab + 1),
+      "[": () => selectTab(state.tab - 1), q: () => selectTab(state.tab - 1),
+      Enter: openLightbox, " ": openLightbox, f: openLightbox,
+      "/": () => ui.search.focus(),
+    }[key];
+    if (!act) return;
+    // Let Enter/Space activate a focused tab or link normally.
+    if ((key === "Enter" || key === " ") && document.activeElement.matches("a, .month, .sort, .strip button")) return;
+    e.preventDefault();
+    pointerMoved = false;
+    act();
+  });
+
+  // Wheel over the big screenshot flips through the shots.
+  let wheelAt = 0;
+  ui.stage.addEventListener("wheel", e => {
+    const g = state.view[state.gi];
+    if (!g || g.shots.length < 2) return;
+    e.preventDefault();
+    const now = Date.now();
+    if (now - wheelAt < 220 || Math.abs(e.deltaY) + Math.abs(e.deltaX) < 8) return;
+    wheelAt = now;
+    selectShot(state.si + ((e.deltaY || e.deltaX) > 0 ? 1 : -1));
+  }, { passive: false });
+  ui.stage.addEventListener("click", openLightbox);
+
+  function onSearch() {
+    state.query = ui.search.value;
+    const current = state.view[state.gi];
+    computeView();
+    renderList();
+    const at = state.view.indexOf(current);
+    selectGame(at >= 0 ? at : 0, { force: true });
+  }
+  ui.search.addEventListener("input", onSearch);
+
+  ui.sort.addEventListener("click", () => {
+    state.sort = (state.sort + 1) % SORTS.length;
+    ui.sort.textContent = SORTS[state.sort].label;
+    const current = state.view[state.gi];
+    computeView();
+    renderList();
+    selectGame(Math.max(0, state.view.indexOf(current)), { force: true });
+  });
+
+  // ---- boot --------------------------------------------------------------
+  fetch("site/data.json")
+    .then(r => { if (!r.ok) throw new Error(r.status); return r.json(); })
+    .then(data => {
+      state.events = data.events;
+      state.tabs = buildTabs(data.events);
+      renderTabs();
+      const { ti, game } = readUrl();
+      selectTab(ti, game);
+    })
+    .catch(err => {
+      ui.list.append(el("li", "empty", "Couldn’t load site/data.json. Serve the folder over HTTP (python -m http.server)."));
+      console.error(err);
+    });
+})();
