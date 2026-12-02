@@ -390,10 +390,18 @@ kbd {
   .stage { aspect-ratio: 16 / 9; flex: none; }
   .details { overflow: visible; }
   .list-pane { max-height: 70dvh; }
-  .stats { grid-template-columns: repeat(2, auto); gap: 6px 24px; }
+  .stats { display: none; }
+  /* swipe the shot or the card sideways; let vertical drags scroll */
+  .stage, .details { touch-action: pan-y; }
+  .details.nudge-next { animation: nudge-next .22s ease-out; }
+  .details.nudge-prev { animation: nudge-prev .22s ease-out; }
   .hints .keys { display: none; }
   .hints { justify-content: center; }
 }
+
+@keyframes nudge-next { from { transform: translateX(28px); opacity: .4; } }
+@keyframes nudge-prev { from { transform: translateX(-28px); opacity: .4; } }
+@media (prefers-reduced-motion: reduce) { .details.nudge-next, .details.nudge-prev { animation: none; } }
 
 /* title links home */
 .home-link { color: inherit; text-decoration: none; }

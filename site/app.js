@@ -15,6 +15,7 @@
 
   const ui = {
     months: $(".months"),
+    details: $(".details"),
     list: $(".games"),
     search: $(".search"),
     sort: $(".sort"),
@@ -562,7 +563,41 @@
     wheelAt = now;
     selectShot(state.si + ((e.deltaY || e.deltaX) > 0 ? 1 : -1));
   }, { passive: false });
-  ui.stage.addEventListener("click", openLightbox);
+  ui.stage.addEventListener("click", e => {
+    if (swiped) { swiped = false; e.preventDefault(); return; }
+    openLightbox();
+  });
+
+  // Touch: swipe the big screenshot for the next/previous shot, swipe the
+  // game card for the next/previous game. Vertical drags still scroll.
+  let swiped = false;
+  function onSwipe(node, fn) {
+    let x0 = 0, y0 = 0, t0 = 0, on = false;
+    node.addEventListener("touchstart", e => {
+      if (e.touches.length !== 1) { on = false; return; }
+      on = true;
+      x0 = e.touches[0].clientX; y0 = e.touches[0].clientY; t0 = Date.now();
+    }, { passive: true });
+    node.addEventListener("touchend", e => {
+      if (!on) return;
+      on = false;
+      const t = e.changedTouches[0];
+      const dx = t.clientX - x0, dy = t.clientY - y0;
+      if (Date.now() - t0 > 700 || Math.abs(dx) < 45 || Math.abs(dx) < Math.abs(dy) * 1.5) return;
+      swiped = true;
+      setTimeout(() => { swiped = false; }, 400);
+      fn(dx < 0 ? 1 : -1);
+    }, { passive: true });
+  }
+  onSwipe(ui.stage, dir => selectShot(state.si + dir));
+  onSwipe(ui.details, dir => {
+    const before = state.gi;
+    chooseGame(state.gi + dir);
+    if (state.gi === before) return;
+    ui.details.classList.remove("nudge-next", "nudge-prev");
+    void ui.details.offsetWidth;
+    ui.details.classList.add(dir > 0 ? "nudge-next" : "nudge-prev");
+  });
 
   function onSearch() {
     state.query = ui.search.value;
