@@ -384,7 +384,8 @@
       im.src = thumb;
       b.append(im);
       b.addEventListener("pointerenter", () => { if (canHover.matches && pointerMoved) selectShot(j); });
-      b.addEventListener("click", () => { selectShot(j); openLightbox(); });
+      // Touch screens: a tap just swaps the big shot (tap that to zoom).
+      b.addEventListener("click", () => { selectShot(j); if (canHover.matches) openLightbox(); });
       ui.strip.append(b);
     });
   }
