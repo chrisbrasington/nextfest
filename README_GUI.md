@@ -43,6 +43,13 @@ install. Drag-drop of screenshots needs the optional `tkinterdnd2`; the
   (even from an older month) still appears.
 - **🆕 Clear form** resets to a blank entry.
 
+## Screenshots are WebP
+
+Saving converts each selected Steam screenshot (JPG/PNG) to WebP at quality 90
+in `img/<month>/<game>/`, plus a 400px WebP thumbnail in `img/thumbnails/`.
+Steam's originals stay in Steam's folder. Settings live in `core/screenshots.py`
+(`WEBP_QUALITY`).
+
 ## Website (GitHub Pages)
 
 - `index.html` — single-screen browser: pick a festival, hover or arrow through

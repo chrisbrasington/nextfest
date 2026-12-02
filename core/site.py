@@ -76,7 +76,14 @@ def _shots(entry):
     """[(thumb, full)] for a gallery, using whichever files exist on disk."""
     out = []
     for full in entry.screenshot_paths:
-        thumb = "img/thumbnails/" + full.rsplit("/", 1)[-1]
+        name = full.rsplit("/", 1)[-1]
+        # The thumbnail may have a different extension than the full-size link
+        # (e.g. full-size deleted long ago, thumbnail since converted to .webp).
+        thumb = "img/thumbnails/" + name
+        if not _exists(thumb):
+            alt = "img/thumbnails/" + os.path.splitext(name)[0] + ".webp"
+            if _exists(alt):
+                thumb = alt
         has_thumb, has_full = _exists(thumb), _exists(full)
         if has_thumb or has_full:
             out.append((thumb if has_thumb else full, full if has_full else thumb))

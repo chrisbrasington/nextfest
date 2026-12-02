@@ -451,7 +451,7 @@ class App(tk.Tk):
         self.canvas.yview_moveto(0)        # new game -> back to top
         self.selected = set(preselect)
         for path in source_paths:
-            fn = os.path.basename(path)
+            fn = screenshots.repo_name(path)   # Steam X.jpg == repo X.webp
             if fn in self.grid_sources:        # dedup (repo + steam overlap)
                 continue
             self.grid_sources[fn] = path
@@ -554,7 +554,7 @@ class App(tk.Tk):
             self.preview_win.withdraw()
 
     # ---- adding screenshots (upload button + drag-drop) -------------------
-    IMG_EXTS = (".png", ".jpg", ".jpeg", ".gif")
+    IMG_EXTS = screenshots.IMG_EXTS
 
     def upload_screenshots(self):
         self._add_uploads(self._pick_files())
@@ -583,7 +583,7 @@ class App(tk.Tk):
         from tkinter import filedialog
         return list(filedialog.askopenfilenames(
             title="Add screenshots",
-            filetypes=[("Images", "*.png *.jpg *.jpeg *.gif"), ("All files", "*.*")]))
+            filetypes=[("Images", "*.png *.jpg *.jpeg *.gif *.webp"), ("All files", "*.*")]))
 
     def _add_uploads(self, paths):
         """Fold external image files into the grid: appended, selected, ready to
@@ -593,8 +593,8 @@ class App(tk.Tk):
         if not imgs:
             return
         current = list(self.grid_sources.values())   # preserve display order
-        new = [p for p in imgs if os.path.basename(p) not in self.grid_sources]
-        self.selected |= {os.path.basename(p) for p in new}
+        new = [p for p in imgs if screenshots.repo_name(p) not in self.grid_sources]
+        self.selected |= {screenshots.repo_name(p) for p in new}
         self._render_grid(current + new, preselect=list(self.selected))
         self._mark_dirty()
         self.status.config(text=f"Added {len(new)} screenshot(s) — Save to keep them")

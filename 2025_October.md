@@ -50,22 +50,22 @@
 > 
 > This one is why I'm glad demos last a bit longer than nextfest dates. 
 
-[![Thumbnail](img/thumbnails/20251020210924_1.jpg)](img/2025_oct/blakemanor/20251020210924_1.jpg)
-[![Thumbnail](img/thumbnails/20251020211821_1.jpg)](img/2025_oct/blakemanor/20251020211821_1.jpg)
-[![Thumbnail](img/thumbnails/20251020212302_1.jpg)](img/2025_oct/blakemanor/20251020212302_1.jpg)
-[![Thumbnail](img/thumbnails/20251020212754_1.jpg)](img/2025_oct/blakemanor/20251020212754_1.jpg)
-[![Thumbnail](img/thumbnails/20251020212949_1.jpg)](img/2025_oct/blakemanor/20251020212949_1.jpg)
-[![Thumbnail](img/thumbnails/20251020213801_1.jpg)](img/2025_oct/blakemanor/20251020213801_1.jpg)
-[![Thumbnail](img/thumbnails/20251020214121_1.jpg)](img/2025_oct/blakemanor/20251020214121_1.jpg)
-[![Thumbnail](img/thumbnails/20251020214341_1.jpg)](img/2025_oct/blakemanor/20251020214341_1.jpg)
-[![Thumbnail](img/thumbnails/20251020214522_1.jpg)](img/2025_oct/blakemanor/20251020214522_1.jpg)
-[![Thumbnail](img/thumbnails/20251020215326_1.jpg)](img/2025_oct/blakemanor/20251020215326_1.jpg)
-[![Thumbnail](img/thumbnails/20251020220229_1.jpg)](img/2025_oct/blakemanor/20251020220229_1.jpg)
-[![Thumbnail](img/thumbnails/20251020221144_1.jpg)](img/2025_oct/blakemanor/20251020221144_1.jpg)
-[![Thumbnail](img/thumbnails/20251020221933_1.jpg)](img/2025_oct/blakemanor/20251020221933_1.jpg)
-[![Thumbnail](img/thumbnails/20251020222642_1.jpg)](img/2025_oct/blakemanor/20251020222642_1.jpg)
-[![Thumbnail](img/thumbnails/20251020222659_1.jpg)](img/2025_oct/blakemanor/20251020222659_1.jpg)
-[![Thumbnail](img/thumbnails/20251020222750_1.jpg)](img/2025_oct/blakemanor/20251020222750_1.jpg)
+[![Thumbnail](img/thumbnails/20251020210924_1.webp)](img/2025_oct/blakemanor/20251020210924_1.webp)
+[![Thumbnail](img/thumbnails/20251020211821_1.webp)](img/2025_oct/blakemanor/20251020211821_1.webp)
+[![Thumbnail](img/thumbnails/20251020212302_1.webp)](img/2025_oct/blakemanor/20251020212302_1.webp)
+[![Thumbnail](img/thumbnails/20251020212754_1.webp)](img/2025_oct/blakemanor/20251020212754_1.webp)
+[![Thumbnail](img/thumbnails/20251020212949_1.webp)](img/2025_oct/blakemanor/20251020212949_1.webp)
+[![Thumbnail](img/thumbnails/20251020213801_1.webp)](img/2025_oct/blakemanor/20251020213801_1.webp)
+[![Thumbnail](img/thumbnails/20251020214121_1.webp)](img/2025_oct/blakemanor/20251020214121_1.webp)
+[![Thumbnail](img/thumbnails/20251020214341_1.webp)](img/2025_oct/blakemanor/20251020214341_1.webp)
+[![Thumbnail](img/thumbnails/20251020214522_1.webp)](img/2025_oct/blakemanor/20251020214522_1.webp)
+[![Thumbnail](img/thumbnails/20251020215326_1.webp)](img/2025_oct/blakemanor/20251020215326_1.webp)
+[![Thumbnail](img/thumbnails/20251020220229_1.webp)](img/2025_oct/blakemanor/20251020220229_1.webp)
+[![Thumbnail](img/thumbnails/20251020221144_1.webp)](img/2025_oct/blakemanor/20251020221144_1.webp)
+[![Thumbnail](img/thumbnails/20251020221933_1.webp)](img/2025_oct/blakemanor/20251020221933_1.webp)
+[![Thumbnail](img/thumbnails/20251020222642_1.webp)](img/2025_oct/blakemanor/20251020222642_1.webp)
+[![Thumbnail](img/thumbnails/20251020222659_1.webp)](img/2025_oct/blakemanor/20251020222659_1.webp)
+[![Thumbnail](img/thumbnails/20251020222750_1.webp)](img/2025_oct/blakemanor/20251020222750_1.webp)
 
 # HELLMART Demo
 
@@ -82,13 +82,13 @@
 > 
 > I liked `Massacre at the Mirage` more cause at least that was a cinema and popcorn. 
 
-[![Thumbnail](img/thumbnails/20251020203231_1.jpg)](img/2025_oct/hellmart/20251020203231_1.jpg)
-[![Thumbnail](img/thumbnails/20251020203313_1.jpg)](img/2025_oct/hellmart/20251020203313_1.jpg)
-[![Thumbnail](img/thumbnails/20251020203623_1.jpg)](img/2025_oct/hellmart/20251020203623_1.jpg)
-[![Thumbnail](img/thumbnails/20251020204016_1.jpg)](img/2025_oct/hellmart/20251020204016_1.jpg)
-[![Thumbnail](img/thumbnails/20251020204025_1.jpg)](img/2025_oct/hellmart/20251020204025_1.jpg)
-[![Thumbnail](img/thumbnails/20251020204446_1.jpg)](img/2025_oct/hellmart/20251020204446_1.jpg)
-[![Thumbnail](img/thumbnails/20251020204633_1.jpg)](img/2025_oct/hellmart/20251020204633_1.jpg)
+[![Thumbnail](img/thumbnails/20251020203231_1.webp)](img/2025_oct/hellmart/20251020203231_1.webp)
+[![Thumbnail](img/thumbnails/20251020203313_1.webp)](img/2025_oct/hellmart/20251020203313_1.webp)
+[![Thumbnail](img/thumbnails/20251020203623_1.webp)](img/2025_oct/hellmart/20251020203623_1.webp)
+[![Thumbnail](img/thumbnails/20251020204016_1.webp)](img/2025_oct/hellmart/20251020204016_1.webp)
+[![Thumbnail](img/thumbnails/20251020204025_1.webp)](img/2025_oct/hellmart/20251020204025_1.webp)
+[![Thumbnail](img/thumbnails/20251020204446_1.webp)](img/2025_oct/hellmart/20251020204446_1.webp)
+[![Thumbnail](img/thumbnails/20251020204633_1.webp)](img/2025_oct/hellmart/20251020204633_1.webp)
 
 # Exo Rally Championship
 
@@ -105,14 +105,14 @@
 > 
 > I sucked at this but it was fun. 
 
-[![Thumbnail](img/thumbnails/20251020195256_1.jpg)](img/2025_oct/exorally/20251020195256_1.jpg)
-[![Thumbnail](img/thumbnails/20251020200221_1.jpg)](img/2025_oct/exorally/20251020200221_1.jpg)
-[![Thumbnail](img/thumbnails/20251020200827_1.jpg)](img/2025_oct/exorally/20251020200827_1.jpg)
-[![Thumbnail](img/thumbnails/20251020201129_1.jpg)](img/2025_oct/exorally/20251020201129_1.jpg)
-[![Thumbnail](img/thumbnails/20251020201848_1.jpg)](img/2025_oct/exorally/20251020201848_1.jpg)
-[![Thumbnail](img/thumbnails/20251020202158_1.jpg)](img/2025_oct/exorally/20251020202158_1.jpg)
-[![Thumbnail](img/thumbnails/20251020202321_1.jpg)](img/2025_oct/exorally/20251020202321_1.jpg)
-[![Thumbnail](img/thumbnails/20251020202328_1.jpg)](img/2025_oct/exorally/20251020202328_1.jpg)
+[![Thumbnail](img/thumbnails/20251020195256_1.webp)](img/2025_oct/exorally/20251020195256_1.webp)
+[![Thumbnail](img/thumbnails/20251020200221_1.webp)](img/2025_oct/exorally/20251020200221_1.webp)
+[![Thumbnail](img/thumbnails/20251020200827_1.webp)](img/2025_oct/exorally/20251020200827_1.webp)
+[![Thumbnail](img/thumbnails/20251020201129_1.webp)](img/2025_oct/exorally/20251020201129_1.webp)
+[![Thumbnail](img/thumbnails/20251020201848_1.webp)](img/2025_oct/exorally/20251020201848_1.webp)
+[![Thumbnail](img/thumbnails/20251020202158_1.webp)](img/2025_oct/exorally/20251020202158_1.webp)
+[![Thumbnail](img/thumbnails/20251020202321_1.webp)](img/2025_oct/exorally/20251020202321_1.webp)
+[![Thumbnail](img/thumbnails/20251020202328_1.webp)](img/2025_oct/exorally/20251020202328_1.webp)
 
 # FUNKYHEART
 
@@ -125,16 +125,16 @@
 > 
 > 🫳  **Feedback**: You "wake up" in a dream where you're a bunny and you bunnyhop to get keys. It's kinda fun, there's autohop button and you can second jump and it's not bad on the platforming and speed mechanics. I did get a key then maybe die and didn't open a door, so I just sorta quit. Music and characters were fun tho. 
 
-[![Thumbnail](img/thumbnails/20251020193152_1.jpg)](img/2025_oct/bunn/20251020193152_1.jpg)
-[![Thumbnail](img/thumbnails/20251020193233_1.jpg)](img/2025_oct/bunn/20251020193233_1.jpg)
-[![Thumbnail](img/thumbnails/20251020193723_1.jpg)](img/2025_oct/bunn/20251020193723_1.jpg)
-[![Thumbnail](img/thumbnails/20251020193802_1.jpg)](img/2025_oct/bunn/20251020193802_1.jpg)
-[![Thumbnail](img/thumbnails/20251020193831_1.jpg)](img/2025_oct/bunn/20251020193831_1.jpg)
-[![Thumbnail](img/thumbnails/20251020193934_1.jpg)](img/2025_oct/bunn/20251020193934_1.jpg)
-[![Thumbnail](img/thumbnails/20251020194143_1.jpg)](img/2025_oct/bunn/20251020194143_1.jpg)
-[![Thumbnail](img/thumbnails/20251020194226_1.jpg)](img/2025_oct/bunn/20251020194226_1.jpg)
-[![Thumbnail](img/thumbnails/20251020194506_1.jpg)](img/2025_oct/bunn/20251020194506_1.jpg)
-[![Thumbnail](img/thumbnails/20251020194553_1.jpg)](img/2025_oct/bunn/20251020194553_1.jpg)
+[![Thumbnail](img/thumbnails/20251020193152_1.webp)](img/2025_oct/bunn/20251020193152_1.webp)
+[![Thumbnail](img/thumbnails/20251020193233_1.webp)](img/2025_oct/bunn/20251020193233_1.webp)
+[![Thumbnail](img/thumbnails/20251020193723_1.webp)](img/2025_oct/bunn/20251020193723_1.webp)
+[![Thumbnail](img/thumbnails/20251020193802_1.webp)](img/2025_oct/bunn/20251020193802_1.webp)
+[![Thumbnail](img/thumbnails/20251020193831_1.webp)](img/2025_oct/bunn/20251020193831_1.webp)
+[![Thumbnail](img/thumbnails/20251020193934_1.webp)](img/2025_oct/bunn/20251020193934_1.webp)
+[![Thumbnail](img/thumbnails/20251020194143_1.webp)](img/2025_oct/bunn/20251020194143_1.webp)
+[![Thumbnail](img/thumbnails/20251020194226_1.webp)](img/2025_oct/bunn/20251020194226_1.webp)
+[![Thumbnail](img/thumbnails/20251020194506_1.webp)](img/2025_oct/bunn/20251020194506_1.webp)
+[![Thumbnail](img/thumbnails/20251020194553_1.webp)](img/2025_oct/bunn/20251020194553_1.webp)
 
 # **ROLLA**
 
@@ -147,14 +147,14 @@
 > 
 > 👎  **Feedback**: Feedback: What makes Katamari Damacy fun is you start the size of a thumbnail and then devour cities. But mostly the music is fun and the stuff you grab sticks to you. Nothing here sticks to you and I played this game twice in 6 minutes. It was meh.
 
-[![Thumbnail](img/thumbnails/20251020191747_1.jpg)](img/2025_october/rolla/20251020191747_1.jpg)
-[![Thumbnail](img/thumbnails/20251020191822_1.jpg)](img/2025_october/rolla/20251020191822_1.jpg)
-[![Thumbnail](img/thumbnails/20251020191833_1.jpg)](img/2025_october/rolla/20251020191833_1.jpg)
-[![Thumbnail](img/thumbnails/20251020191845_1.jpg)](img/2025_october/rolla/20251020191845_1.jpg)
-[![Thumbnail](img/thumbnails/20251020191900_1.jpg)](img/2025_october/rolla/20251020191900_1.jpg)
-[![Thumbnail](img/thumbnails/20251020191909_1.jpg)](img/2025_october/rolla/20251020191909_1.jpg)
-[![Thumbnail](img/thumbnails/20251020192250_1.jpg)](img/2025_october/rolla/20251020192250_1.jpg)
-[![Thumbnail](img/thumbnails/20251020192347_1.jpg)](img/2025_october/rolla/20251020192347_1.jpg)
+[![Thumbnail](img/thumbnails/20251020191747_1.webp)](img/2025_october/rolla/20251020191747_1.webp)
+[![Thumbnail](img/thumbnails/20251020191822_1.webp)](img/2025_october/rolla/20251020191822_1.webp)
+[![Thumbnail](img/thumbnails/20251020191833_1.webp)](img/2025_october/rolla/20251020191833_1.webp)
+[![Thumbnail](img/thumbnails/20251020191845_1.webp)](img/2025_october/rolla/20251020191845_1.webp)
+[![Thumbnail](img/thumbnails/20251020191900_1.webp)](img/2025_october/rolla/20251020191900_1.webp)
+[![Thumbnail](img/thumbnails/20251020191909_1.webp)](img/2025_october/rolla/20251020191909_1.webp)
+[![Thumbnail](img/thumbnails/20251020192250_1.webp)](img/2025_october/rolla/20251020192250_1.webp)
+[![Thumbnail](img/thumbnails/20251020192347_1.webp)](img/2025_october/rolla/20251020192347_1.webp)
 
 # **Lorns Lure**
 
@@ -175,25 +175,25 @@
 > 
 > This is a must purchase. I'm just glad it turned out to be everything I was hoping it was.
 
-[![Thumbnail](img/thumbnails/20251019111546_1.jpg)](img/2025_october/lorns_lure/20251019111546_1.jpg)
-[![Thumbnail](img/thumbnails/20251019111559_1.jpg)](img/2025_october/lorns_lure/20251019111559_1.jpg)
-[![Thumbnail](img/thumbnails/20251019111615_1.jpg)](img/2025_october/lorns_lure/20251019111615_1.jpg)
-[![Thumbnail](img/thumbnails/20251019111951_1.jpg)](img/2025_october/lorns_lure/20251019111951_1.jpg)
-[![Thumbnail](img/thumbnails/20251019112159_1.jpg)](img/2025_october/lorns_lure/20251019112159_1.jpg)
-[![Thumbnail](img/thumbnails/20251019112436_1.jpg)](img/2025_october/lorns_lure/20251019112436_1.jpg)
-[![Thumbnail](img/thumbnails/20251019112609_1.jpg)](img/2025_october/lorns_lure/20251019112609_1.jpg)
-[![Thumbnail](img/thumbnails/20251019112711_1.jpg)](img/2025_october/lorns_lure/20251019112711_1.jpg)
-[![Thumbnail](img/thumbnails/20251019112842_1.jpg)](img/2025_october/lorns_lure/20251019112842_1.jpg)
-[![Thumbnail](img/thumbnails/20251019113304_1.jpg)](img/2025_october/lorns_lure/20251019113304_1.jpg)
-[![Thumbnail](img/thumbnails/20251019113329_1.jpg)](img/2025_october/lorns_lure/20251019113329_1.jpg)
-[![Thumbnail](img/thumbnails/20251019113835_1.jpg)](img/2025_october/lorns_lure/20251019113835_1.jpg)
-[![Thumbnail](img/thumbnails/20251019114406_1.jpg)](img/2025_october/lorns_lure/20251019114406_1.jpg)
-[![Thumbnail](img/thumbnails/20251019114829_1.jpg)](img/2025_october/lorns_lure/20251019114829_1.jpg)
-[![Thumbnail](img/thumbnails/20251019115155_1.jpg)](img/2025_october/lorns_lure/20251019115155_1.jpg)
-[![Thumbnail](img/thumbnails/20251019115442_1.jpg)](img/2025_october/lorns_lure/20251019115442_1.jpg)
-[![Thumbnail](img/thumbnails/20251019120203_1.jpg)](img/2025_october/lorns_lure/20251019120203_1.jpg)
-[![Thumbnail](img/thumbnails/20251019120559_1.jpg)](img/2025_october/lorns_lure/20251019120559_1.jpg)
-[![Thumbnail](img/thumbnails/20251019120853_1.jpg)](img/2025_october/lorns_lure/20251019120853_1.jpg)
+[![Thumbnail](img/thumbnails/20251019111546_1.webp)](img/2025_october/lorns_lure/20251019111546_1.webp)
+[![Thumbnail](img/thumbnails/20251019111559_1.webp)](img/2025_october/lorns_lure/20251019111559_1.webp)
+[![Thumbnail](img/thumbnails/20251019111615_1.webp)](img/2025_october/lorns_lure/20251019111615_1.webp)
+[![Thumbnail](img/thumbnails/20251019111951_1.webp)](img/2025_october/lorns_lure/20251019111951_1.webp)
+[![Thumbnail](img/thumbnails/20251019112159_1.webp)](img/2025_october/lorns_lure/20251019112159_1.webp)
+[![Thumbnail](img/thumbnails/20251019112436_1.webp)](img/2025_october/lorns_lure/20251019112436_1.webp)
+[![Thumbnail](img/thumbnails/20251019112609_1.webp)](img/2025_october/lorns_lure/20251019112609_1.webp)
+[![Thumbnail](img/thumbnails/20251019112711_1.webp)](img/2025_october/lorns_lure/20251019112711_1.webp)
+[![Thumbnail](img/thumbnails/20251019112842_1.webp)](img/2025_october/lorns_lure/20251019112842_1.webp)
+[![Thumbnail](img/thumbnails/20251019113304_1.webp)](img/2025_october/lorns_lure/20251019113304_1.webp)
+[![Thumbnail](img/thumbnails/20251019113329_1.webp)](img/2025_october/lorns_lure/20251019113329_1.webp)
+[![Thumbnail](img/thumbnails/20251019113835_1.webp)](img/2025_october/lorns_lure/20251019113835_1.webp)
+[![Thumbnail](img/thumbnails/20251019114406_1.webp)](img/2025_october/lorns_lure/20251019114406_1.webp)
+[![Thumbnail](img/thumbnails/20251019114829_1.webp)](img/2025_october/lorns_lure/20251019114829_1.webp)
+[![Thumbnail](img/thumbnails/20251019115155_1.webp)](img/2025_october/lorns_lure/20251019115155_1.webp)
+[![Thumbnail](img/thumbnails/20251019115442_1.webp)](img/2025_october/lorns_lure/20251019115442_1.webp)
+[![Thumbnail](img/thumbnails/20251019120203_1.webp)](img/2025_october/lorns_lure/20251019120203_1.webp)
+[![Thumbnail](img/thumbnails/20251019120559_1.webp)](img/2025_october/lorns_lure/20251019120559_1.webp)
+[![Thumbnail](img/thumbnails/20251019120853_1.webp)](img/2025_october/lorns_lure/20251019120853_1.webp)
 
 # Primal Echo Demo
 
@@ -214,14 +214,14 @@
 > 
 > I did that it's clearly a metroidvania. There were MANY sprawling pathways that were "OUT OF DEMO" bounds and that was cool. I wound back at the beginning (secret passage) and quit cause I wasn't sure where to go next. 
 
-[![Thumbnail](img/thumbnails/20251019003343_1.jpg)](img/2025_oct/primalecho/20251019003343_1.jpg)
-[![Thumbnail](img/thumbnails/20251019003444_1.jpg)](img/2025_oct/primalecho/20251019003444_1.jpg)
-[![Thumbnail](img/thumbnails/20251019003945_1.jpg)](img/2025_oct/primalecho/20251019003945_1.jpg)
-[![Thumbnail](img/thumbnails/20251019004020_1.jpg)](img/2025_oct/primalecho/20251019004020_1.jpg)
-[![Thumbnail](img/thumbnails/20251019004215_1.jpg)](img/2025_oct/primalecho/20251019004215_1.jpg)
-[![Thumbnail](img/thumbnails/20251019004402_1.jpg)](img/2025_oct/primalecho/20251019004402_1.jpg)
-[![Thumbnail](img/thumbnails/20251019004906_1.jpg)](img/2025_oct/primalecho/20251019004906_1.jpg)
-[![Thumbnail](img/thumbnails/20251019005700_1.jpg)](img/2025_oct/primalecho/20251019005700_1.jpg)
+[![Thumbnail](img/thumbnails/20251019003343_1.webp)](img/2025_oct/primalecho/20251019003343_1.webp)
+[![Thumbnail](img/thumbnails/20251019003444_1.webp)](img/2025_oct/primalecho/20251019003444_1.webp)
+[![Thumbnail](img/thumbnails/20251019003945_1.webp)](img/2025_oct/primalecho/20251019003945_1.webp)
+[![Thumbnail](img/thumbnails/20251019004020_1.webp)](img/2025_oct/primalecho/20251019004020_1.webp)
+[![Thumbnail](img/thumbnails/20251019004215_1.webp)](img/2025_oct/primalecho/20251019004215_1.webp)
+[![Thumbnail](img/thumbnails/20251019004402_1.webp)](img/2025_oct/primalecho/20251019004402_1.webp)
+[![Thumbnail](img/thumbnails/20251019004906_1.webp)](img/2025_oct/primalecho/20251019004906_1.webp)
+[![Thumbnail](img/thumbnails/20251019005700_1.webp)](img/2025_oct/primalecho/20251019005700_1.webp)
 
 # Beyond the Doors
 
@@ -244,16 +244,16 @@
 > 
 > ...... this demo was so intruiging in that its entire premise is a mystery. Literally the screenshots brought me in and I didn't even read the description. 
 
-[![Thumbnail](img/thumbnails/20251018222910_1.jpg)](img/2025_oct/beyondthedoors/20251018222910_1.jpg)
-[![Thumbnail](img/thumbnails/20251018222918_1.jpg)](img/2025_oct/beyondthedoors/20251018222918_1.jpg)
-[![Thumbnail](img/thumbnails/20251018223224_1.jpg)](img/2025_oct/beyondthedoors/20251018223224_1.jpg)
-[![Thumbnail](img/thumbnails/20251018223925_1.jpg)](img/2025_oct/beyondthedoors/20251018223925_1.jpg)
-[![Thumbnail](img/thumbnails/20251018224132_1.jpg)](img/2025_oct/beyondthedoors/20251018224132_1.jpg)
-[![Thumbnail](img/thumbnails/20251018224214_1.jpg)](img/2025_oct/beyondthedoors/20251018224214_1.jpg)
-[![Thumbnail](img/thumbnails/20251018224442_1.jpg)](img/2025_oct/beyondthedoors/20251018224442_1.jpg)
-[![Thumbnail](img/thumbnails/20251018232045_1.jpg)](img/2025_oct/beyondthedoors/20251018232045_1.jpg)
-[![Thumbnail](img/thumbnails/20251018232811_1.jpg)](img/2025_oct/beyondthedoors/20251018232811_1.jpg)
-[![Thumbnail](img/thumbnails/20251018233651_1.jpg)](img/2025_oct/beyondthedoors/20251018233651_1.jpg)
+[![Thumbnail](img/thumbnails/20251018222910_1.webp)](img/2025_oct/beyondthedoors/20251018222910_1.webp)
+[![Thumbnail](img/thumbnails/20251018222918_1.webp)](img/2025_oct/beyondthedoors/20251018222918_1.webp)
+[![Thumbnail](img/thumbnails/20251018223224_1.webp)](img/2025_oct/beyondthedoors/20251018223224_1.webp)
+[![Thumbnail](img/thumbnails/20251018223925_1.webp)](img/2025_oct/beyondthedoors/20251018223925_1.webp)
+[![Thumbnail](img/thumbnails/20251018224132_1.webp)](img/2025_oct/beyondthedoors/20251018224132_1.webp)
+[![Thumbnail](img/thumbnails/20251018224214_1.webp)](img/2025_oct/beyondthedoors/20251018224214_1.webp)
+[![Thumbnail](img/thumbnails/20251018224442_1.webp)](img/2025_oct/beyondthedoors/20251018224442_1.webp)
+[![Thumbnail](img/thumbnails/20251018232045_1.webp)](img/2025_oct/beyondthedoors/20251018232045_1.webp)
+[![Thumbnail](img/thumbnails/20251018232811_1.webp)](img/2025_oct/beyondthedoors/20251018232811_1.webp)
+[![Thumbnail](img/thumbnails/20251018233651_1.webp)](img/2025_oct/beyondthedoors/20251018233651_1.webp)
 
 # Skate Story
 
@@ -272,31 +272,31 @@
 > 
 > The music is phenomenal, gameplay, atmosphere - everything. So so great. 
 
-[![Thumbnail](img/thumbnails/20251018190007_1.jpg)](img/2025_oct/skatestory/20251018190007_1.jpg)
-[![Thumbnail](img/thumbnails/20251018190121_1.jpg)](img/2025_oct/skatestory/20251018190121_1.jpg)
-[![Thumbnail](img/thumbnails/20251018190153_1.jpg)](img/2025_oct/skatestory/20251018190153_1.jpg)
-[![Thumbnail](img/thumbnails/20251018190427_1.jpg)](img/2025_oct/skatestory/20251018190427_1.jpg)
-[![Thumbnail](img/thumbnails/20251018190552_1.jpg)](img/2025_oct/skatestory/20251018190552_1.jpg)
-[![Thumbnail](img/thumbnails/20251018190644_1.jpg)](img/2025_oct/skatestory/20251018190644_1.jpg)
-[![Thumbnail](img/thumbnails/20251018190918_1.jpg)](img/2025_oct/skatestory/20251018190918_1.jpg)
-[![Thumbnail](img/thumbnails/20251018190955_1.jpg)](img/2025_oct/skatestory/20251018190955_1.jpg)
-[![Thumbnail](img/thumbnails/20251018191041_1.jpg)](img/2025_oct/skatestory/20251018191041_1.jpg)
-[![Thumbnail](img/thumbnails/20251018191137_1.jpg)](img/2025_oct/skatestory/20251018191137_1.jpg)
-[![Thumbnail](img/thumbnails/20251018191142_1.jpg)](img/2025_oct/skatestory/20251018191142_1.jpg)
-[![Thumbnail](img/thumbnails/20251018191250_1.jpg)](img/2025_oct/skatestory/20251018191250_1.jpg)
-[![Thumbnail](img/thumbnails/20251018192004_1.jpg)](img/2025_oct/skatestory/20251018192004_1.jpg)
-[![Thumbnail](img/thumbnails/20251018192150_1.jpg)](img/2025_oct/skatestory/20251018192150_1.jpg)
-[![Thumbnail](img/thumbnails/20251018192634_1.jpg)](img/2025_oct/skatestory/20251018192634_1.jpg)
-[![Thumbnail](img/thumbnails/20251018193022_1.jpg)](img/2025_oct/skatestory/20251018193022_1.jpg)
-[![Thumbnail](img/thumbnails/20251018193104_1.jpg)](img/2025_oct/skatestory/20251018193104_1.jpg)
-[![Thumbnail](img/thumbnails/20251018193256_1.jpg)](img/2025_oct/skatestory/20251018193256_1.jpg)
-[![Thumbnail](img/thumbnails/20251018194041_1.jpg)](img/2025_oct/skatestory/20251018194041_1.jpg)
-[![Thumbnail](img/thumbnails/20251018194115_1.jpg)](img/2025_oct/skatestory/20251018194115_1.jpg)
-[![Thumbnail](img/thumbnails/20251018194128_1.jpg)](img/2025_oct/skatestory/20251018194128_1.jpg)
-[![Thumbnail](img/thumbnails/20251018194339_1.jpg)](img/2025_oct/skatestory/20251018194339_1.jpg)
-[![Thumbnail](img/thumbnails/20251018194353_1.jpg)](img/2025_oct/skatestory/20251018194353_1.jpg)
-[![Thumbnail](img/thumbnails/20251018194440_1.jpg)](img/2025_oct/skatestory/20251018194440_1.jpg)
-[![Thumbnail](img/thumbnails/20251018194446_1.jpg)](img/2025_oct/skatestory/20251018194446_1.jpg)
+[![Thumbnail](img/thumbnails/20251018190007_1.webp)](img/2025_oct/skatestory/20251018190007_1.webp)
+[![Thumbnail](img/thumbnails/20251018190121_1.webp)](img/2025_oct/skatestory/20251018190121_1.webp)
+[![Thumbnail](img/thumbnails/20251018190153_1.webp)](img/2025_oct/skatestory/20251018190153_1.webp)
+[![Thumbnail](img/thumbnails/20251018190427_1.webp)](img/2025_oct/skatestory/20251018190427_1.webp)
+[![Thumbnail](img/thumbnails/20251018190552_1.webp)](img/2025_oct/skatestory/20251018190552_1.webp)
+[![Thumbnail](img/thumbnails/20251018190644_1.webp)](img/2025_oct/skatestory/20251018190644_1.webp)
+[![Thumbnail](img/thumbnails/20251018190918_1.webp)](img/2025_oct/skatestory/20251018190918_1.webp)
+[![Thumbnail](img/thumbnails/20251018190955_1.webp)](img/2025_oct/skatestory/20251018190955_1.webp)
+[![Thumbnail](img/thumbnails/20251018191041_1.webp)](img/2025_oct/skatestory/20251018191041_1.webp)
+[![Thumbnail](img/thumbnails/20251018191137_1.webp)](img/2025_oct/skatestory/20251018191137_1.webp)
+[![Thumbnail](img/thumbnails/20251018191142_1.webp)](img/2025_oct/skatestory/20251018191142_1.webp)
+[![Thumbnail](img/thumbnails/20251018191250_1.webp)](img/2025_oct/skatestory/20251018191250_1.webp)
+[![Thumbnail](img/thumbnails/20251018192004_1.webp)](img/2025_oct/skatestory/20251018192004_1.webp)
+[![Thumbnail](img/thumbnails/20251018192150_1.webp)](img/2025_oct/skatestory/20251018192150_1.webp)
+[![Thumbnail](img/thumbnails/20251018192634_1.webp)](img/2025_oct/skatestory/20251018192634_1.webp)
+[![Thumbnail](img/thumbnails/20251018193022_1.webp)](img/2025_oct/skatestory/20251018193022_1.webp)
+[![Thumbnail](img/thumbnails/20251018193104_1.webp)](img/2025_oct/skatestory/20251018193104_1.webp)
+[![Thumbnail](img/thumbnails/20251018193256_1.webp)](img/2025_oct/skatestory/20251018193256_1.webp)
+[![Thumbnail](img/thumbnails/20251018194041_1.webp)](img/2025_oct/skatestory/20251018194041_1.webp)
+[![Thumbnail](img/thumbnails/20251018194115_1.webp)](img/2025_oct/skatestory/20251018194115_1.webp)
+[![Thumbnail](img/thumbnails/20251018194128_1.webp)](img/2025_oct/skatestory/20251018194128_1.webp)
+[![Thumbnail](img/thumbnails/20251018194339_1.webp)](img/2025_oct/skatestory/20251018194339_1.webp)
+[![Thumbnail](img/thumbnails/20251018194353_1.webp)](img/2025_oct/skatestory/20251018194353_1.webp)
+[![Thumbnail](img/thumbnails/20251018194440_1.webp)](img/2025_oct/skatestory/20251018194440_1.webp)
+[![Thumbnail](img/thumbnails/20251018194446_1.webp)](img/2025_oct/skatestory/20251018194446_1.webp)
 
 # Demon Tides Demo
 
@@ -317,20 +317,20 @@
 > 
 > This is really, REALLY good. 
 
-[![Thumbnail](img/thumbnails/20251018160200_1.jpg)](img/2025_oct/demontides/20251018160200_1.jpg)
-[![Thumbnail](img/thumbnails/20251018160405_1.jpg)](img/2025_oct/demontides/20251018160405_1.jpg)
-[![Thumbnail](img/thumbnails/20251018160749_1.jpg)](img/2025_oct/demontides/20251018160749_1.jpg)
-[![Thumbnail](img/thumbnails/20251018160755_1.jpg)](img/2025_oct/demontides/20251018160755_1.jpg)
-[![Thumbnail](img/thumbnails/20251018162146_1.jpg)](img/2025_oct/demontides/20251018162146_1.jpg)
-[![Thumbnail](img/thumbnails/20251018162420_1.jpg)](img/2025_oct/demontides/20251018162420_1.jpg)
-[![Thumbnail](img/thumbnails/20251018162613_1.jpg)](img/2025_oct/demontides/20251018162613_1.jpg)
-[![Thumbnail](img/thumbnails/20251018165345_1.jpg)](img/2025_oct/demontides/20251018165345_1.jpg)
-[![Thumbnail](img/thumbnails/20251018165531_1.jpg)](img/2025_oct/demontides/20251018165531_1.jpg)
-[![Thumbnail](img/thumbnails/20251018165610_1.jpg)](img/2025_oct/demontides/20251018165610_1.jpg)
-[![Thumbnail](img/thumbnails/20251018172549_1.jpg)](img/2025_oct/demontides/20251018172549_1.jpg)
-[![Thumbnail](img/thumbnails/20251018172615_1.jpg)](img/2025_oct/demontides/20251018172615_1.jpg)
-[![Thumbnail](img/thumbnails/20251018174102_1.jpg)](img/2025_oct/demontides/20251018174102_1.jpg)
-[![Thumbnail](img/thumbnails/20251018175159_1.jpg)](img/2025_oct/demontides/20251018175159_1.jpg)
+[![Thumbnail](img/thumbnails/20251018160200_1.webp)](img/2025_oct/demontides/20251018160200_1.webp)
+[![Thumbnail](img/thumbnails/20251018160405_1.webp)](img/2025_oct/demontides/20251018160405_1.webp)
+[![Thumbnail](img/thumbnails/20251018160749_1.webp)](img/2025_oct/demontides/20251018160749_1.webp)
+[![Thumbnail](img/thumbnails/20251018160755_1.webp)](img/2025_oct/demontides/20251018160755_1.webp)
+[![Thumbnail](img/thumbnails/20251018162146_1.webp)](img/2025_oct/demontides/20251018162146_1.webp)
+[![Thumbnail](img/thumbnails/20251018162420_1.webp)](img/2025_oct/demontides/20251018162420_1.webp)
+[![Thumbnail](img/thumbnails/20251018162613_1.webp)](img/2025_oct/demontides/20251018162613_1.webp)
+[![Thumbnail](img/thumbnails/20251018165345_1.webp)](img/2025_oct/demontides/20251018165345_1.webp)
+[![Thumbnail](img/thumbnails/20251018165531_1.webp)](img/2025_oct/demontides/20251018165531_1.webp)
+[![Thumbnail](img/thumbnails/20251018165610_1.webp)](img/2025_oct/demontides/20251018165610_1.webp)
+[![Thumbnail](img/thumbnails/20251018172549_1.webp)](img/2025_oct/demontides/20251018172549_1.webp)
+[![Thumbnail](img/thumbnails/20251018172615_1.webp)](img/2025_oct/demontides/20251018172615_1.webp)
+[![Thumbnail](img/thumbnails/20251018174102_1.webp)](img/2025_oct/demontides/20251018174102_1.webp)
+[![Thumbnail](img/thumbnails/20251018175159_1.webp)](img/2025_oct/demontides/20251018175159_1.webp)
 
 # Mr Sleepy Man
 
@@ -343,14 +343,14 @@
 > 
 > 👎  **Feedback**: unfortunately a dud for me. A silly little indie platformer and good use of music - but didn't hold a candle to last year's `Orbos Exodus` and I just wanted to play `Mario Sunshine` or a demo I hadn't tried yet `Demon Tides`
 
-[![Thumbnail](img/thumbnails/20251018152255_1.jpg)](img/2025_oct/mrsleepyman/20251018152255_1.jpg)
-[![Thumbnail](img/thumbnails/20251018152347_1.jpg)](img/2025_oct/mrsleepyman/20251018152347_1.jpg)
-[![Thumbnail](img/thumbnails/20251018152625_1.jpg)](img/2025_oct/mrsleepyman/20251018152625_1.jpg)
-[![Thumbnail](img/thumbnails/20251018152708_1.jpg)](img/2025_oct/mrsleepyman/20251018152708_1.jpg)
-[![Thumbnail](img/thumbnails/20251018154659_1.jpg)](img/2025_oct/mrsleepyman/20251018154659_1.jpg)
-[![Thumbnail](img/thumbnails/20251018154732_1.jpg)](img/2025_oct/mrsleepyman/20251018154732_1.jpg)
-[![Thumbnail](img/thumbnails/20251018154743_1.jpg)](img/2025_oct/mrsleepyman/20251018154743_1.jpg)
-[![Thumbnail](img/thumbnails/20251018154835_1.jpg)](img/2025_oct/mrsleepyman/20251018154835_1.jpg)
+[![Thumbnail](img/thumbnails/20251018152255_1.webp)](img/2025_oct/mrsleepyman/20251018152255_1.webp)
+[![Thumbnail](img/thumbnails/20251018152347_1.webp)](img/2025_oct/mrsleepyman/20251018152347_1.webp)
+[![Thumbnail](img/thumbnails/20251018152625_1.webp)](img/2025_oct/mrsleepyman/20251018152625_1.webp)
+[![Thumbnail](img/thumbnails/20251018152708_1.webp)](img/2025_oct/mrsleepyman/20251018152708_1.webp)
+[![Thumbnail](img/thumbnails/20251018154659_1.webp)](img/2025_oct/mrsleepyman/20251018154659_1.webp)
+[![Thumbnail](img/thumbnails/20251018154732_1.webp)](img/2025_oct/mrsleepyman/20251018154732_1.webp)
+[![Thumbnail](img/thumbnails/20251018154743_1.webp)](img/2025_oct/mrsleepyman/20251018154743_1.webp)
+[![Thumbnail](img/thumbnails/20251018154835_1.webp)](img/2025_oct/mrsleepyman/20251018154835_1.webp)
 
 # No Players Online
 
@@ -365,16 +365,16 @@
 > 
 > It's kinda neat and creepy but arbitrarily guessing the next combination the game wanted me to do (I guess glowing means something) - I got stuck. It's possibly non-linear which makes it more like a puzzle - just a puzzle I'm not sure I have patience beyond this. 
 
-[![Thumbnail](img/thumbnails/20251018134959_1.jpg)](img/2025_oct/noplayersonline/20251018134959_1.jpg)
-[![Thumbnail](img/thumbnails/20251018135125_1.jpg)](img/2025_oct/noplayersonline/20251018135125_1.jpg)
-[![Thumbnail](img/thumbnails/20251018135136_1.jpg)](img/2025_oct/noplayersonline/20251018135136_1.jpg)
-[![Thumbnail](img/thumbnails/20251018135220_1.jpg)](img/2025_oct/noplayersonline/20251018135220_1.jpg)
-[![Thumbnail](img/thumbnails/20251018135820_1.jpg)](img/2025_oct/noplayersonline/20251018135820_1.jpg)
-[![Thumbnail](img/thumbnails/20251018140225_1.jpg)](img/2025_oct/noplayersonline/20251018140225_1.jpg)
-[![Thumbnail](img/thumbnails/20251018140310_1.jpg)](img/2025_oct/noplayersonline/20251018140310_1.jpg)
-[![Thumbnail](img/thumbnails/20251018140500_1.jpg)](img/2025_oct/noplayersonline/20251018140500_1.jpg)
-[![Thumbnail](img/thumbnails/20251018140557_1.jpg)](img/2025_oct/noplayersonline/20251018140557_1.jpg)
-[![Thumbnail](img/thumbnails/20251018140612_1.jpg)](img/2025_oct/noplayersonline/20251018140612_1.jpg)
+[![Thumbnail](img/thumbnails/20251018134959_1.webp)](img/2025_oct/noplayersonline/20251018134959_1.webp)
+[![Thumbnail](img/thumbnails/20251018135125_1.webp)](img/2025_oct/noplayersonline/20251018135125_1.webp)
+[![Thumbnail](img/thumbnails/20251018135136_1.webp)](img/2025_oct/noplayersonline/20251018135136_1.webp)
+[![Thumbnail](img/thumbnails/20251018135220_1.webp)](img/2025_oct/noplayersonline/20251018135220_1.webp)
+[![Thumbnail](img/thumbnails/20251018135820_1.webp)](img/2025_oct/noplayersonline/20251018135820_1.webp)
+[![Thumbnail](img/thumbnails/20251018140225_1.webp)](img/2025_oct/noplayersonline/20251018140225_1.webp)
+[![Thumbnail](img/thumbnails/20251018140310_1.webp)](img/2025_oct/noplayersonline/20251018140310_1.webp)
+[![Thumbnail](img/thumbnails/20251018140500_1.webp)](img/2025_oct/noplayersonline/20251018140500_1.webp)
+[![Thumbnail](img/thumbnails/20251018140557_1.webp)](img/2025_oct/noplayersonline/20251018140557_1.webp)
+[![Thumbnail](img/thumbnails/20251018140612_1.webp)](img/2025_oct/noplayersonline/20251018140612_1.webp)
 
 # Painkiller
 
@@ -387,11 +387,11 @@
 > 
 > 👎  **Feedback**: You kill demons in pergatory. I was pretty bored actually I think cause it just puts you in a room and kill everything that spawns in until the door opens. It's multiplayer focused, so offline the 2 bots do everything. I couldn't see what was going on half the time. It tries to be Vermintide or co-op doom. Meh
 
-[![Thumbnail](img/thumbnails/20251018130623_1.jpg)](img/2025_oct/painkiller/20251018130623_1.jpg)
-[![Thumbnail](img/thumbnails/20251018131057_1.jpg)](img/2025_oct/painkiller/20251018131057_1.jpg)
-[![Thumbnail](img/thumbnails/20251018131610_1.jpg)](img/2025_oct/painkiller/20251018131610_1.jpg)
-[![Thumbnail](img/thumbnails/20251018132347_1.jpg)](img/2025_oct/painkiller/20251018132347_1.jpg)
-[![Thumbnail](img/thumbnails/20251018132920_1.jpg)](img/2025_oct/painkiller/20251018132920_1.jpg)
+[![Thumbnail](img/thumbnails/20251018130623_1.webp)](img/2025_oct/painkiller/20251018130623_1.webp)
+[![Thumbnail](img/thumbnails/20251018131057_1.webp)](img/2025_oct/painkiller/20251018131057_1.webp)
+[![Thumbnail](img/thumbnails/20251018131610_1.webp)](img/2025_oct/painkiller/20251018131610_1.webp)
+[![Thumbnail](img/thumbnails/20251018132347_1.webp)](img/2025_oct/painkiller/20251018132347_1.webp)
+[![Thumbnail](img/thumbnails/20251018132920_1.webp)](img/2025_oct/painkiller/20251018132920_1.webp)
 
 # Final Sentence Demo
 
@@ -414,11 +414,11 @@
 > 
 > Millenials have an unfair advantage in this game, I AM CERTAIN. 
 
-[![Thumbnail](img/thumbnails/a.jpg)](img/2025_oct/finalsentence/a.jpg)
-[![Thumbnail](img/thumbnails/b.jpg)](img/2025_oct/finalsentence/b.jpg)
-[![Thumbnail](img/thumbnails/c.jpg)](img/2025_oct/finalsentence/c.jpg)
-[![Thumbnail](img/thumbnails/d.jpg)](img/2025_oct/finalsentence/d.jpg)
-[![Thumbnail](img/thumbnails/e.jpg)](img/2025_oct/finalsentence/e.jpg)
+[![Thumbnail](img/thumbnails/a.webp)](img/2025_oct/finalsentence/a.webp)
+[![Thumbnail](img/thumbnails/b.webp)](img/2025_oct/finalsentence/b.webp)
+[![Thumbnail](img/thumbnails/c.webp)](img/2025_oct/finalsentence/c.webp)
+[![Thumbnail](img/thumbnails/d.webp)](img/2025_oct/finalsentence/d.webp)
+[![Thumbnail](img/thumbnails/e.webp)](img/2025_oct/finalsentence/e.webp)
 
 # **Neon Divide**
 
@@ -437,23 +437,23 @@
 > 
 > I wish it had the gameplay of the last game [Homura Hime](#homura-hime) cause the space/future setting was neat.
 
-[![Thumbnail](img/thumbnails/20251015215558_1.jpg)](img/2025_october/neon_divide/20251015215558_1.jpg)
-[![Thumbnail](img/thumbnails/20251015220312_1.jpg)](img/2025_october/neon_divide/20251015220312_1.jpg)
-[![Thumbnail](img/thumbnails/20251015220646_1.jpg)](img/2025_october/neon_divide/20251015220646_1.jpg)
-[![Thumbnail](img/thumbnails/20251015220741_1.jpg)](img/2025_october/neon_divide/20251015220741_1.jpg)
-[![Thumbnail](img/thumbnails/20251015220746_1.jpg)](img/2025_october/neon_divide/20251015220746_1.jpg)
-[![Thumbnail](img/thumbnails/20251015220821_1.jpg)](img/2025_october/neon_divide/20251015220821_1.jpg)
-[![Thumbnail](img/thumbnails/20251015221020_1.jpg)](img/2025_october/neon_divide/20251015221020_1.jpg)
-[![Thumbnail](img/thumbnails/20251015221229_1.jpg)](img/2025_october/neon_divide/20251015221229_1.jpg)
-[![Thumbnail](img/thumbnails/20251015221243_1.jpg)](img/2025_october/neon_divide/20251015221243_1.jpg)
-[![Thumbnail](img/thumbnails/20251015221249_1.jpg)](img/2025_october/neon_divide/20251015221249_1.jpg)
-[![Thumbnail](img/thumbnails/20251015221251_1.jpg)](img/2025_october/neon_divide/20251015221251_1.jpg)
-[![Thumbnail](img/thumbnails/20251015221326_1.jpg)](img/2025_october/neon_divide/20251015221326_1.jpg)
-[![Thumbnail](img/thumbnails/20251015221546_1.jpg)](img/2025_october/neon_divide/20251015221546_1.jpg)
-[![Thumbnail](img/thumbnails/20251015221623_1.jpg)](img/2025_october/neon_divide/20251015221623_1.jpg)
-[![Thumbnail](img/thumbnails/20251015221832_1.jpg)](img/2025_october/neon_divide/20251015221832_1.jpg)
-[![Thumbnail](img/thumbnails/20251015222008_1.jpg)](img/2025_october/neon_divide/20251015222008_1.jpg)
-[![Thumbnail](img/thumbnails/20251015222221_1.jpg)](img/2025_october/neon_divide/20251015222221_1.jpg)
+[![Thumbnail](img/thumbnails/20251015215558_1.webp)](img/2025_october/neon_divide/20251015215558_1.webp)
+[![Thumbnail](img/thumbnails/20251015220312_1.webp)](img/2025_october/neon_divide/20251015220312_1.webp)
+[![Thumbnail](img/thumbnails/20251015220646_1.webp)](img/2025_october/neon_divide/20251015220646_1.webp)
+[![Thumbnail](img/thumbnails/20251015220741_1.webp)](img/2025_october/neon_divide/20251015220741_1.webp)
+[![Thumbnail](img/thumbnails/20251015220746_1.webp)](img/2025_october/neon_divide/20251015220746_1.webp)
+[![Thumbnail](img/thumbnails/20251015220821_1.webp)](img/2025_october/neon_divide/20251015220821_1.webp)
+[![Thumbnail](img/thumbnails/20251015221020_1.webp)](img/2025_october/neon_divide/20251015221020_1.webp)
+[![Thumbnail](img/thumbnails/20251015221229_1.webp)](img/2025_october/neon_divide/20251015221229_1.webp)
+[![Thumbnail](img/thumbnails/20251015221243_1.webp)](img/2025_october/neon_divide/20251015221243_1.webp)
+[![Thumbnail](img/thumbnails/20251015221249_1.webp)](img/2025_october/neon_divide/20251015221249_1.webp)
+[![Thumbnail](img/thumbnails/20251015221251_1.webp)](img/2025_october/neon_divide/20251015221251_1.webp)
+[![Thumbnail](img/thumbnails/20251015221326_1.webp)](img/2025_october/neon_divide/20251015221326_1.webp)
+[![Thumbnail](img/thumbnails/20251015221546_1.webp)](img/2025_october/neon_divide/20251015221546_1.webp)
+[![Thumbnail](img/thumbnails/20251015221623_1.webp)](img/2025_october/neon_divide/20251015221623_1.webp)
+[![Thumbnail](img/thumbnails/20251015221832_1.webp)](img/2025_october/neon_divide/20251015221832_1.webp)
+[![Thumbnail](img/thumbnails/20251015222008_1.webp)](img/2025_october/neon_divide/20251015222008_1.webp)
+[![Thumbnail](img/thumbnails/20251015222221_1.webp)](img/2025_october/neon_divide/20251015222221_1.webp)
 
 # **Homura Hime**
 
@@ -470,21 +470,21 @@
 > 
 > But it was fun enough that I did the boss fight multiple times.
 
-[![Thumbnail](img/thumbnails/20251015210534_1.jpg)](img/2025_october/homura_hime/20251015210534_1.jpg)
-[![Thumbnail](img/thumbnails/20251015210652_1.jpg)](img/2025_october/homura_hime/20251015210652_1.jpg)
-[![Thumbnail](img/thumbnails/20251015210914_1.jpg)](img/2025_october/homura_hime/20251015210914_1.jpg)
-[![Thumbnail](img/thumbnails/20251015211952_1.jpg)](img/2025_october/homura_hime/20251015211952_1.jpg)
-[![Thumbnail](img/thumbnails/20251015212220_1.jpg)](img/2025_october/homura_hime/20251015212220_1.jpg)
-[![Thumbnail](img/thumbnails/20251015212431_1.jpg)](img/2025_october/homura_hime/20251015212431_1.jpg)
-[![Thumbnail](img/thumbnails/20251015212445_1.jpg)](img/2025_october/homura_hime/20251015212445_1.jpg)
-[![Thumbnail](img/thumbnails/20251015212731_1.jpg)](img/2025_october/homura_hime/20251015212731_1.jpg)
-[![Thumbnail](img/thumbnails/20251015213029_1.jpg)](img/2025_october/homura_hime/20251015213029_1.jpg)
-[![Thumbnail](img/thumbnails/20251015213143_1.jpg)](img/2025_october/homura_hime/20251015213143_1.jpg)
-[![Thumbnail](img/thumbnails/20251015213203_1.jpg)](img/2025_october/homura_hime/20251015213203_1.jpg)
-[![Thumbnail](img/thumbnails/20251015213232_1.jpg)](img/2025_october/homura_hime/20251015213232_1.jpg)
-[![Thumbnail](img/thumbnails/20251015213645_1.jpg)](img/2025_october/homura_hime/20251015213645_1.jpg)
-[![Thumbnail](img/thumbnails/20251015213823_1.jpg)](img/2025_october/homura_hime/20251015213823_1.jpg)
-[![Thumbnail](img/thumbnails/20251015214100_1.jpg)](img/2025_october/homura_hime/20251015214100_1.jpg)
+[![Thumbnail](img/thumbnails/20251015210534_1.webp)](img/2025_october/homura_hime/20251015210534_1.webp)
+[![Thumbnail](img/thumbnails/20251015210652_1.webp)](img/2025_october/homura_hime/20251015210652_1.webp)
+[![Thumbnail](img/thumbnails/20251015210914_1.webp)](img/2025_october/homura_hime/20251015210914_1.webp)
+[![Thumbnail](img/thumbnails/20251015211952_1.webp)](img/2025_october/homura_hime/20251015211952_1.webp)
+[![Thumbnail](img/thumbnails/20251015212220_1.webp)](img/2025_october/homura_hime/20251015212220_1.webp)
+[![Thumbnail](img/thumbnails/20251015212431_1.webp)](img/2025_october/homura_hime/20251015212431_1.webp)
+[![Thumbnail](img/thumbnails/20251015212445_1.webp)](img/2025_october/homura_hime/20251015212445_1.webp)
+[![Thumbnail](img/thumbnails/20251015212731_1.webp)](img/2025_october/homura_hime/20251015212731_1.webp)
+[![Thumbnail](img/thumbnails/20251015213029_1.webp)](img/2025_october/homura_hime/20251015213029_1.webp)
+[![Thumbnail](img/thumbnails/20251015213143_1.webp)](img/2025_october/homura_hime/20251015213143_1.webp)
+[![Thumbnail](img/thumbnails/20251015213203_1.webp)](img/2025_october/homura_hime/20251015213203_1.webp)
+[![Thumbnail](img/thumbnails/20251015213232_1.webp)](img/2025_october/homura_hime/20251015213232_1.webp)
+[![Thumbnail](img/thumbnails/20251015213645_1.webp)](img/2025_october/homura_hime/20251015213645_1.webp)
+[![Thumbnail](img/thumbnails/20251015213823_1.webp)](img/2025_october/homura_hime/20251015213823_1.webp)
+[![Thumbnail](img/thumbnails/20251015214100_1.webp)](img/2025_october/homura_hime/20251015214100_1.webp)
 
 # House of Necrosis Demo
 
@@ -505,20 +505,20 @@
 > 
 > The boss was hard, I warped out (item). 
 
-[![Thumbnail](img/thumbnails/20251014213553_1.jpg)](img/2025_oct/houseofnecrosis/20251014213553_1.jpg)
-[![Thumbnail](img/thumbnails/20251014213604_1.jpg)](img/2025_oct/houseofnecrosis/20251014213604_1.jpg)
-[![Thumbnail](img/thumbnails/20251014213621_1.jpg)](img/2025_oct/houseofnecrosis/20251014213621_1.jpg)
-[![Thumbnail](img/thumbnails/20251014213754_1.jpg)](img/2025_oct/houseofnecrosis/20251014213754_1.jpg)
-[![Thumbnail](img/thumbnails/20251014213757_1.jpg)](img/2025_oct/houseofnecrosis/20251014213757_1.jpg)
-[![Thumbnail](img/thumbnails/20251014214326_1.jpg)](img/2025_oct/houseofnecrosis/20251014214326_1.jpg)
-[![Thumbnail](img/thumbnails/20251014214350_1.jpg)](img/2025_oct/houseofnecrosis/20251014214350_1.jpg)
-[![Thumbnail](img/thumbnails/20251014214430_1.jpg)](img/2025_oct/houseofnecrosis/20251014214430_1.jpg)
-[![Thumbnail](img/thumbnails/20251014214550_1.jpg)](img/2025_oct/houseofnecrosis/20251014214550_1.jpg)
-[![Thumbnail](img/thumbnails/20251014214812_2.jpg)](img/2025_oct/houseofnecrosis/20251014214812_2.jpg)
-[![Thumbnail](img/thumbnails/20251014215730_1.jpg)](img/2025_oct/houseofnecrosis/20251014215730_1.jpg)
-[![Thumbnail](img/thumbnails/20251014220042_1.jpg)](img/2025_oct/houseofnecrosis/20251014220042_1.jpg)
-[![Thumbnail](img/thumbnails/20251014220612_1.jpg)](img/2025_oct/houseofnecrosis/20251014220612_1.jpg)
-[![Thumbnail](img/thumbnails/20251014221124_1.jpg)](img/2025_oct/houseofnecrosis/20251014221124_1.jpg)
+[![Thumbnail](img/thumbnails/20251014213553_1.webp)](img/2025_oct/houseofnecrosis/20251014213553_1.webp)
+[![Thumbnail](img/thumbnails/20251014213604_1.webp)](img/2025_oct/houseofnecrosis/20251014213604_1.webp)
+[![Thumbnail](img/thumbnails/20251014213621_1.webp)](img/2025_oct/houseofnecrosis/20251014213621_1.webp)
+[![Thumbnail](img/thumbnails/20251014213754_1.webp)](img/2025_oct/houseofnecrosis/20251014213754_1.webp)
+[![Thumbnail](img/thumbnails/20251014213757_1.webp)](img/2025_oct/houseofnecrosis/20251014213757_1.webp)
+[![Thumbnail](img/thumbnails/20251014214326_1.webp)](img/2025_oct/houseofnecrosis/20251014214326_1.webp)
+[![Thumbnail](img/thumbnails/20251014214350_1.webp)](img/2025_oct/houseofnecrosis/20251014214350_1.webp)
+[![Thumbnail](img/thumbnails/20251014214430_1.webp)](img/2025_oct/houseofnecrosis/20251014214430_1.webp)
+[![Thumbnail](img/thumbnails/20251014214550_1.webp)](img/2025_oct/houseofnecrosis/20251014214550_1.webp)
+[![Thumbnail](img/thumbnails/20251014214812_2.webp)](img/2025_oct/houseofnecrosis/20251014214812_2.webp)
+[![Thumbnail](img/thumbnails/20251014215730_1.webp)](img/2025_oct/houseofnecrosis/20251014215730_1.webp)
+[![Thumbnail](img/thumbnails/20251014220042_1.webp)](img/2025_oct/houseofnecrosis/20251014220042_1.webp)
+[![Thumbnail](img/thumbnails/20251014220612_1.webp)](img/2025_oct/houseofnecrosis/20251014220612_1.webp)
+[![Thumbnail](img/thumbnails/20251014221124_1.webp)](img/2025_oct/houseofnecrosis/20251014221124_1.webp)
 
 # Megabonk
 
@@ -531,15 +531,15 @@
 > 
 > 👍  **Feedback**: Yeah I can see why this is popular - it's vampire survivors but 3D. And it does the chest/loot addictive stuff I noticed the last one was missing. MEGABONK does have one interesting mechanic the "bonk"... basicaly some enemies explode and it can fling you across the map. And that can be to your advantage (or not). 
 
-[![Thumbnail](img/thumbnails/20251014212218_1.jpg)](img/2025_oct/megabonk/20251014212218_1.jpg)
-[![Thumbnail](img/thumbnails/20251014212246_1.jpg)](img/2025_oct/megabonk/20251014212246_1.jpg)
-[![Thumbnail](img/thumbnails/20251014212257_1.jpg)](img/2025_oct/megabonk/20251014212257_1.jpg)
-[![Thumbnail](img/thumbnails/20251014212332_1.jpg)](img/2025_oct/megabonk/20251014212332_1.jpg)
-[![Thumbnail](img/thumbnails/20251014212412_1.jpg)](img/2025_oct/megabonk/20251014212412_1.jpg)
-[![Thumbnail](img/thumbnails/20251014212950_1.jpg)](img/2025_oct/megabonk/20251014212950_1.jpg)
-[![Thumbnail](img/thumbnails/20251014213107_1.jpg)](img/2025_oct/megabonk/20251014213107_1.jpg)
-[![Thumbnail](img/thumbnails/20251014213124_1.jpg)](img/2025_oct/megabonk/20251014213124_1.jpg)
-[![Thumbnail](img/thumbnails/20251014213133_1.jpg)](img/2025_oct/megabonk/20251014213133_1.jpg)
+[![Thumbnail](img/thumbnails/20251014212218_1.webp)](img/2025_oct/megabonk/20251014212218_1.webp)
+[![Thumbnail](img/thumbnails/20251014212246_1.webp)](img/2025_oct/megabonk/20251014212246_1.webp)
+[![Thumbnail](img/thumbnails/20251014212257_1.webp)](img/2025_oct/megabonk/20251014212257_1.webp)
+[![Thumbnail](img/thumbnails/20251014212332_1.webp)](img/2025_oct/megabonk/20251014212332_1.webp)
+[![Thumbnail](img/thumbnails/20251014212412_1.webp)](img/2025_oct/megabonk/20251014212412_1.webp)
+[![Thumbnail](img/thumbnails/20251014212950_1.webp)](img/2025_oct/megabonk/20251014212950_1.webp)
+[![Thumbnail](img/thumbnails/20251014213107_1.webp)](img/2025_oct/megabonk/20251014213107_1.webp)
+[![Thumbnail](img/thumbnails/20251014213124_1.webp)](img/2025_oct/megabonk/20251014213124_1.webp)
+[![Thumbnail](img/thumbnails/20251014213133_1.webp)](img/2025_oct/megabonk/20251014213133_1.webp)
 
 # Vital Shell Demo Disc
 
@@ -554,16 +554,16 @@
 > 
 > oh shit, I should install MEGABONK.
 
-[![Thumbnail](img/thumbnails/20251014210354_1.jpg)](img/2025_oct/vitalshell/20251014210354_1.jpg)
-[![Thumbnail](img/thumbnails/20251014210405_1.jpg)](img/2025_oct/vitalshell/20251014210405_1.jpg)
-[![Thumbnail](img/thumbnails/20251014210410_1.jpg)](img/2025_oct/vitalshell/20251014210410_1.jpg)
-[![Thumbnail](img/thumbnails/20251014210427_1.jpg)](img/2025_oct/vitalshell/20251014210427_1.jpg)
-[![Thumbnail](img/thumbnails/20251014210456_1.jpg)](img/2025_oct/vitalshell/20251014210456_1.jpg)
-[![Thumbnail](img/thumbnails/20251014210726_1.jpg)](img/2025_oct/vitalshell/20251014210726_1.jpg)
-[![Thumbnail](img/thumbnails/20251014210757_1.jpg)](img/2025_oct/vitalshell/20251014210757_1.jpg)
-[![Thumbnail](img/thumbnails/20251014211048_1.jpg)](img/2025_oct/vitalshell/20251014211048_1.jpg)
-[![Thumbnail](img/thumbnails/20251014211220_1.jpg)](img/2025_oct/vitalshell/20251014211220_1.jpg)
-[![Thumbnail](img/thumbnails/20251014211644_1.jpg)](img/2025_oct/vitalshell/20251014211644_1.jpg)
+[![Thumbnail](img/thumbnails/20251014210354_1.webp)](img/2025_oct/vitalshell/20251014210354_1.webp)
+[![Thumbnail](img/thumbnails/20251014210405_1.webp)](img/2025_oct/vitalshell/20251014210405_1.webp)
+[![Thumbnail](img/thumbnails/20251014210410_1.webp)](img/2025_oct/vitalshell/20251014210410_1.webp)
+[![Thumbnail](img/thumbnails/20251014210427_1.webp)](img/2025_oct/vitalshell/20251014210427_1.webp)
+[![Thumbnail](img/thumbnails/20251014210456_1.webp)](img/2025_oct/vitalshell/20251014210456_1.webp)
+[![Thumbnail](img/thumbnails/20251014210726_1.webp)](img/2025_oct/vitalshell/20251014210726_1.webp)
+[![Thumbnail](img/thumbnails/20251014210757_1.webp)](img/2025_oct/vitalshell/20251014210757_1.webp)
+[![Thumbnail](img/thumbnails/20251014211048_1.webp)](img/2025_oct/vitalshell/20251014211048_1.webp)
+[![Thumbnail](img/thumbnails/20251014211220_1.webp)](img/2025_oct/vitalshell/20251014211220_1.webp)
+[![Thumbnail](img/thumbnails/20251014211644_1.webp)](img/2025_oct/vitalshell/20251014211644_1.webp)
 
 # Crisol Theater of Idols Demo
 
@@ -578,15 +578,15 @@
 > 
 > I'd much rather play `Witchfire`.
 
-[![Thumbnail](img/thumbnails/20251014203225_1.jpg)](img/2025_oct/crisol/20251014203225_1.jpg)
-[![Thumbnail](img/thumbnails/20251014203301_1.jpg)](img/2025_oct/crisol/20251014203301_1.jpg)
-[![Thumbnail](img/thumbnails/20251014203351_1.jpg)](img/2025_oct/crisol/20251014203351_1.jpg)
-[![Thumbnail](img/thumbnails/20251014203456_1.jpg)](img/2025_oct/crisol/20251014203456_1.jpg)
-[![Thumbnail](img/thumbnails/20251014203746_1.jpg)](img/2025_oct/crisol/20251014203746_1.jpg)
-[![Thumbnail](img/thumbnails/20251014203758_1.jpg)](img/2025_oct/crisol/20251014203758_1.jpg)
-[![Thumbnail](img/thumbnails/20251014204621_1.jpg)](img/2025_oct/crisol/20251014204621_1.jpg)
-[![Thumbnail](img/thumbnails/20251014204636_1.jpg)](img/2025_oct/crisol/20251014204636_1.jpg)
-[![Thumbnail](img/thumbnails/20251014204709_1.jpg)](img/2025_oct/crisol/20251014204709_1.jpg)
+[![Thumbnail](img/thumbnails/20251014203225_1.webp)](img/2025_oct/crisol/20251014203225_1.webp)
+[![Thumbnail](img/thumbnails/20251014203301_1.webp)](img/2025_oct/crisol/20251014203301_1.webp)
+[![Thumbnail](img/thumbnails/20251014203351_1.webp)](img/2025_oct/crisol/20251014203351_1.webp)
+[![Thumbnail](img/thumbnails/20251014203456_1.webp)](img/2025_oct/crisol/20251014203456_1.webp)
+[![Thumbnail](img/thumbnails/20251014203746_1.webp)](img/2025_oct/crisol/20251014203746_1.webp)
+[![Thumbnail](img/thumbnails/20251014203758_1.webp)](img/2025_oct/crisol/20251014203758_1.webp)
+[![Thumbnail](img/thumbnails/20251014204621_1.webp)](img/2025_oct/crisol/20251014204621_1.webp)
+[![Thumbnail](img/thumbnails/20251014204636_1.webp)](img/2025_oct/crisol/20251014204636_1.webp)
+[![Thumbnail](img/thumbnails/20251014204709_1.webp)](img/2025_oct/crisol/20251014204709_1.webp)
 
 # Odd Town
 
@@ -601,16 +601,16 @@
 > 
 > There's a simple level of simulation going on with people's patterns - nothing complex. You can juggle money, health (eat food) - lose "wanted" status by changing clothes - and only so many times you can break out of jail before the brick up the holes in the wall. Game seems like a silly, fun little mystery romp. 
 
-[![Thumbnail](img/thumbnails/20251014193021_1.jpg)](img/2025_oct/oddtown/20251014193021_1.jpg)
-[![Thumbnail](img/thumbnails/20251014193306_1.jpg)](img/2025_oct/oddtown/20251014193306_1.jpg)
-[![Thumbnail](img/thumbnails/20251014193451_1.jpg)](img/2025_oct/oddtown/20251014193451_1.jpg)
-[![Thumbnail](img/thumbnails/20251014193547_1.jpg)](img/2025_oct/oddtown/20251014193547_1.jpg)
-[![Thumbnail](img/thumbnails/20251014193555_1.jpg)](img/2025_oct/oddtown/20251014193555_1.jpg)
-[![Thumbnail](img/thumbnails/20251014193820_1.jpg)](img/2025_oct/oddtown/20251014193820_1.jpg)
-[![Thumbnail](img/thumbnails/20251014193902_1.jpg)](img/2025_oct/oddtown/20251014193902_1.jpg)
-[![Thumbnail](img/thumbnails/20251014194203_1.jpg)](img/2025_oct/oddtown/20251014194203_1.jpg)
-[![Thumbnail](img/thumbnails/20251014200945_1.jpg)](img/2025_oct/oddtown/20251014200945_1.jpg)
-[![Thumbnail](img/thumbnails/20251014201358_1.jpg)](img/2025_oct/oddtown/20251014201358_1.jpg)
+[![Thumbnail](img/thumbnails/20251014193021_1.webp)](img/2025_oct/oddtown/20251014193021_1.webp)
+[![Thumbnail](img/thumbnails/20251014193306_1.webp)](img/2025_oct/oddtown/20251014193306_1.webp)
+[![Thumbnail](img/thumbnails/20251014193451_1.webp)](img/2025_oct/oddtown/20251014193451_1.webp)
+[![Thumbnail](img/thumbnails/20251014193547_1.webp)](img/2025_oct/oddtown/20251014193547_1.webp)
+[![Thumbnail](img/thumbnails/20251014193555_1.webp)](img/2025_oct/oddtown/20251014193555_1.webp)
+[![Thumbnail](img/thumbnails/20251014193820_1.webp)](img/2025_oct/oddtown/20251014193820_1.webp)
+[![Thumbnail](img/thumbnails/20251014193902_1.webp)](img/2025_oct/oddtown/20251014193902_1.webp)
+[![Thumbnail](img/thumbnails/20251014194203_1.webp)](img/2025_oct/oddtown/20251014194203_1.webp)
+[![Thumbnail](img/thumbnails/20251014200945_1.webp)](img/2025_oct/oddtown/20251014200945_1.webp)
+[![Thumbnail](img/thumbnails/20251014201358_1.webp)](img/2025_oct/oddtown/20251014201358_1.webp)
 
 # MOTORSLICE
 
@@ -623,16 +623,16 @@
 > 
 > 👍👍👍 **Feedback**: I've followed the dev on this one. This is the winner, handsdown. The platforming is slick. The chainsaw is used on yellow walls for "infinite" wall running (up too!), combined with shorter wall running and jumping. The combat is one hit kills. The bosses are metal shadow-of-colossus. This is just fantastic.
 
-[![Thumbnail](img/thumbnails/20251014182636_1.jpg)](img/2025_oct/motorslice/20251014182636_1.jpg)
-[![Thumbnail](img/thumbnails/20251014182801_1.jpg)](img/2025_oct/motorslice/20251014182801_1.jpg)
-[![Thumbnail](img/thumbnails/20251014182947_1.jpg)](img/2025_oct/motorslice/20251014182947_1.jpg)
-[![Thumbnail](img/thumbnails/20251014182959_1.jpg)](img/2025_oct/motorslice/20251014182959_1.jpg)
-[![Thumbnail](img/thumbnails/20251014183032_1.jpg)](img/2025_oct/motorslice/20251014183032_1.jpg)
-[![Thumbnail](img/thumbnails/20251014183116_1.jpg)](img/2025_oct/motorslice/20251014183116_1.jpg)
-[![Thumbnail](img/thumbnails/20251014183414_1.jpg)](img/2025_oct/motorslice/20251014183414_1.jpg)
-[![Thumbnail](img/thumbnails/20251014183525_1.jpg)](img/2025_oct/motorslice/20251014183525_1.jpg)
-[![Thumbnail](img/thumbnails/20251014185438_1.jpg)](img/2025_oct/motorslice/20251014185438_1.jpg)
-[![Thumbnail](img/thumbnails/20251014185813_1.jpg)](img/2025_oct/motorslice/20251014185813_1.jpg)
+[![Thumbnail](img/thumbnails/20251014182636_1.webp)](img/2025_oct/motorslice/20251014182636_1.webp)
+[![Thumbnail](img/thumbnails/20251014182801_1.webp)](img/2025_oct/motorslice/20251014182801_1.webp)
+[![Thumbnail](img/thumbnails/20251014182947_1.webp)](img/2025_oct/motorslice/20251014182947_1.webp)
+[![Thumbnail](img/thumbnails/20251014182959_1.webp)](img/2025_oct/motorslice/20251014182959_1.webp)
+[![Thumbnail](img/thumbnails/20251014183032_1.webp)](img/2025_oct/motorslice/20251014183032_1.webp)
+[![Thumbnail](img/thumbnails/20251014183116_1.webp)](img/2025_oct/motorslice/20251014183116_1.webp)
+[![Thumbnail](img/thumbnails/20251014183414_1.webp)](img/2025_oct/motorslice/20251014183414_1.webp)
+[![Thumbnail](img/thumbnails/20251014183525_1.webp)](img/2025_oct/motorslice/20251014183525_1.webp)
+[![Thumbnail](img/thumbnails/20251014185438_1.webp)](img/2025_oct/motorslice/20251014185438_1.webp)
+[![Thumbnail](img/thumbnails/20251014185813_1.webp)](img/2025_oct/motorslice/20251014185813_1.webp)
 
 # Carnival Hunt
 
@@ -645,9 +645,9 @@
 > 
 > 👎  **Feedback**: Clockwork bunnies with that need to be wound up to move from teammates to against a clockwork magician to open doors and progress to the top floor. Not really my thing.
 
-[![Thumbnail](img/thumbnails/20251013225041_1.jpg)](img/2025_oct/bunny/20251013225041_1.jpg)
-[![Thumbnail](img/thumbnails/20251013225328_1.jpg)](img/2025_oct/bunny/20251013225328_1.jpg)
-[![Thumbnail](img/thumbnails/20251013225822_1.jpg)](img/2025_oct/bunny/20251013225822_1.jpg)
+[![Thumbnail](img/thumbnails/20251013225041_1.webp)](img/2025_oct/bunny/20251013225041_1.webp)
+[![Thumbnail](img/thumbnails/20251013225328_1.webp)](img/2025_oct/bunny/20251013225328_1.webp)
+[![Thumbnail](img/thumbnails/20251013225822_1.webp)](img/2025_oct/bunny/20251013225822_1.webp)
 
 
 # Heaven Does Not Respond
@@ -661,24 +661,24 @@
 > 
 > 👍  **Feedback**:  hm. I think this dead guy's computer is hacked. I reset the router and kept running random executables I got from AIM, it's probably not that. 
 
-[![Thumbnail](img/thumbnails/20251013220257_1.jpg)](img/2025_oct/heaven/20251013220257_1.jpg)
-[![Thumbnail](img/thumbnails/20251013220416_1.jpg)](img/2025_oct/heaven/20251013220416_1.jpg)
-[![Thumbnail](img/thumbnails/20251013220639_1.jpg)](img/2025_oct/heaven/20251013220639_1.jpg)
-[![Thumbnail](img/thumbnails/20251013220735_1.jpg)](img/2025_oct/heaven/20251013220735_1.jpg)
-[![Thumbnail](img/thumbnails/20251013221635_1.jpg)](img/2025_oct/heaven/20251013221635_1.jpg)
-[![Thumbnail](img/thumbnails/20251013221936_1.jpg)](img/2025_oct/heaven/20251013221936_1.jpg)
-[![Thumbnail](img/thumbnails/20251013222420_1.jpg)](img/2025_oct/heaven/20251013222420_1.jpg)
-[![Thumbnail](img/thumbnails/20251013222556_1.jpg)](img/2025_oct/heaven/20251013222556_1.jpg)
-[![Thumbnail](img/thumbnails/20251013222701_1.jpg)](img/2025_oct/heaven/20251013222701_1.jpg)
-[![Thumbnail](img/thumbnails/20251013223006_1.jpg)](img/2025_oct/heaven/20251013223006_1.jpg)
-[![Thumbnail](img/thumbnails/20251013223014_1.jpg)](img/2025_oct/heaven/20251013223014_1.jpg)
-[![Thumbnail](img/thumbnails/20251013223033_1.jpg)](img/2025_oct/heaven/20251013223033_1.jpg)
-[![Thumbnail](img/thumbnails/20251013223654_1.jpg)](img/2025_oct/heaven/20251013223654_1.jpg)
-[![Thumbnail](img/thumbnails/20251013223734_1.jpg)](img/2025_oct/heaven/20251013223734_1.jpg)
-[![Thumbnail](img/thumbnails/20251013224158_1.jpg)](img/2025_oct/heaven/20251013224158_1.jpg)
-[![Thumbnail](img/thumbnails/20251013224209_1.jpg)](img/2025_oct/heaven/20251013224209_1.jpg)
-[![Thumbnail](img/thumbnails/20251013224242_1.jpg)](img/2025_oct/heaven/20251013224242_1.jpg)
-[![Thumbnail](img/thumbnails/20251013224251_1.jpg)](img/2025_oct/heaven/20251013224251_1.jpg)
+[![Thumbnail](img/thumbnails/20251013220257_1.webp)](img/2025_oct/heaven/20251013220257_1.webp)
+[![Thumbnail](img/thumbnails/20251013220416_1.webp)](img/2025_oct/heaven/20251013220416_1.webp)
+[![Thumbnail](img/thumbnails/20251013220639_1.webp)](img/2025_oct/heaven/20251013220639_1.webp)
+[![Thumbnail](img/thumbnails/20251013220735_1.webp)](img/2025_oct/heaven/20251013220735_1.webp)
+[![Thumbnail](img/thumbnails/20251013221635_1.webp)](img/2025_oct/heaven/20251013221635_1.webp)
+[![Thumbnail](img/thumbnails/20251013221936_1.webp)](img/2025_oct/heaven/20251013221936_1.webp)
+[![Thumbnail](img/thumbnails/20251013222420_1.webp)](img/2025_oct/heaven/20251013222420_1.webp)
+[![Thumbnail](img/thumbnails/20251013222556_1.webp)](img/2025_oct/heaven/20251013222556_1.webp)
+[![Thumbnail](img/thumbnails/20251013222701_1.webp)](img/2025_oct/heaven/20251013222701_1.webp)
+[![Thumbnail](img/thumbnails/20251013223006_1.webp)](img/2025_oct/heaven/20251013223006_1.webp)
+[![Thumbnail](img/thumbnails/20251013223014_1.webp)](img/2025_oct/heaven/20251013223014_1.webp)
+[![Thumbnail](img/thumbnails/20251013223033_1.webp)](img/2025_oct/heaven/20251013223033_1.webp)
+[![Thumbnail](img/thumbnails/20251013223654_1.webp)](img/2025_oct/heaven/20251013223654_1.webp)
+[![Thumbnail](img/thumbnails/20251013223734_1.webp)](img/2025_oct/heaven/20251013223734_1.webp)
+[![Thumbnail](img/thumbnails/20251013224158_1.webp)](img/2025_oct/heaven/20251013224158_1.webp)
+[![Thumbnail](img/thumbnails/20251013224209_1.webp)](img/2025_oct/heaven/20251013224209_1.webp)
+[![Thumbnail](img/thumbnails/20251013224242_1.webp)](img/2025_oct/heaven/20251013224242_1.webp)
+[![Thumbnail](img/thumbnails/20251013224251_1.webp)](img/2025_oct/heaven/20251013224251_1.webp)
 
 # Long Drive North: Co-Op RV Simulator Demo
 
@@ -691,16 +691,16 @@
 > 
 > 👎  Feedback: Nope, awful. Like a shitty Pacific Drive where you repair your RV with convient bunch of dead cars. > > You're trying to survive and stay ahead "of the storm" but the devs didn't account for me getting bored, racing into > the storm to kill myself and falling off the map. Which weirdly put me 4 miles AHEAD of the storm, so I quit.
 
-[![Thumbnail](img/thumbnails/20251013213550_1.jpg)](img/2025_oct/rv/20251013213550_1.jpg)
-[![Thumbnail](img/thumbnails/20251013213601_1.jpg)](img/2025_oct/rv/20251013213601_1.jpg)
-[![Thumbnail](img/thumbnails/20251013213605_1.jpg)](img/2025_oct/rv/20251013213605_1.jpg)
-[![Thumbnail](img/thumbnails/20251013213616_1.jpg)](img/2025_oct/rv/20251013213616_1.jpg)
-[![Thumbnail](img/thumbnails/20251013213703_1.jpg)](img/2025_oct/rv/20251013213703_1.jpg)
-[![Thumbnail](img/thumbnails/20251013214619_1.jpg)](img/2025_oct/rv/20251013214619_1.jpg)
-[![Thumbnail](img/thumbnails/20251013214904_1.jpg)](img/2025_oct/rv/20251013214904_1.jpg)
-[![Thumbnail](img/thumbnails/20251013214921_1.jpg)](img/2025_oct/rv/20251013214921_1.jpg)
-[![Thumbnail](img/thumbnails/20251013214932_1.jpg)](img/2025_oct/rv/20251013214932_1.jpg)
-[![Thumbnail](img/thumbnails/20251013214935_1.jpg)](img/2025_oct/rv/20251013214935_1.jpg)
+[![Thumbnail](img/thumbnails/20251013213550_1.webp)](img/2025_oct/rv/20251013213550_1.webp)
+[![Thumbnail](img/thumbnails/20251013213601_1.webp)](img/2025_oct/rv/20251013213601_1.webp)
+[![Thumbnail](img/thumbnails/20251013213605_1.webp)](img/2025_oct/rv/20251013213605_1.webp)
+[![Thumbnail](img/thumbnails/20251013213616_1.webp)](img/2025_oct/rv/20251013213616_1.webp)
+[![Thumbnail](img/thumbnails/20251013213703_1.webp)](img/2025_oct/rv/20251013213703_1.webp)
+[![Thumbnail](img/thumbnails/20251013214619_1.webp)](img/2025_oct/rv/20251013214619_1.webp)
+[![Thumbnail](img/thumbnails/20251013214904_1.webp)](img/2025_oct/rv/20251013214904_1.webp)
+[![Thumbnail](img/thumbnails/20251013214921_1.webp)](img/2025_oct/rv/20251013214921_1.webp)
+[![Thumbnail](img/thumbnails/20251013214932_1.webp)](img/2025_oct/rv/20251013214932_1.webp)
+[![Thumbnail](img/thumbnails/20251013214935_1.webp)](img/2025_oct/rv/20251013214935_1.webp)
 
 # Spilled
 
@@ -713,10 +713,10 @@
 > 
 > 🫳  **Feedback**: If I was single I'd probably live on a long boat too. I can apprechiate the cozy, relaxed vibe of this game and its pixel graphics. I was bored. If I was in a relaxing mood, cool - it's clearly a passion project.
 
-[![Thumbnail](img/thumbnails/20251013210446_1.jpg)](img/spilled/2025_oct/20251013210446_1.jpg)
-[![Thumbnail](img/thumbnails/20251013211456_1.jpg)](img/spilled/2025_oct/20251013211456_1.jpg)
-[![Thumbnail](img/thumbnails/20251013211628_1.jpg)](img/spilled/2025_oct/20251013211628_1.jpg)
-[![Thumbnail](img/thumbnails/20251013212033_1.jpg)](img/spilled/2025_oct/20251013212033_1.jpg)
+[![Thumbnail](img/thumbnails/20251013210446_1.webp)](img/spilled/2025_oct/20251013210446_1.jpg)
+[![Thumbnail](img/thumbnails/20251013211456_1.webp)](img/spilled/2025_oct/20251013211456_1.jpg)
+[![Thumbnail](img/thumbnails/20251013211628_1.webp)](img/spilled/2025_oct/20251013211628_1.jpg)
+[![Thumbnail](img/thumbnails/20251013212033_1.webp)](img/spilled/2025_oct/20251013212033_1.jpg)
 
 # **REANIMAL**
 
@@ -731,12 +731,12 @@
 > 
 > Donnie: Why do you wear that stupid bunny suit? Frankie: Why do you wear that stupid human suit? - Donnie Darko
 
-[![Thumbnail](img/thumbnails/20251013202347_1.jpg)](img/2025_october/reanimal/20251013202347_1.jpg)
-[![Thumbnail](img/thumbnails/20251013202734_1.jpg)](img/2025_october/reanimal/20251013202734_1.jpg)
-[![Thumbnail](img/thumbnails/20251013202817_1.jpg)](img/2025_october/reanimal/20251013202817_1.jpg)
-[![Thumbnail](img/thumbnails/20251013203109_1.jpg)](img/2025_october/reanimal/20251013203109_1.jpg)
-[![Thumbnail](img/thumbnails/20251013203828_1.jpg)](img/2025_october/reanimal/20251013203828_1.jpg)
-[![Thumbnail](img/thumbnails/20251013204450_1.jpg)](img/2025_october/reanimal/20251013204450_1.jpg)
-[![Thumbnail](img/thumbnails/20251013204651_1.jpg)](img/2025_october/reanimal/20251013204651_1.jpg)
-[![Thumbnail](img/thumbnails/20251013205036_1.jpg)](img/2025_october/reanimal/20251013205036_1.jpg)
+[![Thumbnail](img/thumbnails/20251013202347_1.webp)](img/2025_october/reanimal/20251013202347_1.webp)
+[![Thumbnail](img/thumbnails/20251013202734_1.webp)](img/2025_october/reanimal/20251013202734_1.webp)
+[![Thumbnail](img/thumbnails/20251013202817_1.webp)](img/2025_october/reanimal/20251013202817_1.webp)
+[![Thumbnail](img/thumbnails/20251013203109_1.webp)](img/2025_october/reanimal/20251013203109_1.webp)
+[![Thumbnail](img/thumbnails/20251013203828_1.webp)](img/2025_october/reanimal/20251013203828_1.webp)
+[![Thumbnail](img/thumbnails/20251013204450_1.webp)](img/2025_october/reanimal/20251013204450_1.webp)
+[![Thumbnail](img/thumbnails/20251013204651_1.webp)](img/2025_october/reanimal/20251013204651_1.webp)
+[![Thumbnail](img/thumbnails/20251013205036_1.webp)](img/2025_october/reanimal/20251013205036_1.webp)
 

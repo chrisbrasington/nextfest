@@ -13,7 +13,7 @@ https://store.steampowered.com/app/2537920/Just_Crow_Things/
 
 This game is surprisingly terrifying. It just took one tile covered room with the ceiling a bit too low.
 
-[![Thumbnail](img/thumbnails/pools-a.jpeg)](img/2024/pools-a.jpeg)
+[![Thumbnail](img/thumbnails/pools-a.webp)](img/2024/pools-a.webp)
 
 # Queue
 

@@ -41,15 +41,15 @@
 > 
 > If real life was like this, I'd probably never go out.
 
-[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-16-27.png)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-16-27.png)
-[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-17-53.png)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-17-53.png)
-[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-18-21.png)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-18-21.png)
-[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-21-48.png)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-21-48.png)
-[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-36-00.png)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-36-00.png)
-[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-37-16.png)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-37-16.png)
-[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-37-28.png)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-37-28.png)
-[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-48-34.png)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-48-34.png)
-[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-49-01.png)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-49-01.png)
+[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-16-27.webp)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-16-27.webp)
+[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-17-53.webp)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-17-53.webp)
+[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-18-21.webp)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-18-21.webp)
+[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-21-48.webp)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-21-48.webp)
+[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-36-00.webp)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-36-00.webp)
+[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-37-16.webp)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-37-16.webp)
+[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-37-28.webp)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-37-28.webp)
+[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-48-34.webp)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-48-34.webp)
+[![Thumbnail](img/thumbnails/Screenshot%20from%202024-10-21%2021-49-01.webp)](img/2024_october/keepdriving/Screenshot%20from%202024-10-21%2021-49-01.webp)
 
 
 # Abaddons Veil
@@ -67,11 +67,11 @@
 > 
 > `Scavenger SV-4` does this but better and the rover is still jank to use.
 
-[![Thumbnail](img/thumbnails/20241021203103_1.jpg)](img/2024_october/abaddonveil/20241021203103_1.jpg)
-[![Thumbnail](img/thumbnails/20241021204105_1.jpg)](img/2024_october/abaddonveil/20241021204105_1.jpg)
-[![Thumbnail](img/thumbnails/20241021204454_1.jpg)](img/2024_october/abaddonveil/20241021204454_1.jpg)
-[![Thumbnail](img/thumbnails/20241021204747_1.jpg)](img/2024_october/abaddonveil/20241021204747_1.jpg)
-[![Thumbnail](img/thumbnails/20241021204839_1.jpg)](img/2024_october/abaddonveil/20241021204839_1.jpg)
+[![Thumbnail](img/thumbnails/20241021203103_1.webp)](img/2024_october/abaddonveil/20241021203103_1.webp)
+[![Thumbnail](img/thumbnails/20241021204105_1.webp)](img/2024_october/abaddonveil/20241021204105_1.webp)
+[![Thumbnail](img/thumbnails/20241021204454_1.webp)](img/2024_october/abaddonveil/20241021204454_1.webp)
+[![Thumbnail](img/thumbnails/20241021204747_1.webp)](img/2024_october/abaddonveil/20241021204747_1.webp)
+[![Thumbnail](img/thumbnails/20241021204839_1.webp)](img/2024_october/abaddonveil/20241021204839_1.webp)
 
 # Orbos Exodus
 
@@ -90,21 +90,21 @@
 > 
 > Even the lazer puzzles at slow pace were good.. 
 
-[![Thumbnail](img/thumbnails/20241020120644_1.jpg)](img/2024_october/orbo/20241020120644_1.jpg)
-[![Thumbnail](img/thumbnails/20241020120701_1.jpg)](img/2024_october/orbo/20241020120701_1.jpg)
-[![Thumbnail](img/thumbnails/20241020120824_1.jpg)](img/2024_october/orbo/20241020120824_1.jpg)
-[![Thumbnail](img/thumbnails/20241020122058_1.jpg)](img/2024_october/orbo/20241020122058_1.jpg)
-[![Thumbnail](img/thumbnails/20241020122622_1.jpg)](img/2024_october/orbo/20241020122622_1.jpg)
-[![Thumbnail](img/thumbnails/20241020122628_1.jpg)](img/2024_october/orbo/20241020122628_1.jpg)
-[![Thumbnail](img/thumbnails/20241020123311_1.jpg)](img/2024_october/orbo/20241020123311_1.jpg)
-[![Thumbnail](img/thumbnails/20241020123358_1.jpg)](img/2024_october/orbo/20241020123358_1.jpg)
-[![Thumbnail](img/thumbnails/20241020123508_1.jpg)](img/2024_october/orbo/20241020123508_1.jpg)
-[![Thumbnail](img/thumbnails/20241020123543_1.jpg)](img/2024_october/orbo/20241020123543_1.jpg)
-[![Thumbnail](img/thumbnails/20241021195510_1.jpg)](img/2024_october/orbo/20241021195510_1.jpg)
-[![Thumbnail](img/thumbnails/20241021201823_1.jpg)](img/2024_october/orbo/20241021201823_1.jpg)
-[![Thumbnail](img/thumbnails/20241021201826_1.jpg)](img/2024_october/orbo/20241021201826_1.jpg)
-[![Thumbnail](img/thumbnails/20241021201830_1.jpg)](img/2024_october/orbo/20241021201830_1.jpg)
-[![Thumbnail](img/thumbnails/20241021201900_1.jpg)](img/2024_october/orbo/20241021201900_1.jpg)
+[![Thumbnail](img/thumbnails/20241020120644_1.webp)](img/2024_october/orbo/20241020120644_1.webp)
+[![Thumbnail](img/thumbnails/20241020120701_1.webp)](img/2024_october/orbo/20241020120701_1.webp)
+[![Thumbnail](img/thumbnails/20241020120824_1.webp)](img/2024_october/orbo/20241020120824_1.webp)
+[![Thumbnail](img/thumbnails/20241020122058_1.webp)](img/2024_october/orbo/20241020122058_1.webp)
+[![Thumbnail](img/thumbnails/20241020122622_1.webp)](img/2024_october/orbo/20241020122622_1.webp)
+[![Thumbnail](img/thumbnails/20241020122628_1.webp)](img/2024_october/orbo/20241020122628_1.webp)
+[![Thumbnail](img/thumbnails/20241020123311_1.webp)](img/2024_october/orbo/20241020123311_1.webp)
+[![Thumbnail](img/thumbnails/20241020123358_1.webp)](img/2024_october/orbo/20241020123358_1.webp)
+[![Thumbnail](img/thumbnails/20241020123508_1.webp)](img/2024_october/orbo/20241020123508_1.webp)
+[![Thumbnail](img/thumbnails/20241020123543_1.webp)](img/2024_october/orbo/20241020123543_1.webp)
+[![Thumbnail](img/thumbnails/20241021195510_1.webp)](img/2024_october/orbo/20241021195510_1.webp)
+[![Thumbnail](img/thumbnails/20241021201823_1.webp)](img/2024_october/orbo/20241021201823_1.webp)
+[![Thumbnail](img/thumbnails/20241021201826_1.webp)](img/2024_october/orbo/20241021201826_1.webp)
+[![Thumbnail](img/thumbnails/20241021201830_1.webp)](img/2024_october/orbo/20241021201830_1.webp)
+[![Thumbnail](img/thumbnails/20241021201900_1.webp)](img/2024_october/orbo/20241021201900_1.webp)
 
 # Secret Agent Wizard Boy and the International Crime Syndicate Demo
 
@@ -119,16 +119,16 @@
 > 
 > It meets a graphical nostalgia itch and I could see fun to play with friends, but you get about as much depth out of it in 5 minutes as I expect overall. Unforutunately it just had me wanting to play the non-parody tbh.
 
-[![Thumbnail](img/thumbnails/20241020113834_1.jpg)](img/2024_october/wizardboy/20241020113834_1.jpg)
-[![Thumbnail](img/thumbnails/20241020113901_1.jpg)](img/2024_october/wizardboy/20241020113901_1.jpg)
-[![Thumbnail](img/thumbnails/20241020113924_1.jpg)](img/2024_october/wizardboy/20241020113924_1.jpg)
-[![Thumbnail](img/thumbnails/20241020114010_1.jpg)](img/2024_october/wizardboy/20241020114010_1.jpg)
-[![Thumbnail](img/thumbnails/20241020114122_1.jpg)](img/2024_october/wizardboy/20241020114122_1.jpg)
-[![Thumbnail](img/thumbnails/20241020114215_1.jpg)](img/2024_october/wizardboy/20241020114215_1.jpg)
-[![Thumbnail](img/thumbnails/20241020114257_1.jpg)](img/2024_october/wizardboy/20241020114257_1.jpg)
-[![Thumbnail](img/thumbnails/20241020114532_1.jpg)](img/2024_october/wizardboy/20241020114532_1.jpg)
-[![Thumbnail](img/thumbnails/20241020114640_1.jpg)](img/2024_october/wizardboy/20241020114640_1.jpg)
-[![Thumbnail](img/thumbnails/20241020114856_1.jpg)](img/2024_october/wizardboy/20241020114856_1.jpg)
+[![Thumbnail](img/thumbnails/20241020113834_1.webp)](img/2024_october/wizardboy/20241020113834_1.webp)
+[![Thumbnail](img/thumbnails/20241020113901_1.webp)](img/2024_october/wizardboy/20241020113901_1.webp)
+[![Thumbnail](img/thumbnails/20241020113924_1.webp)](img/2024_october/wizardboy/20241020113924_1.webp)
+[![Thumbnail](img/thumbnails/20241020114010_1.webp)](img/2024_october/wizardboy/20241020114010_1.webp)
+[![Thumbnail](img/thumbnails/20241020114122_1.webp)](img/2024_october/wizardboy/20241020114122_1.webp)
+[![Thumbnail](img/thumbnails/20241020114215_1.webp)](img/2024_october/wizardboy/20241020114215_1.webp)
+[![Thumbnail](img/thumbnails/20241020114257_1.webp)](img/2024_october/wizardboy/20241020114257_1.webp)
+[![Thumbnail](img/thumbnails/20241020114532_1.webp)](img/2024_october/wizardboy/20241020114532_1.webp)
+[![Thumbnail](img/thumbnails/20241020114640_1.webp)](img/2024_october/wizardboy/20241020114640_1.webp)
+[![Thumbnail](img/thumbnails/20241020114856_1.webp)](img/2024_october/wizardboy/20241020114856_1.webp)
 
 # Fear The Timeloop Demo
 
@@ -147,15 +147,15 @@
 > 
 > Good theme, mixed execution. But hey is a demo WIP so. I did play longer than I thought I would. 
 
-[![Thumbnail](img/thumbnails/20241018194301_1.jpg)](img/2024_october/feartimeloop/20241018194301_1.jpg)
-[![Thumbnail](img/thumbnails/20241018194519_1.jpg)](img/2024_october/feartimeloop/20241018194519_1.jpg)
-[![Thumbnail](img/thumbnails/20241018194707_1.jpg)](img/2024_october/feartimeloop/20241018194707_1.jpg)
-[![Thumbnail](img/thumbnails/20241018194742_1.jpg)](img/2024_october/feartimeloop/20241018194742_1.jpg)
-[![Thumbnail](img/thumbnails/20241018200621_1.jpg)](img/2024_october/feartimeloop/20241018200621_1.jpg)
-[![Thumbnail](img/thumbnails/20241018201113_1.jpg)](img/2024_october/feartimeloop/20241018201113_1.jpg)
-[![Thumbnail](img/thumbnails/20241018201243_1.jpg)](img/2024_october/feartimeloop/20241018201243_1.jpg)
-[![Thumbnail](img/thumbnails/20241018201433_1.jpg)](img/2024_october/feartimeloop/20241018201433_1.jpg)
-[![Thumbnail](img/thumbnails/20241018201541_1.jpg)](img/2024_october/feartimeloop/20241018201541_1.jpg)
+[![Thumbnail](img/thumbnails/20241018194301_1.webp)](img/2024_october/feartimeloop/20241018194301_1.webp)
+[![Thumbnail](img/thumbnails/20241018194519_1.webp)](img/2024_october/feartimeloop/20241018194519_1.webp)
+[![Thumbnail](img/thumbnails/20241018194707_1.webp)](img/2024_october/feartimeloop/20241018194707_1.webp)
+[![Thumbnail](img/thumbnails/20241018194742_1.webp)](img/2024_october/feartimeloop/20241018194742_1.webp)
+[![Thumbnail](img/thumbnails/20241018200621_1.webp)](img/2024_october/feartimeloop/20241018200621_1.webp)
+[![Thumbnail](img/thumbnails/20241018201113_1.webp)](img/2024_october/feartimeloop/20241018201113_1.webp)
+[![Thumbnail](img/thumbnails/20241018201243_1.webp)](img/2024_october/feartimeloop/20241018201243_1.webp)
+[![Thumbnail](img/thumbnails/20241018201433_1.webp)](img/2024_october/feartimeloop/20241018201433_1.webp)
+[![Thumbnail](img/thumbnails/20241018201541_1.webp)](img/2024_october/feartimeloop/20241018201541_1.webp)
 
 # The Precinct Demo
 
@@ -168,15 +168,15 @@
 > 
 > :thumbsup:  **Feedback**: Well now I just want to play GTA Chinatown Wars which was also top-down. If you can get past the "your father was a cop, so you're a cop - so issue those parking tickets" - the driving and flying is fun. The mid-tutorial was lame just cause every 10 feet someone is doing a crime. I do want a game in this top-down style, just not really this setting. It was polished and I could see it being interesting. I can see why this roleplaying exists in GTA.
 
-[![Thumbnail](img/thumbnails/20241018185439_1.jpg)](img/2024_october/acab/20241018185439_1.jpg)
-[![Thumbnail](img/thumbnails/20241018190019_1.jpg)](img/2024_october/acab/20241018190019_1.jpg)
-[![Thumbnail](img/thumbnails/20241018190410_1.jpg)](img/2024_october/acab/20241018190410_1.jpg)
-[![Thumbnail](img/thumbnails/20241018190640_1.jpg)](img/2024_october/acab/20241018190640_1.jpg)
-[![Thumbnail](img/thumbnails/20241018190714_1.jpg)](img/2024_october/acab/20241018190714_1.jpg)
-[![Thumbnail](img/thumbnails/20241018190741_1.jpg)](img/2024_october/acab/20241018190741_1.jpg)
-[![Thumbnail](img/thumbnails/20241018190829_1.jpg)](img/2024_october/acab/20241018190829_1.jpg)
-[![Thumbnail](img/thumbnails/20241018191213_1.jpg)](img/2024_october/acab/20241018191213_1.jpg)
-[![Thumbnail](img/thumbnails/20241018193022_1.jpg)](img/2024_october/acab/20241018193022_1.jpg)
+[![Thumbnail](img/thumbnails/20241018185439_1.webp)](img/2024_october/acab/20241018185439_1.webp)
+[![Thumbnail](img/thumbnails/20241018190019_1.webp)](img/2024_october/acab/20241018190019_1.webp)
+[![Thumbnail](img/thumbnails/20241018190410_1.webp)](img/2024_october/acab/20241018190410_1.webp)
+[![Thumbnail](img/thumbnails/20241018190640_1.webp)](img/2024_october/acab/20241018190640_1.webp)
+[![Thumbnail](img/thumbnails/20241018190714_1.webp)](img/2024_october/acab/20241018190714_1.webp)
+[![Thumbnail](img/thumbnails/20241018190741_1.webp)](img/2024_october/acab/20241018190741_1.webp)
+[![Thumbnail](img/thumbnails/20241018190829_1.webp)](img/2024_october/acab/20241018190829_1.webp)
+[![Thumbnail](img/thumbnails/20241018191213_1.webp)](img/2024_october/acab/20241018191213_1.webp)
+[![Thumbnail](img/thumbnails/20241018193022_1.webp)](img/2024_october/acab/20241018193022_1.webp)
 
 # CLONY
 
@@ -189,10 +189,10 @@
 > 
 > 💀 **Feedback**: I thought this game was simple and brilliant. But I also found it extremely impossibly challenging unforunately. 
 
-[![Thumbnail](img/thumbnails/20241018182355_1.jpg)](img/2024_october/clony/20241018182355_1.jpg)
-[![Thumbnail](img/thumbnails/20241018182359_1.jpg)](img/2024_october/clony/20241018182359_1.jpg)
-[![Thumbnail](img/thumbnails/20241018182404_1.jpg)](img/2024_october/clony/20241018182404_1.jpg)
-[![Thumbnail](img/thumbnails/20241018182459_1.jpg)](img/2024_october/clony/20241018182459_1.jpg)
+[![Thumbnail](img/thumbnails/20241018182355_1.webp)](img/2024_october/clony/20241018182355_1.webp)
+[![Thumbnail](img/thumbnails/20241018182359_1.webp)](img/2024_october/clony/20241018182359_1.webp)
+[![Thumbnail](img/thumbnails/20241018182404_1.webp)](img/2024_october/clony/20241018182404_1.webp)
+[![Thumbnail](img/thumbnails/20241018182459_1.webp)](img/2024_october/clony/20241018182459_1.webp)
 
 # Massacre at the Mirage
 
@@ -207,16 +207,16 @@
 > 
 > meh, it was ok. I kinda liked how mundane and boring it was while other people were having "fun" - but the clown was just a sort of meh entity in plain view most of the time. The story could be interesting.
 
-[![Thumbnail](img/thumbnails/20241017222014_1.jpg)](img/2024_october/mirage/20241017222014_1.jpg)
-[![Thumbnail](img/thumbnails/20241017222805_1.jpg)](img/2024_october/mirage/20241017222805_1.jpg)
-[![Thumbnail](img/thumbnails/20241017223118_1.jpg)](img/2024_october/mirage/20241017223118_1.jpg)
-[![Thumbnail](img/thumbnails/20241017223220_1.jpg)](img/2024_october/mirage/20241017223220_1.jpg)
-[![Thumbnail](img/thumbnails/20241017223546_1.jpg)](img/2024_october/mirage/20241017223546_1.jpg)
-[![Thumbnail](img/thumbnails/20241017223903_1.jpg)](img/2024_october/mirage/20241017223903_1.jpg)
-[![Thumbnail](img/thumbnails/20241017223932_1.jpg)](img/2024_october/mirage/20241017223932_1.jpg)
-[![Thumbnail](img/thumbnails/20241017224236_1.jpg)](img/2024_october/mirage/20241017224236_1.jpg)
-[![Thumbnail](img/thumbnails/20241017224524_1.jpg)](img/2024_october/mirage/20241017224524_1.jpg)
-[![Thumbnail](img/thumbnails/20241017224705_1.jpg)](img/2024_october/mirage/20241017224705_1.jpg)
+[![Thumbnail](img/thumbnails/20241017222014_1.webp)](img/2024_october/mirage/20241017222014_1.webp)
+[![Thumbnail](img/thumbnails/20241017222805_1.webp)](img/2024_october/mirage/20241017222805_1.webp)
+[![Thumbnail](img/thumbnails/20241017223118_1.webp)](img/2024_october/mirage/20241017223118_1.webp)
+[![Thumbnail](img/thumbnails/20241017223220_1.webp)](img/2024_october/mirage/20241017223220_1.webp)
+[![Thumbnail](img/thumbnails/20241017223546_1.webp)](img/2024_october/mirage/20241017223546_1.webp)
+[![Thumbnail](img/thumbnails/20241017223903_1.webp)](img/2024_october/mirage/20241017223903_1.webp)
+[![Thumbnail](img/thumbnails/20241017223932_1.webp)](img/2024_october/mirage/20241017223932_1.webp)
+[![Thumbnail](img/thumbnails/20241017224236_1.webp)](img/2024_october/mirage/20241017224236_1.webp)
+[![Thumbnail](img/thumbnails/20241017224524_1.webp)](img/2024_october/mirage/20241017224524_1.webp)
+[![Thumbnail](img/thumbnails/20241017224705_1.webp)](img/2024_october/mirage/20241017224705_1.webp)
 
 # Turbo Dismount 2
 
@@ -229,16 +229,16 @@
 > 
 > 👎  **Feedback**: Well you can setup ramps and try to get high scores of destruction and throw your driver. It was ok, but I just wanted to play Burnout 3 instead - this was kinda simple. 
 
-[![Thumbnail](img/thumbnails/20241017220048_1.jpg)](img/2024_october/turbodismount2/20241017220048_1.jpg)
-[![Thumbnail](img/thumbnails/20241017220148_1.jpg)](img/2024_october/turbodismount2/20241017220148_1.jpg)
-[![Thumbnail](img/thumbnails/20241017220234_1.jpg)](img/2024_october/turbodismount2/20241017220234_1.jpg)
-[![Thumbnail](img/thumbnails/20241017220323_1.jpg)](img/2024_october/turbodismount2/20241017220323_1.jpg)
-[![Thumbnail](img/thumbnails/20241017220442_1.jpg)](img/2024_october/turbodismount2/20241017220442_1.jpg)
-[![Thumbnail](img/thumbnails/20241017220512_1.jpg)](img/2024_october/turbodismount2/20241017220512_1.jpg)
-[![Thumbnail](img/thumbnails/20241017220642_1.jpg)](img/2024_october/turbodismount2/20241017220642_1.jpg)
-[![Thumbnail](img/thumbnails/20241017220820_1.jpg)](img/2024_october/turbodismount2/20241017220820_1.jpg)
-[![Thumbnail](img/thumbnails/20241017220855_1.jpg)](img/2024_october/turbodismount2/20241017220855_1.jpg)
-[![Thumbnail](img/thumbnails/20241017220909_1.jpg)](img/2024_october/turbodismount2/20241017220909_1.jpg)
+[![Thumbnail](img/thumbnails/20241017220048_1.webp)](img/2024_october/turbodismount2/20241017220048_1.webp)
+[![Thumbnail](img/thumbnails/20241017220148_1.webp)](img/2024_october/turbodismount2/20241017220148_1.webp)
+[![Thumbnail](img/thumbnails/20241017220234_1.webp)](img/2024_october/turbodismount2/20241017220234_1.webp)
+[![Thumbnail](img/thumbnails/20241017220323_1.webp)](img/2024_october/turbodismount2/20241017220323_1.webp)
+[![Thumbnail](img/thumbnails/20241017220442_1.webp)](img/2024_october/turbodismount2/20241017220442_1.webp)
+[![Thumbnail](img/thumbnails/20241017220512_1.webp)](img/2024_october/turbodismount2/20241017220512_1.webp)
+[![Thumbnail](img/thumbnails/20241017220642_1.webp)](img/2024_october/turbodismount2/20241017220642_1.webp)
+[![Thumbnail](img/thumbnails/20241017220820_1.webp)](img/2024_october/turbodismount2/20241017220820_1.webp)
+[![Thumbnail](img/thumbnails/20241017220855_1.webp)](img/2024_october/turbodismount2/20241017220855_1.webp)
+[![Thumbnail](img/thumbnails/20241017220909_1.webp)](img/2024_october/turbodismount2/20241017220909_1.webp)
 
 # Splintered
 
@@ -251,12 +251,12 @@
 > 
 > 👎  **Feedback**: Ok I get that this is Final Fantasy 1 randomized, but maybe don't immediately send me in a cave with a torch where I can only see 9 tiles and expect me to have "fun". 
 
-[![Thumbnail](img/thumbnails/20241017214626_1.jpg)](img/2024_october/splintered/20241017214626_1.jpg)
-[![Thumbnail](img/thumbnails/20241017214718_1.jpg)](img/2024_october/splintered/20241017214718_1.jpg)
-[![Thumbnail](img/thumbnails/20241017214853_1.jpg)](img/2024_october/splintered/20241017214853_1.jpg)
-[![Thumbnail](img/thumbnails/20241017214902_1.jpg)](img/2024_october/splintered/20241017214902_1.jpg)
-[![Thumbnail](img/thumbnails/20241017215131_1.jpg)](img/2024_october/splintered/20241017215131_1.jpg)
-[![Thumbnail](img/thumbnails/20241017215149_1.jpg)](img/2024_october/splintered/20241017215149_1.jpg)
+[![Thumbnail](img/thumbnails/20241017214626_1.webp)](img/2024_october/splintered/20241017214626_1.jpg)
+[![Thumbnail](img/thumbnails/20241017214718_1.webp)](img/2024_october/splintered/20241017214718_1.jpg)
+[![Thumbnail](img/thumbnails/20241017214853_1.webp)](img/2024_october/splintered/20241017214853_1.jpg)
+[![Thumbnail](img/thumbnails/20241017214902_1.webp)](img/2024_october/splintered/20241017214902_1.jpg)
+[![Thumbnail](img/thumbnails/20241017215131_1.webp)](img/2024_october/splintered/20241017215131_1.jpg)
+[![Thumbnail](img/thumbnails/20241017215149_1.webp)](img/2024_october/splintered/20241017215149_1.jpg)
 
 # World of Unlit
 
@@ -269,13 +269,13 @@
 > 
 > 👎  **Feedback**: I was the one who was not lit. (it was hard)
 
-[![Thumbnail](img/thumbnails/20241017213642_1.jpg)](img/2024_october/unlit/20241017213642_1.jpg)
-[![Thumbnail](img/thumbnails/20241017213733_1.jpg)](img/2024_october/unlit/20241017213733_1.jpg)
-[![Thumbnail](img/thumbnails/20241017213801_1.jpg)](img/2024_october/unlit/20241017213801_1.jpg)
-[![Thumbnail](img/thumbnails/20241017214012_1.jpg)](img/2024_october/unlit/20241017214012_1.jpg)
-[![Thumbnail](img/thumbnails/20241017214100_1.jpg)](img/2024_october/unlit/20241017214100_1.jpg)
-[![Thumbnail](img/thumbnails/20241017214102_1.jpg)](img/2024_october/unlit/20241017214102_1.jpg)
-[![Thumbnail](img/thumbnails/20241017214142_1.jpg)](img/2024_october/unlit/20241017214142_1.jpg)
+[![Thumbnail](img/thumbnails/20241017213642_1.webp)](img/2024_october/unlit/20241017213642_1.webp)
+[![Thumbnail](img/thumbnails/20241017213733_1.webp)](img/2024_october/unlit/20241017213733_1.webp)
+[![Thumbnail](img/thumbnails/20241017213801_1.webp)](img/2024_october/unlit/20241017213801_1.webp)
+[![Thumbnail](img/thumbnails/20241017214012_1.webp)](img/2024_october/unlit/20241017214012_1.webp)
+[![Thumbnail](img/thumbnails/20241017214100_1.webp)](img/2024_october/unlit/20241017214100_1.webp)
+[![Thumbnail](img/thumbnails/20241017214102_1.webp)](img/2024_october/unlit/20241017214102_1.webp)
+[![Thumbnail](img/thumbnails/20241017214142_1.webp)](img/2024_october/unlit/20241017214142_1.webp)
 
 # PLUG IT IN
 
@@ -288,13 +288,13 @@
 > 
 > 👍  **Feedback**: PLUG IT IN!
 
-[![Thumbnail](img/thumbnails/20241017212328_1.jpg)](img/2024_october/plugitin/20241017212328_1.jpg)
-[![Thumbnail](img/thumbnails/20241017212416_1.jpg)](img/2024_october/plugitin/20241017212416_1.jpg)
-[![Thumbnail](img/thumbnails/20241017212419_1.jpg)](img/2024_october/plugitin/20241017212419_1.jpg)
-[![Thumbnail](img/thumbnails/20241017212702_1.jpg)](img/2024_october/plugitin/20241017212702_1.jpg)
-[![Thumbnail](img/thumbnails/20241017212943_1.jpg)](img/2024_october/plugitin/20241017212943_1.jpg)
-[![Thumbnail](img/thumbnails/20241017213027_1.jpg)](img/2024_october/plugitin/20241017213027_1.jpg)
-[![Thumbnail](img/thumbnails/20241017213106_1.jpg)](img/2024_october/plugitin/20241017213106_1.jpg)
+[![Thumbnail](img/thumbnails/20241017212328_1.webp)](img/2024_october/plugitin/20241017212328_1.webp)
+[![Thumbnail](img/thumbnails/20241017212416_1.webp)](img/2024_october/plugitin/20241017212416_1.webp)
+[![Thumbnail](img/thumbnails/20241017212419_1.webp)](img/2024_october/plugitin/20241017212419_1.webp)
+[![Thumbnail](img/thumbnails/20241017212702_1.webp)](img/2024_october/plugitin/20241017212702_1.webp)
+[![Thumbnail](img/thumbnails/20241017212943_1.webp)](img/2024_october/plugitin/20241017212943_1.webp)
+[![Thumbnail](img/thumbnails/20241017213027_1.webp)](img/2024_october/plugitin/20241017213027_1.webp)
+[![Thumbnail](img/thumbnails/20241017213106_1.webp)](img/2024_october/plugitin/20241017213106_1.webp)
 
 # Secret Agent No 6
 
@@ -311,10 +311,10 @@
 >
 > IT DOES SAY "horror" elements are not in the demo but in the base game - which has me intruiged. If this is a fake-out and goes lovecraftian THEN you have my attention. It is tagged "psychological horror" and there's a CROSS in the title of t of agent.
 
-[![Thumbnail](img/thumbnails/20241016214321_1.jpg)](img/2024_october/006/20241016214321_1.jpg)
-[![Thumbnail](img/thumbnails/20241016214432_1.jpg)](img/2024_october/006/20241016214432_1.jpg)
-[![Thumbnail](img/thumbnails/20241016214627_1.jpg)](img/2024_october/006/20241016214627_1.jpg)
-[![Thumbnail](img/thumbnails/20241016214714_1.jpg)](img/2024_october/006/20241016214714_1.jpg)
+[![Thumbnail](img/thumbnails/20241016214321_1.webp)](img/2024_october/006/20241016214321_1.webp)
+[![Thumbnail](img/thumbnails/20241016214432_1.webp)](img/2024_october/006/20241016214432_1.webp)
+[![Thumbnail](img/thumbnails/20241016214627_1.webp)](img/2024_october/006/20241016214627_1.webp)
+[![Thumbnail](img/thumbnails/20241016214714_1.webp)](img/2024_october/006/20241016214714_1.webp)
 
 # Hail to the Rainbow Demo
 
@@ -331,16 +331,16 @@
 > 
 > `Pacific Drive` really hooked me - it was a bit Half-Life-ey and arcadey. This is more subdued, subtle - not in a bad way. It shows promise, but I came out a little frustrated. 
 
-[![Thumbnail](img/thumbnails/20241016205247_1.jpg)](img/2024_october/hailrainbow/20241016205247_1.jpg)
-[![Thumbnail](img/thumbnails/20241016205358_1.jpg)](img/2024_october/hailrainbow/20241016205358_1.jpg)
-[![Thumbnail](img/thumbnails/20241016205639_1.jpg)](img/2024_october/hailrainbow/20241016205639_1.jpg)
-[![Thumbnail](img/thumbnails/20241016210634_1.jpg)](img/2024_october/hailrainbow/20241016210634_1.jpg)
-[![Thumbnail](img/thumbnails/20241016210945_1.jpg)](img/2024_october/hailrainbow/20241016210945_1.jpg)
-[![Thumbnail](img/thumbnails/20241016211214_1.jpg)](img/2024_october/hailrainbow/20241016211214_1.jpg)
-[![Thumbnail](img/thumbnails/20241016212203_1.jpg)](img/2024_october/hailrainbow/20241016212203_1.jpg)
-[![Thumbnail](img/thumbnails/20241016212317_1.jpg)](img/2024_october/hailrainbow/20241016212317_1.jpg)
-[![Thumbnail](img/thumbnails/20241016212641_1.jpg)](img/2024_october/hailrainbow/20241016212641_1.jpg)
-[![Thumbnail](img/thumbnails/20241016212808_1.jpg)](img/2024_october/hailrainbow/20241016212808_1.jpg)
+[![Thumbnail](img/thumbnails/20241016205247_1.webp)](img/2024_october/hailrainbow/20241016205247_1.webp)
+[![Thumbnail](img/thumbnails/20241016205358_1.webp)](img/2024_october/hailrainbow/20241016205358_1.webp)
+[![Thumbnail](img/thumbnails/20241016205639_1.webp)](img/2024_october/hailrainbow/20241016205639_1.webp)
+[![Thumbnail](img/thumbnails/20241016210634_1.webp)](img/2024_october/hailrainbow/20241016210634_1.webp)
+[![Thumbnail](img/thumbnails/20241016210945_1.webp)](img/2024_october/hailrainbow/20241016210945_1.webp)
+[![Thumbnail](img/thumbnails/20241016211214_1.webp)](img/2024_october/hailrainbow/20241016211214_1.webp)
+[![Thumbnail](img/thumbnails/20241016212203_1.webp)](img/2024_october/hailrainbow/20241016212203_1.webp)
+[![Thumbnail](img/thumbnails/20241016212317_1.webp)](img/2024_october/hailrainbow/20241016212317_1.webp)
+[![Thumbnail](img/thumbnails/20241016212641_1.webp)](img/2024_october/hailrainbow/20241016212641_1.webp)
+[![Thumbnail](img/thumbnails/20241016212808_1.webp)](img/2024_october/hailrainbow/20241016212808_1.webp)
 
 # ROGUE FLIGHT
 
@@ -359,16 +359,16 @@
 > 
 > https://www.youtube.com/watch?v=yEdL3zB5u_Y
 
-[![Thumbnail](img/thumbnails/20241016192645_1.jpg)](img/2024_october/rogueflight/20241016192645_1.jpg)
-[![Thumbnail](img/thumbnails/20241016192652_1.jpg)](img/2024_october/rogueflight/20241016192652_1.jpg)
-[![Thumbnail](img/thumbnails/20241016201138_1.jpg)](img/2024_october/rogueflight/20241016201138_1.jpg)
-[![Thumbnail](img/thumbnails/20241016201400_1.jpg)](img/2024_october/rogueflight/20241016201400_1.jpg)
-[![Thumbnail](img/thumbnails/20241016201547_1.jpg)](img/2024_october/rogueflight/20241016201547_1.jpg)
-[![Thumbnail](img/thumbnails/20241016201811_1.jpg)](img/2024_october/rogueflight/20241016201811_1.jpg)
-[![Thumbnail](img/thumbnails/20241016201917_1.jpg)](img/2024_october/rogueflight/20241016201917_1.jpg)
-[![Thumbnail](img/thumbnails/20241016202251_1.jpg)](img/2024_october/rogueflight/20241016202251_1.jpg)
-[![Thumbnail](img/thumbnails/20241016202346_1.jpg)](img/2024_october/rogueflight/20241016202346_1.jpg)
-[![Thumbnail](img/thumbnails/20241016202537_1.jpg)](img/2024_october/rogueflight/20241016202537_1.jpg)
+[![Thumbnail](img/thumbnails/20241016192645_1.webp)](img/2024_october/rogueflight/20241016192645_1.webp)
+[![Thumbnail](img/thumbnails/20241016192652_1.webp)](img/2024_october/rogueflight/20241016192652_1.webp)
+[![Thumbnail](img/thumbnails/20241016201138_1.webp)](img/2024_october/rogueflight/20241016201138_1.webp)
+[![Thumbnail](img/thumbnails/20241016201400_1.webp)](img/2024_october/rogueflight/20241016201400_1.webp)
+[![Thumbnail](img/thumbnails/20241016201547_1.webp)](img/2024_october/rogueflight/20241016201547_1.webp)
+[![Thumbnail](img/thumbnails/20241016201811_1.webp)](img/2024_october/rogueflight/20241016201811_1.webp)
+[![Thumbnail](img/thumbnails/20241016201917_1.webp)](img/2024_october/rogueflight/20241016201917_1.webp)
+[![Thumbnail](img/thumbnails/20241016202251_1.webp)](img/2024_october/rogueflight/20241016202251_1.webp)
+[![Thumbnail](img/thumbnails/20241016202346_1.webp)](img/2024_october/rogueflight/20241016202346_1.webp)
+[![Thumbnail](img/thumbnails/20241016202537_1.webp)](img/2024_october/rogueflight/20241016202537_1.webp)
 
 # Knights in Tight Spaces Demo
 
@@ -387,11 +387,11 @@
 > 
 > It's a roguelike so I died at the mid-boss, so I might try again. 
 
-[![Thumbnail](img/thumbnails/20241015210828_1.jpg)](img/2024_october/knightsintightspaces/20241015210828_1.jpg)
-[![Thumbnail](img/thumbnails/20241015212935_1.jpg)](img/2024_october/knightsintightspaces/20241015212935_1.jpg)
-[![Thumbnail](img/thumbnails/20241015213403_1.jpg)](img/2024_october/knightsintightspaces/20241015213403_1.jpg)
-[![Thumbnail](img/thumbnails/20241015213458_1.jpg)](img/2024_october/knightsintightspaces/20241015213458_1.jpg)
-[![Thumbnail](img/thumbnails/20241015215109_1.jpg)](img/2024_october/knightsintightspaces/20241015215109_1.jpg)
+[![Thumbnail](img/thumbnails/20241015210828_1.webp)](img/2024_october/knightsintightspaces/20241015210828_1.webp)
+[![Thumbnail](img/thumbnails/20241015212935_1.webp)](img/2024_october/knightsintightspaces/20241015212935_1.webp)
+[![Thumbnail](img/thumbnails/20241015213403_1.webp)](img/2024_october/knightsintightspaces/20241015213403_1.webp)
+[![Thumbnail](img/thumbnails/20241015213458_1.webp)](img/2024_october/knightsintightspaces/20241015213458_1.webp)
+[![Thumbnail](img/thumbnails/20241015215109_1.webp)](img/2024_october/knightsintightspaces/20241015215109_1.webp)
 
 # Carnival Massacre
 
@@ -406,16 +406,16 @@
 > 
 > Crow Country was WAY better paced.
 
-[![Thumbnail](img/thumbnails/20241015203343_1.jpg)](img/2024_october/carnivalmassacre/20241015203343_1.jpg)
-[![Thumbnail](img/thumbnails/20241015203521_1.jpg)](img/2024_october/carnivalmassacre/20241015203521_1.jpg)
-[![Thumbnail](img/thumbnails/20241015204209_1.jpg)](img/2024_october/carnivalmassacre/20241015204209_1.jpg)
-[![Thumbnail](img/thumbnails/20241015204245_1.jpg)](img/2024_october/carnivalmassacre/20241015204245_1.jpg)
-[![Thumbnail](img/thumbnails/20241015204443_1.jpg)](img/2024_october/carnivalmassacre/20241015204443_1.jpg)
-[![Thumbnail](img/thumbnails/20241015204552_1.jpg)](img/2024_october/carnivalmassacre/20241015204552_1.jpg)
-[![Thumbnail](img/thumbnails/20241015204746_1.jpg)](img/2024_october/carnivalmassacre/20241015204746_1.jpg)
-[![Thumbnail](img/thumbnails/20241015204753_1.jpg)](img/2024_october/carnivalmassacre/20241015204753_1.jpg)
-[![Thumbnail](img/thumbnails/20241015205144_1.jpg)](img/2024_october/carnivalmassacre/20241015205144_1.jpg)
-[![Thumbnail](img/thumbnails/20241015205759_1.jpg)](img/2024_october/carnivalmassacre/20241015205759_1.jpg)
+[![Thumbnail](img/thumbnails/20241015203343_1.webp)](img/2024_october/carnivalmassacre/20241015203343_1.webp)
+[![Thumbnail](img/thumbnails/20241015203521_1.webp)](img/2024_october/carnivalmassacre/20241015203521_1.webp)
+[![Thumbnail](img/thumbnails/20241015204209_1.webp)](img/2024_october/carnivalmassacre/20241015204209_1.webp)
+[![Thumbnail](img/thumbnails/20241015204245_1.webp)](img/2024_october/carnivalmassacre/20241015204245_1.webp)
+[![Thumbnail](img/thumbnails/20241015204443_1.webp)](img/2024_october/carnivalmassacre/20241015204443_1.webp)
+[![Thumbnail](img/thumbnails/20241015204552_1.webp)](img/2024_october/carnivalmassacre/20241015204552_1.webp)
+[![Thumbnail](img/thumbnails/20241015204746_1.webp)](img/2024_october/carnivalmassacre/20241015204746_1.webp)
+[![Thumbnail](img/thumbnails/20241015204753_1.webp)](img/2024_october/carnivalmassacre/20241015204753_1.webp)
+[![Thumbnail](img/thumbnails/20241015205144_1.webp)](img/2024_october/carnivalmassacre/20241015205144_1.webp)
+[![Thumbnail](img/thumbnails/20241015205759_1.webp)](img/2024_october/carnivalmassacre/20241015205759_1.webp)
 
 # AI LIMIT
 
@@ -430,18 +430,18 @@
 > 
 > I'd say I feel kinda mixed on it, but I did return to it to beat it. If you've run out of soulslikes, it's decent. If you haven't run out, maybe play those instead? Good demo though.
 
-[![Thumbnail](img/thumbnails/20241014231029_1.jpg)](img/2024_october/ailimit/20241014231029_1.jpg)
-[![Thumbnail](img/thumbnails/20241014231238_1.jpg)](img/2024_october/ailimit/20241014231238_1.jpg)
-[![Thumbnail](img/thumbnails/20241014231435_1.jpg)](img/2024_october/ailimit/20241014231435_1.jpg)
-[![Thumbnail](img/thumbnails/20241014231443_1.jpg)](img/2024_october/ailimit/20241014231443_1.jpg)
-[![Thumbnail](img/thumbnails/20241014232005_1.jpg)](img/2024_october/ailimit/20241014232005_1.jpg)
-[![Thumbnail](img/thumbnails/20241014232632_1.jpg)](img/2024_october/ailimit/20241014232632_1.jpg)
-[![Thumbnail](img/thumbnails/20241015183015_1.jpg)](img/2024_october/ailimit/20241015183015_1.jpg)
-[![Thumbnail](img/thumbnails/20241015184129_1.jpg)](img/2024_october/ailimit/20241015184129_1.jpg)
-[![Thumbnail](img/thumbnails/20241015184133_1.jpg)](img/2024_october/ailimit/20241015184133_1.jpg)
-[![Thumbnail](img/thumbnails/20241015191220_1.jpg)](img/2024_october/ailimit/20241015191220_1.jpg)
-[![Thumbnail](img/thumbnails/20241015193408_1.jpg)](img/2024_october/ailimit/20241015193408_1.jpg)
-[![Thumbnail](img/thumbnails/20241015193533_1.jpg)](img/2024_october/ailimit/20241015193533_1.jpg)
+[![Thumbnail](img/thumbnails/20241014231029_1.webp)](img/2024_october/ailimit/20241014231029_1.webp)
+[![Thumbnail](img/thumbnails/20241014231238_1.webp)](img/2024_october/ailimit/20241014231238_1.webp)
+[![Thumbnail](img/thumbnails/20241014231435_1.webp)](img/2024_october/ailimit/20241014231435_1.webp)
+[![Thumbnail](img/thumbnails/20241014231443_1.webp)](img/2024_october/ailimit/20241014231443_1.webp)
+[![Thumbnail](img/thumbnails/20241014232005_1.webp)](img/2024_october/ailimit/20241014232005_1.webp)
+[![Thumbnail](img/thumbnails/20241014232632_1.webp)](img/2024_october/ailimit/20241014232632_1.webp)
+[![Thumbnail](img/thumbnails/20241015183015_1.webp)](img/2024_october/ailimit/20241015183015_1.webp)
+[![Thumbnail](img/thumbnails/20241015184129_1.webp)](img/2024_october/ailimit/20241015184129_1.webp)
+[![Thumbnail](img/thumbnails/20241015184133_1.webp)](img/2024_october/ailimit/20241015184133_1.webp)
+[![Thumbnail](img/thumbnails/20241015191220_1.webp)](img/2024_october/ailimit/20241015191220_1.webp)
+[![Thumbnail](img/thumbnails/20241015193408_1.webp)](img/2024_october/ailimit/20241015193408_1.webp)
+[![Thumbnail](img/thumbnails/20241015193533_1.webp)](img/2024_october/ailimit/20241015193533_1.webp)
 
 # Doom Survivors
 
@@ -454,15 +454,15 @@
 > 
 > 🫱 **Feedback**: Not sure if passable is a compliment. Not sure if this one even really had a theme. 
 
-[![Thumbnail](img/thumbnails/20241014224717_1.jpg)](img/2024_october/doomsurvivors/20241014224717_1.jpg)
-[![Thumbnail](img/thumbnails/20241014224746_1.jpg)](img/2024_october/doomsurvivors/20241014224746_1.jpg)
-[![Thumbnail](img/thumbnails/20241014224836_1.jpg)](img/2024_october/doomsurvivors/20241014224836_1.jpg)
-[![Thumbnail](img/thumbnails/20241014230051_1.jpg)](img/2024_october/doomsurvivors/20241014230051_1.jpg)
-[![Thumbnail](img/thumbnails/20241014230158_1.jpg)](img/2024_october/doomsurvivors/20241014230158_1.jpg)
-[![Thumbnail](img/thumbnails/20241014230216_1.jpg)](img/2024_october/doomsurvivors/20241014230216_1.jpg)
-[![Thumbnail](img/thumbnails/20241014230245_1.jpg)](img/2024_october/doomsurvivors/20241014230245_1.jpg)
-[![Thumbnail](img/thumbnails/20241014230354_1.jpg)](img/2024_october/doomsurvivors/20241014230354_1.jpg)
-[![Thumbnail](img/thumbnails/20241014230443_1.jpg)](img/2024_october/doomsurvivors/20241014230443_1.jpg)
+[![Thumbnail](img/thumbnails/20241014224717_1.webp)](img/2024_october/doomsurvivors/20241014224717_1.webp)
+[![Thumbnail](img/thumbnails/20241014224746_1.webp)](img/2024_october/doomsurvivors/20241014224746_1.webp)
+[![Thumbnail](img/thumbnails/20241014224836_1.webp)](img/2024_october/doomsurvivors/20241014224836_1.webp)
+[![Thumbnail](img/thumbnails/20241014230051_1.webp)](img/2024_october/doomsurvivors/20241014230051_1.webp)
+[![Thumbnail](img/thumbnails/20241014230158_1.webp)](img/2024_october/doomsurvivors/20241014230158_1.webp)
+[![Thumbnail](img/thumbnails/20241014230216_1.webp)](img/2024_october/doomsurvivors/20241014230216_1.webp)
+[![Thumbnail](img/thumbnails/20241014230245_1.webp)](img/2024_october/doomsurvivors/20241014230245_1.webp)
+[![Thumbnail](img/thumbnails/20241014230354_1.webp)](img/2024_october/doomsurvivors/20241014230354_1.webp)
+[![Thumbnail](img/thumbnails/20241014230443_1.webp)](img/2024_october/doomsurvivors/20241014230443_1.webp)
 
 # Erenshor
 
@@ -475,13 +475,13 @@
 > 
 > 🫱 **Feedback**: Yep if my party would stop pulling shit behind me, we could have made it through the first dunegon. This is fully simulated and offline, even people that log on/off and join your party are programmed NPCs. Kinda reminds me of .hack with retro PC graphics. Neat and fills same itch as an mmorpg, but kinda a novelty too. Though I could see this getting interesting.
 
-[![Thumbnail](img/thumbnails/20241014221429_1.jpg)](img/2024_october/erenshor/20241014221429_1.jpg)
-[![Thumbnail](img/thumbnails/20241014221545_1.jpg)](img/2024_october/erenshor/20241014221545_1.jpg)
-[![Thumbnail](img/thumbnails/20241014222144_1.jpg)](img/2024_october/erenshor/20241014222144_1.jpg)
-[![Thumbnail](img/thumbnails/20241014222309_1.jpg)](img/2024_october/erenshor/20241014222309_1.jpg)
-[![Thumbnail](img/thumbnails/20241014222927_1.jpg)](img/2024_october/erenshor/20241014222927_1.jpg)
-[![Thumbnail](img/thumbnails/20241014223052_1.jpg)](img/2024_october/erenshor/20241014223052_1.jpg)
-[![Thumbnail](img/thumbnails/20241014223847_1.jpg)](img/2024_october/erenshor/20241014223847_1.jpg)
+[![Thumbnail](img/thumbnails/20241014221429_1.webp)](img/2024_october/erenshor/20241014221429_1.webp)
+[![Thumbnail](img/thumbnails/20241014221545_1.webp)](img/2024_october/erenshor/20241014221545_1.webp)
+[![Thumbnail](img/thumbnails/20241014222144_1.webp)](img/2024_october/erenshor/20241014222144_1.webp)
+[![Thumbnail](img/thumbnails/20241014222309_1.webp)](img/2024_october/erenshor/20241014222309_1.webp)
+[![Thumbnail](img/thumbnails/20241014222927_1.webp)](img/2024_october/erenshor/20241014222927_1.webp)
+[![Thumbnail](img/thumbnails/20241014223052_1.webp)](img/2024_october/erenshor/20241014223052_1.webp)
+[![Thumbnail](img/thumbnails/20241014223847_1.webp)](img/2024_october/erenshor/20241014223847_1.webp)
 
 # Is this Game Trying to Kill Me
 
@@ -494,13 +494,13 @@
 > 
 > 👍  **Feedback**: Similiar to [Suffer the Night](https://store.steampowered.com/app/2176850/Suffer_The_Night/) where you play a computer game. Except this one blends the 2D computer puzzles more with elements in the room. I felt pretty stuck for example not having an UP button (on a DPAD in the game), to realize I had a button outside in the room. It's clear that you go into more rooms and maybe the game changes as you progress. Pretty clever. The deaths are great, when you die in the game (like drowning), you're thrown into the same thing IRL. 
 
-[![Thumbnail](img/thumbnails/20241014214248_1.jpg)](img/2024_october/gamekillme/20241014214248_1.jpg)
-[![Thumbnail](img/thumbnails/20241014214314_1.jpg)](img/2024_october/gamekillme/20241014214314_1.jpg)
-[![Thumbnail](img/thumbnails/20241014214342_1.jpg)](img/2024_october/gamekillme/20241014214342_1.jpg)
-[![Thumbnail](img/thumbnails/20241014214515_1.jpg)](img/2024_october/gamekillme/20241014214515_1.jpg)
-[![Thumbnail](img/thumbnails/20241014215507_1.jpg)](img/2024_october/gamekillme/20241014215507_1.jpg)
-[![Thumbnail](img/thumbnails/20241014215916_1.jpg)](img/2024_october/gamekillme/20241014215916_1.jpg)
-[![Thumbnail](img/thumbnails/20241014220243_1.jpg)](img/2024_october/gamekillme/20241014220243_1.jpg)
+[![Thumbnail](img/thumbnails/20241014214248_1.webp)](img/2024_october/gamekillme/20241014214248_1.webp)
+[![Thumbnail](img/thumbnails/20241014214314_1.webp)](img/2024_october/gamekillme/20241014214314_1.webp)
+[![Thumbnail](img/thumbnails/20241014214342_1.webp)](img/2024_october/gamekillme/20241014214342_1.webp)
+[![Thumbnail](img/thumbnails/20241014214515_1.webp)](img/2024_october/gamekillme/20241014214515_1.webp)
+[![Thumbnail](img/thumbnails/20241014215507_1.webp)](img/2024_october/gamekillme/20241014215507_1.webp)
+[![Thumbnail](img/thumbnails/20241014215916_1.webp)](img/2024_october/gamekillme/20241014215916_1.webp)
+[![Thumbnail](img/thumbnails/20241014220243_1.webp)](img/2024_october/gamekillme/20241014220243_1.webp)
 
 # Metal Bringer
 
@@ -515,13 +515,13 @@
 > 
 > Which is important cause I didn't really watch this and broke my two arms. So I didn't last long without an weapons. So knowing when to use certain ARMS and when to swap is key. But it's a rougelike, so you can just do a run again.
 
-[![Thumbnail](img/thumbnails/20241014174422_1.jpg)](img/2024_october/metalbringer/20241014174422_1.jpg)
-[![Thumbnail](img/thumbnails/20241014174731_1.jpg)](img/2024_october/metalbringer/20241014174731_1.jpg)
-[![Thumbnail](img/thumbnails/20241014175011_1.jpg)](img/2024_october/metalbringer/20241014175011_1.jpg)
-[![Thumbnail](img/thumbnails/20241014175151_1.jpg)](img/2024_october/metalbringer/20241014175151_1.jpg)
-[![Thumbnail](img/thumbnails/20241014175835_1.jpg)](img/2024_october/metalbringer/20241014175835_1.jpg)
-[![Thumbnail](img/thumbnails/20241014175913_1.jpg)](img/2024_october/metalbringer/20241014175913_1.jpg)
-[![Thumbnail](img/thumbnails/20241014180701_1.jpg)](img/2024_october/metalbringer/20241014180701_1.jpg)
-[![Thumbnail](img/thumbnails/20241014180839_1.jpg)](img/2024_october/metalbringer/20241014180839_1.jpg)
-[![Thumbnail](img/thumbnails/20241014180917_1.jpg)](img/2024_october/metalbringer/20241014180917_1.jpg)
+[![Thumbnail](img/thumbnails/20241014174422_1.webp)](img/2024_october/metalbringer/20241014174422_1.webp)
+[![Thumbnail](img/thumbnails/20241014174731_1.webp)](img/2024_october/metalbringer/20241014174731_1.webp)
+[![Thumbnail](img/thumbnails/20241014175011_1.webp)](img/2024_october/metalbringer/20241014175011_1.webp)
+[![Thumbnail](img/thumbnails/20241014175151_1.webp)](img/2024_october/metalbringer/20241014175151_1.webp)
+[![Thumbnail](img/thumbnails/20241014175835_1.webp)](img/2024_october/metalbringer/20241014175835_1.webp)
+[![Thumbnail](img/thumbnails/20241014175913_1.webp)](img/2024_october/metalbringer/20241014175913_1.webp)
+[![Thumbnail](img/thumbnails/20241014180701_1.webp)](img/2024_october/metalbringer/20241014180701_1.webp)
+[![Thumbnail](img/thumbnails/20241014180839_1.webp)](img/2024_october/metalbringer/20241014180839_1.webp)
+[![Thumbnail](img/thumbnails/20241014180917_1.webp)](img/2024_october/metalbringer/20241014180917_1.webp)
 
