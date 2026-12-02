@@ -471,6 +471,145 @@
     });
   }
 
+  // ---- screensaver -------------------------------------------------------
+  // S: full screen, random game order (from the current list, skipping games
+  // without screenshots), each game's shots in turn. ←/→ step through shots;
+  // any other key, a click or a real mouse move ends it and leaves that game and shot selected.
+  const SAVER_SHOT_MS = 6000;   // time on each screenshot
+  const SAVER_MAX_SHOTS = 6;    // shots shown per game before moving on
+  const saver = { on: false, box: null, imgs: [], cap: null, deck: [], history: [], game: null, si: 0, layer: 0, timer: 0, token: 0, since: 0 };
+
+  function saverBuild() {
+    const box = el("div", "saver");
+    box.hidden = true;
+    box.setAttribute("aria-hidden", "true");
+    saver.imgs = [el("img", "saver-img"), el("img", "saver-img")];
+    saver.imgs.forEach(im => { im.alt = ""; box.append(im); });
+    saver.cap = el("div", "saver-cap");
+    saver.cap.append(el("span", "saver-title"), el("span", "saver-event"));
+    box.append(saver.cap);
+    document.body.append(box);
+    saver.box = box;
+    box.addEventListener("click", stopScreensaver);
+    box.addEventListener("mousemove", e => {
+      // Entering full screen fires stray moves; ignore the first second.
+      if (Date.now() - saver.since > 1000 && Math.abs(e.movementX) + Math.abs(e.movementY) > 4) stopScreensaver();
+    });
+    // Capture phase + stopImmediatePropagation: the key that ends the
+    // screensaver shouldn't also act on the page (S would restart it).
+    addEventListener("keydown", e => {
+      if (!saver.on) return;
+      e.preventDefault();
+      e.stopImmediatePropagation();
+      // ←/→ (and A/D, H/L) step through shots, crossing into the next or
+      // previous game; every other key exits.
+      const k = e.key.length === 1 ? e.key.toLowerCase() : e.key;
+      if (["ArrowRight", "d", "l"].includes(k)) saverStep(1);
+      else if (["ArrowLeft", "a", "h"].includes(k)) saverStep(-1);
+      else stopScreensaver();
+    }, true);
+    document.addEventListener("fullscreenchange", () => { if (saver.on && !document.fullscreenElement) stopScreensaver(); });
+  }
+
+  function shuffle(list) {
+    for (let i = list.length - 1; i > 0; i--) {
+      const j = Math.floor(Math.random() * (i + 1));
+      [list[i], list[j]] = [list[j], list[i]];
+    }
+    return list;
+  }
+
+  function saverNextGame() {
+    if (!saver.deck.length) {
+      saver.deck = shuffle(state.view.filter(g => g.shots.length));
+      // Don't show the same game twice in a row across reshuffles.
+      if (saver.deck.length > 1 && saver.deck[saver.deck.length - 1] === saver.game) saver.deck.unshift(saver.deck.pop());
+    }
+    if (saver.game) saver.history.push(saver.game);
+    saver.game = saver.deck.pop();
+    saver.si = 0;
+  }
+
+  const saverShots = g => Math.min(g.shots.length, SAVER_MAX_SHOTS);
+
+  function saverStep(dir) {
+    if (dir > 0) {
+      if (++saver.si >= saverShots(saver.game)) saverNextGame();
+    } else if (saver.si > 0) {
+      saver.si--;
+    } else if (saver.history.length) {
+      saver.deck.push(saver.game);          // comes back up next
+      saver.game = saver.history.pop();
+      saver.si = saverShots(saver.game) - 1;
+    } else return;
+    saverShow();                            // also restarts the timer
+  }
+
+  function saverShow() {
+    const g = saver.game;
+    const src = g.shots[saver.si][1];
+    const token = ++saver.token;
+    const next = new Image();
+    next.onload = next.onerror = () => {
+      if (token !== saver.token || !saver.on) return;
+      const [cur, old] = [saver.imgs[1 - saver.layer], saver.imgs[saver.layer]];
+      saver.layer = 1 - saver.layer;
+      cur.src = src;
+      cur.classList.add("on");
+      old.classList.remove("on");
+      saver.cap.firstChild.textContent = g.title;
+      saver.cap.lastChild.textContent = g.event.label;
+      // Warm the following image while this one is up.
+      if (saver.si + 1 < saverShots(g)) new Image().src = g.shots[saver.si + 1][1];
+      clearTimeout(saver.timer);
+      saver.timer = setTimeout(() => saverStep(1), SAVER_SHOT_MS);
+    };
+    next.src = src;
+  }
+
+  function startScreensaver() {
+    if (saver.on || !state.view.some(g => g.shots.length)) return;
+    if (!saver.box) saverBuild();
+    saver.on = true;
+    saver.since = Date.now();
+    saver.deck = [];
+    saver.history = [];
+    saver.game = null;
+    saverNextGame();
+    saver.box.hidden = false;
+    document.documentElement.classList.add("lb-open");
+    const fs = saver.box.requestFullscreen && saver.box.requestFullscreen();
+    if (fs && fs.catch) fs.catch(() => {});   // no full screen? the overlay still covers the window
+    saverShow();
+  }
+
+  function stopScreensaver() {
+    if (!saver.on) return;
+    saver.on = false;
+    clearTimeout(saver.timer);
+    saver.token++;
+    saver.box.hidden = true;
+    saver.imgs.forEach(im => { im.classList.remove("on"); im.removeAttribute("src"); });
+    document.documentElement.classList.remove("lb-open");
+    if (document.fullscreenElement) document.exitFullscreen().catch(() => {});
+    // Land on whatever was on screen.
+    const gi = state.view.indexOf(saver.game);
+    if (gi >= 0) {
+      picked = true;
+      selectGame(gi, { force: true, shot: saver.si });
+      recolor();
+      reveal(ui.list, ui.list.children[gi], { center: true });
+    }
+  }
+
+  // Footer hint (added here so the generated pages don't need rebuilding).
+  const keysHint = $(".keys");
+  if (keysHint) {
+    const span = el("span");
+    span.append(el("kbd", null, "S"), " screensaver");
+    keysHint.append(span);
+  }
+
   // ---- URL ---------------------------------------------------------------
   // Every festival and game has a real page (fest/<event>/<game>/) with its
   // own link-preview tags, so the address bar always holds a shareable link.
@@ -515,6 +654,7 @@
   // ---- input -------------------------------------------------------------
   addEventListener("keydown", e => {
     if (window.Lightbox && Lightbox.isOpen()) return;
+    if (saver.on) return;
     if (e.ctrlKey || e.metaKey || e.altKey) return;
     const inSearch = document.activeElement === ui.search;
     const key = e.key.length === 1 ? e.key.toLowerCase() : e.key;
@@ -529,7 +669,8 @@
     if (document.activeElement && document.activeElement.tagName === "INPUT") return;
 
     const act = {
-      ArrowDown: () => chooseGame(state.gi + 1), s: () => chooseGame(state.gi + 1), j: () => chooseGame(state.gi + 1),
+      ArrowDown: () => chooseGame(state.gi + 1), j: () => chooseGame(state.gi + 1),
+      s: startScreensaver,
       ArrowUp: () => chooseGame(state.gi - 1), w: () => chooseGame(state.gi - 1), k: () => chooseGame(state.gi - 1),
       Home: () => chooseGame(0), End: () => chooseGame(state.view.length - 1),
       PageDown: () => chooseGame(state.gi + 8), PageUp: () => chooseGame(state.gi - 8),
