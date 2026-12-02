@@ -59,10 +59,28 @@
   addEventListener("pointermove", () => { pointerMoved = true; }, { passive: true });
   const canHover = matchMedia("(hover: hover)");
 
+  // Scroll only the given container. Element.scrollIntoView also scrolls
+  // every ancestor (even overflow:hidden ones), which nudges whole panes.
+  function reveal(box, node, { x = false, center = false, pad = 6 } = {}) {
+    const b = box.getBoundingClientRect(), r = node.getBoundingClientRect();
+    const [lo, hi, size, prop] = x ? ["left", "right", "width", "scrollLeft"] : ["top", "bottom", "height", "scrollTop"];
+    if (center) box[prop] += r[lo] + r[size] / 2 - (b[lo] + b[size] / 2);
+    else if (r[lo] < b[lo] + pad) box[prop] += r[lo] - b[lo] - pad;
+    else if (r[hi] > b[hi] - pad) box[prop] += r[hi] - b[hi] + pad;
+  }
+
   // ---- formatting --------------------------------------------------------
   const fmtHours = m => !m ? "—" : (m / 60 >= 10 ? Math.round(m / 60) : (m / 60).toFixed(1));
   const fmtMin = m => !m ? "" : m < 60 ? m + " min" : Math.floor(m / 60) + " hr" + (m % 60 ? " " + (m % 60) + " min" : "");
-  const verdictOf = v => (v || "").replace(":thumbsup:", "👍").replace(":thumbsdown:", "👎");
+  const verdictOf = v => (v || "").replace(/:thumbsup:/g, "👍").replace(/:thumbsdown:/g, "👎");
+  // List rows show one glyph; the details panel keeps the full verdict.
+  const verdictIcon = v => {
+    const t = verdictOf(v);
+    if (t.includes("👎")) return "👎";
+    if (t.includes("👍")) return "👍";
+    const seg = window.Intl && Intl.Segmenter ? [...new Intl.Segmenter().segment(t.trim())] : [];
+    return seg.length ? seg[0].segment : [...t.trim()][0] || "";
+  };
   const buyClass = g => g.wants ? "yes" : /^no/i.test(g.buy) ? "no" : "";
 
   // ---- data --------------------------------------------------------------
@@ -134,7 +152,7 @@
     if (!keepGame) picked = false;
     state.tab = (i + state.tabs.length) % state.tabs.length;
     [...ui.months.children].forEach((b, j) => b.setAttribute("aria-selected", String(j === state.tab)));
-    ui.months.children[state.tab].scrollIntoView({ block: "nearest", inline: "nearest" });
+    reveal(ui.months, ui.months.children[state.tab], { x: true });
     const tab = state.tabs[state.tab];
     ui.awards.hidden = !(tab.event && tab.event.awards);
     if (tab.event && tab.event.awards) ui.awards.href = "view.html?md=" + tab.event.awards;
@@ -147,8 +165,9 @@
       if (at >= 0) gi = at;
     }
     selectGame(gi, { force: true });
+    recolor();
     ui.list.scrollTop = 0;
-    if (gi) ui.list.children[gi].scrollIntoView({ block: "center" });
+    if (gi) reveal(ui.list, ui.list.children[gi], { center: true });
   }
 
   // ---- game list ---------------------------------------------------------
@@ -164,6 +183,10 @@
     state.view.forEach((g, i) => {
       const li = el("li");
       const b = el("button", "game");
+      const v = verdictOf(g.verdict);
+      if (v.includes("👎")) b.classList.add("is-no");
+      else if (g.wants || v.includes("👍")) b.classList.add("is-yes");
+      else if (/^no/i.test(g.buy)) b.classList.add("is-no");
       b.type = "button";
       if (g.shots.length) {
         const im = el("img", "g-thumb");
@@ -181,8 +204,11 @@
       main.append(el("span", "g-sub", sub || " "));
       b.append(main);
       const side = el("span", "g-side");
-      if (g.verdict) side.append(el("span", "g-verdict", verdictOf(g.verdict)));
-      if (g.buy) side.append(el("span", "badge " + buyClass(g), g.wants ? "Buy" : g.buy.length > 7 ? g.buy.slice(0, 7) : g.buy));
+      if (g.verdict) {
+        const v = el("span", "g-verdict", verdictIcon(g.verdict));
+        v.title = verdictOf(g.verdict);
+        side.append(v);
+      }
       b.append(side);
       if (g.minutes) {
         const m = el("span", "g-meter");
@@ -210,6 +236,7 @@
   function chooseGame(i) {
     picked = true;
     selectGame(i);
+    recolor();
   }
 
   function selectGame(i, { force = false, shot = 0 } = {}) {
@@ -222,7 +249,7 @@
     state.si = shot;
     const row = ui.list.children[i].firstChild;
     row.setAttribute("aria-current", "true");
-    row.scrollIntoView({ block: "nearest" });
+    reveal(ui.list, row);
     renderDetails();
     renderStrip();
     showShot();
@@ -264,7 +291,7 @@
     if (shots[state.si + 1]) new Image().src = shots[state.si + 1][1];
     [...ui.strip.children].forEach((b, j) => b.setAttribute("aria-current", String(j === state.si)));
     const cur = ui.strip.children[state.si];
-    if (cur) cur.scrollIntoView({ block: "nearest", inline: "nearest" });
+    if (cur) reveal(ui.strip, cur, { x: true });
     setBackdrop(thumb);
   }
 
@@ -278,6 +305,11 @@
       applyAccent(next);
     };
     next.src = src;
+  }
+
+  function recolor() {
+    const on = ui.backdrop[backdropOn];
+    if (on.complete && on.naturalWidth) applyAccent(on);
   }
 
   // Tint the accent from the screenshot: average colour, then pinned to a
@@ -304,10 +336,27 @@
       accentCache.set(src, hs);
     }
     if (!hs) return;
+    tint(hs);
     const dark = getComputedStyle(document.documentElement).getPropertyValue("--accent-ink").trim() !== "#fff";
     const sat = Math.max(55, Math.min(85, hs.s + 25));
     document.documentElement.style.setProperty("--accent", `hsl(${hs.h} ${sat}% ${dark ? 66 : 34}%)`);
   }
+
+  // Window colour follows the screenshot. The first tint snaps into place
+  // (the UI fades in with it) so a direct link never fades from a default.
+  function tint(hs) {
+    const root = document.documentElement;
+    const first = !root.hasAttribute("data-tinted");
+    if (first) root.classList.add("snap");
+    if (hs) {
+      root.style.setProperty("--hue", hs.h);
+      root.style.setProperty("--sat", hs.s);
+    }
+    root.dataset.tinted = "";
+    if (first) requestAnimationFrame(() => requestAnimationFrame(() => root.classList.remove("snap")));
+  }
+  // Games with no screenshots (or a slow network) still show the UI.
+  setTimeout(() => tint(null), 1500);
 
   function rgbToHs(r, g, b) {
     r /= 255; g /= 255; b /= 255;
@@ -327,6 +376,7 @@
       const b = el("button");
       b.type = "button";
       b.setAttribute("aria-label", `Screenshot ${j + 1}`);
+      b.dataset.n = j + 1;
       const im = el("img");
       im.loading = "lazy";
       im.alt = "";
@@ -352,6 +402,7 @@
     const ev = g.event;
     ui.dEvent.textContent = ev.label;
     ui.dTitle.textContent = g.title;
+    ui.stage.dataset.edge = `${ev.label}  \u25B8  ${g.title}`;
 
     ui.dMeta.textContent = "";
     const chip = (text, cls) => ui.dMeta.append(el("span", "chip" + (cls ? " " + cls : ""), text));

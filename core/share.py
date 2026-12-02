@@ -18,6 +18,7 @@ card, not all 200+.
 import hashlib
 import json
 import os
+import re
 import shutil
 from html import escape
 from urllib.parse import unquote
@@ -35,10 +36,10 @@ FONT_DIR = os.path.join(ROOT, "site", "fonts")
 SITE_NAME = "Christopher's Demo Journal"
 W, H = 1200, 630
 BG = (10, 12, 17)
-ACCENT = (110, 231, 183)       # mint, matches the app's default accent
+ACCENT = (255, 215, 94)        # retro theme gold
 INK = (240, 243, 248)
 MUTED = (178, 186, 200)
-DRAW_VERSION = 4               # bump to force every image to redraw
+DRAW_VERSION = 6               # bump to force every image to redraw
 
 
 # --- helpers ---------------------------------------------------------------
@@ -55,8 +56,40 @@ def site_url():
     return "https://chrisbrasington.github.io/nextfest/"
 
 
-def _font(weight, size):
-    return ImageFont.truetype(os.path.join(FONT_DIR, f"ChakraPetch-{weight}.ttf"), size)
+_FONTS = {
+    "pixel": "DotGothic16-Regular.ttf",          # headings, like the site's retro theme
+    "body": "AtkinsonHyperlegible-Regular.ttf",
+}
+
+
+def _font(kind, size):
+    return ImageFont.truetype(os.path.join(FONT_DIR, _FONTS[kind]), size)
+
+
+def _hand(scale=2):
+    """The retro theme's pixel pointing hand, read from site/retro.css."""
+    try:
+        with open(os.path.join(ROOT, "site", "retro.css"), encoding="utf-8") as f:
+            css = f.read()
+    except OSError:
+        return None
+    m = re.search(r'--hand: url\("data:image/svg\+xml,(.*?)"\);', css)
+    if not m:
+        return None
+    svg = unquote(m.group(1))
+    im = Image.new("RGBA", (16 * scale, 10 * scale), (0, 0, 0, 0))
+    d = ImageDraw.Draw(im)
+    for x, y, fill in re.findall(r"<rect x='(\d+)' y='(\d+)'[^>]*fill='(#[0-9a-f]+)'", svg):
+        x, y = int(x) * scale, int(y) * scale
+        d.rectangle((x, y, x + scale - 1, y + scale - 1), fill=fill)
+    return im
+
+
+def _window(draw, box, radius=10, fill=None):
+    """A retro menu window frame: black edge, white line."""
+    x0, y0, x1, y1 = box
+    draw.rounded_rectangle((x0 - 2, y0 - 2, x1 + 2, y1 + 2), radius + 2, fill=fill, outline=(0, 0, 0), width=2)
+    draw.rounded_rectangle(box, radius, outline=(244, 245, 247), width=3)
 
 
 def _disk(rel):
@@ -164,18 +197,22 @@ def _drop(canvas, tile, xy, radius=12):
     shadow = shadow.filter(ImageFilter.GaussianBlur(14))
     canvas.paste(Image.new("RGB", shadow.size, (0, 0, 0)), (x - 30, y - 30), shadow)
     canvas.paste(_rounded(tile, radius), (x, y), _rounded(tile, radius))
-    ImageDraw.Draw(canvas).rounded_rectangle((x, y, x + w - 1, y + h - 1), radius,
-                                             outline=(205, 212, 224), width=2)
+    _window(ImageDraw.Draw(canvas), (x, y, x + w - 1, y + h - 1), radius)
 
 
-def _brand(draw, right=True):
-    font = _font("Medium", 22)
+def _brand(canvas, right=True):
+    draw = ImageDraw.Draw(canvas)
+    font = _font("pixel", 22)
     text = site_url().split("//", 1)[1].rstrip("/")
     w = draw.textlength(text, font=font)
-    x = W - 56 - w if right else 56
+    hand = _hand()
+    hw = hand.width + 10 if hand else 0
+    x = W - 56 - w if right else 56 + hw
     y = H - 56 - 22
-    draw.rounded_rectangle((x - 12, y - 6, x + w + 12, y + 30), 10, fill=(10, 12, 17))
-    draw.text((x, y), text, font=font, fill=MUTED)
+    _window(draw, (x - 14 - hw, y - 9, x + w + 14, y + 33), 8, fill=(12, 18, 44))
+    if hand:
+        canvas.paste(hand, (int(x - hw - 2), y + 2), hand)
+    draw.text((x, y), text, font=font, fill=INK)
 
 
 def fmt_minutes(m):
@@ -229,19 +266,19 @@ def draw_home(events, path):
     _shade(canvas, _gradient((W, H), [(0, 235), (0.55, 170), (1, 40)], horizontal=True))
 
     d = ImageDraw.Draw(canvas)
-    _spaced(d, (56, 150), "STEAM NEXT FEST", _font("SemiBold", 26), ACCENT, 6)
-    font, lines = _fit_lines(d, SITE_NAME, "Bold", W - 112, [84, 76, 68], 2)
+    _spaced(d, (56, 150), "STEAM NEXT FEST", _font("pixel", 26), ACCENT, 2)
+    font, lines = _fit_lines(d, SITE_NAME, "pixel", W - 112, [84, 76, 68], 2)
     y = 192
     for line in lines:
         d.text((56, y), line, font=font, fill=INK)
         y += font.size + 6
-    big = _font("Bold", 64)
+    big = _font("pixel", 64)
     d.text((56, y + 34), f"{len(games)} demos played", font=big, fill=ACCENT)
     timed = sum(g.minutes for g in games)
     years = sorted({e.year for e in events})
     sub = f"{len(events)} Next Fests since {years[0]} · {fmt_hours(timed)} hours of demos"
-    d.text((56, y + 34 + 82), sub, font=_font("Medium", 30), fill=MUTED)
-    _brand(d)
+    d.text((56, y + 34 + 82), sub, font=_font("body", 30), fill=MUTED)
+    _brand(canvas)
     canvas.save(path, "JPEG", quality=84, optimize=True, progressive=True)
 
 
@@ -255,10 +292,10 @@ def draw_event(event, path):
     _shade(canvas, _gradient((W, H), [(0, 245), (0.5, 200), (0.85, 60), (1, 30)], horizontal=True))
 
     d = ImageDraw.Draw(canvas)
-    _spaced(d, (56, 140), "STEAM NEXT FEST", _font("SemiBold", 26), ACCENT, 6)
+    _spaced(d, (56, 140), "STEAM NEXT FEST", _font("pixel", 26), ACCENT, 2)
     title = event.label if event.month else f"{event.year} highlights"
-    d.text((56, 180), title, font=_font("Bold", 104), fill=INK)
-    d.text((56, 312), f"{len(event.games)} demos played", font=_font("Bold", 60), fill=ACCENT)
+    d.text((56, 180), title, font=_font("pixel", 104), fill=INK)
+    d.text((56, 312), f"{len(event.games)} demos played", font=_font("pixel", 60), fill=ACCENT)
     bits = []
     if event.minutes:
         bits.append(f"{fmt_hours(event.minutes)} hours")
@@ -267,13 +304,13 @@ def draw_event(event, path):
     if event.screenshots:
         bits.append(f"{event.screenshots} screenshots")
     if bits:
-        d.text((56, 392), " · ".join(bits), font=_font("Medium", 30), fill=MUTED)
+        d.text((56, 392), " · ".join(bits), font=_font("body", 30), fill=MUTED)
     top = event.top_game
     if top:
-        font = _font("Medium", 28)
+        font = _font("body", 28)
         line = _truncate(d, f"Most played: {top.title}", font, 700)
         d.text((56, 440), line, font=font, fill=MUTED)
-    _brand(d)
+    _brand(canvas)
     canvas.save(path, "JPEG", quality=84, optimize=True, progressive=True)
 
 
@@ -306,20 +343,20 @@ def draw_game(event, game, path):
 
     d = ImageDraw.Draw(canvas)
     kicker = "STEAM NEXT FEST · " + (event.label.upper() if event.month else str(event.year))
-    font, lines = _fit_lines(d, game.title, "Bold", text_w, [80, 72, 64, 56, 48], 2)
-    stat_font = _font("Medium", 32)
+    font, lines = _fit_lines(d, game.title, "pixel", text_w, [80, 72, 64, 56, 48], 2)
+    stat_font = _font("body", 32)
     bits = [b for b in [fmt_minutes(game.minutes) + " played" if game.minutes else "",
                         "Wishlisted" if game.wants else ""] if b]
     block_h = 26 + 18 + len(lines) * (font.size + 4) + (18 + 32 if bits else 0)
     y = H - 56 - 22 - 40 - block_h
-    _spaced(d, (56, y), kicker, _font("SemiBold", 24), ACCENT, 5)
+    _spaced(d, (56, y), kicker, _font("pixel", 24), ACCENT, 2)
     y += 26 + 18
     for line in lines:
         d.text((56, y), line, font=font, fill=INK)
         y += font.size + 4
     if bits:
         d.text((56, y + 18), " · ".join(bits), font=stat_font, fill=INK)
-    _brand(d, right=False)
+    _brand(canvas, right=False)
     canvas.save(path, "JPEG", quality=82, optimize=True, progressive=True)
 
 
