@@ -307,11 +307,18 @@ h1 {
 }
 
 /* ---------- 8. Notes window ---------- */
+/* notes scroll; the Steam / copy-link buttons stay pinned to the bottom */
 .details {
   grid-area: details;
   min-height: 0;
+  display: flex;
+  flex-direction: column;
+}
+.d-body {
+  flex: 1 1 auto;
+  min-height: 0;
   overflow-y: auto;
-  padding: 16px 20px 20px;
+  padding: 16px 20px 12px;
   scrollbar-width: thin; scrollbar-color: rgb(255 255 255 / 40%) transparent;
 }
 .d-event { font: 400 .85rem/1.2 var(--pixel); color: var(--dim); }
@@ -338,7 +345,8 @@ h1 {
 .d-feedback .verdict { display: block; margin-bottom: 4px; font-size: 1.2rem; }
 .d-feedback img { max-width: 100%; }
 .d-feedback.none { color: var(--dim); }
-.d-links { display: flex; flex-wrap: wrap; align-items: center; gap: 10px; margin-top: 20px; }
+.d-links { flex: none; display: flex; flex-wrap: wrap; align-items: center; gap: 10px; padding: 12px 20px 16px; border-top: 2px solid rgb(255 255 255 / 25%); }
+.d-links:empty { display: none; }
 .d-links a, .d-links .copy-link {
   padding: 7px 12px;
   border: 2px solid var(--win-line); border-radius: 5px;
@@ -388,7 +396,7 @@ kbd {
   .browser { display: flex; flex-direction: column-reverse; }
   .preview { display: flex; flex-direction: column; }
   .stage { aspect-ratio: 16 / 9; flex: none; }
-  .details { overflow: visible; }
+  .d-body { overflow: visible; }
   .list-pane { max-height: 70dvh; }
   .stats { display: none; }
   /* swipe the shot or the card sideways; let vertical drags scroll */
@@ -406,3 +414,5 @@ kbd {
 /* title links home */
 .home-link { color: inherit; text-decoration: none; }
 .home-link:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.gh-link { display: inline-flex; align-items: center; gap: 6px; }
+.gh-link svg { flex: none; }

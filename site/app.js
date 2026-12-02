@@ -33,7 +33,6 @@
     dFeedback: $(".d-feedback"),
     dLinks: $(".d-links"),
     awards: $(".awards-link"),
-    writeup: $(".writeup-link"),
     backdrop: [...document.querySelectorAll(".backdrop img")],
   };
 
@@ -445,11 +444,7 @@
       writeUrl();
     });
     ui.dLinks.append(share);
-    const w = el("a", "", "Full write-up");
-    w.href = `view.html?md=${ev.file}#${g.anchor}`;
-    ui.dLinks.append(w);
-    ui.writeup.href = `view.html?md=${(state.tabs[state.tab].event || ev).file}`;
-    document.querySelector(".details").scrollTop = 0;
+    document.querySelector(".d-body").scrollTop = 0;
   }
 
   function renderEmptyPreview() {

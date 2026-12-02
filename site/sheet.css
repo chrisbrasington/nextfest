@@ -408,3 +408,5 @@ kbd {
 /* title links home */
 .home-link { color: inherit; text-decoration: none; }
 .home-link:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }
+.gh-link { display: inline-flex; align-items: center; gap: 6px; }
+.gh-link svg { flex: none; }
