@@ -394,3 +394,7 @@ kbd {
   .hints .keys { display: none; }
   .hints { justify-content: center; }
 }
+
+/* title links home */
+.home-link { color: inherit; text-decoration: none; }
+.home-link:hover { text-decoration: underline; text-decoration-thickness: 2px; text-underline-offset: 4px; }

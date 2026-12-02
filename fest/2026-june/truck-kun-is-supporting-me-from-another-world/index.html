@@ -31,7 +31,7 @@
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Atkinson+Hyperlegible:ital,wght@0,400;0,700;1,400&family=DotGothic16&display=swap">
-  <link rel="stylesheet" href="site/retro.css?v=6e55d37e" id="theme-css">
+  <link rel="stylesheet" href="site/retro.css?v=9371b71d" id="theme-css">
   <script>
     // Hide the UI until app.js applies the first screenshot colour; never
     // longer than 2 s, so a script problem can't leave a blank page.
@@ -45,8 +45,8 @@
       var t = new URLSearchParams(location.search).get("theme");
       try { if (t) localStorage.setItem("dj-theme", t); t = localStorage.getItem("dj-theme"); } catch (e) {}
       var themes = {
-        launcher: ["site/app.css?v=1324d5c7", "family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600"],
-        sheet: ["site/sheet.css?v=1575fa5b", "family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&family=Barlow+Semi+Condensed:wght@600;700;800&family=Permanent+Marker"]
+        launcher: ["site/app.css?v=060e8f4a", "family=Chakra+Petch:wght@500;600;700&family=Inter:wght@400;500;600"],
+        sheet: ["site/sheet.css?v=f6c84aa3", "family=Barlow:wght@400;500;600&family=Barlow+Condensed:wght@600&family=Barlow+Semi+Condensed:wght@600;700;800&family=Permanent+Marker"]
       };
       if (!themes[t]) return;
       document.getElementById("theme-css").href = themes[t][0];
@@ -65,7 +65,7 @@
   <header class="topbar">
     <div class="brand">
       <p class="kicker">Steam Next Fest</p>
-      <h1>Christopher's Demo Journal</h1>
+      <h1><a class="home-link" href="./">Christopher's Demo Journal</a></h1>
     </div>
     <nav class="months" role="tablist" aria-label="Festival"></nav>
   </header>
